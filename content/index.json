@@ -1,0 +1,18 @@
+{
+ "versie": "1.0",
+ "lessen": [
+  {
+   "id": "les1",
+   "titel": "Les 1 · Luisteren en onderzoeken",
+   "onderdelen": [
+    {
+     "id": "belangpatronen",
+     "titel": "Belangpatronen",
+     "sets": [
+      "les1/verkleiner.json"
+     ]
+    }
+   ]
+  }
+ ]
+}
