@@ -1,4 +1,4 @@
-// Invloedrijk Communiceren App, versie 1.4
+// Invloedrijk Communiceren App, versie 1.6
 (function () {
   "use strict";
 
@@ -797,7 +797,7 @@
           : `<p class="meta">Installeren: open het menu van Chrome (⋮) en kies <em>App installeren</em> of <em>Toevoegen aan startscherm</em>.</p>`}
       <p class="meta">Ingelogd als ${esc(S.user.email || "")}</p>
       <button data-act="uitloggen">Uitloggen</button>
-      <p class="meta versie">Versie 1.4</p>`;
+      <p class="meta versie">Versie 1.6</p>`;
   }
 
   const svgBalk = `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`;
