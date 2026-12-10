@@ -111,3 +111,5 @@ label { display: block; margin-bottom: 12px; color: var(--zacht); font-size: 14p
 
 #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--tekst); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: 14px; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; max-width: 90vw; }
 #toast.zichtbaar { opacity: 1; transform: translate(-50%, 0); }
+.installeer { margin-top: 24px; }
+.installeer button { width: 100%; margin-top: 4px; }

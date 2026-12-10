@@ -1,4 +1,4 @@
-// Invloedrijk Communiceren App, versie 1.1
+// Invloedrijk Communiceren App, versie 1.2
 (function () {
   "use strict";
 
@@ -355,7 +355,8 @@
         : `<p>Niets te herhalen vandaag.</p><button data-act="dagmixExtra">Toch oefenen</button>`}
     </section>
     <h3 class="label">Lessen</h3>
-    <div class="lijst">${lessen}</div>`;
+    <div class="lijst">${lessen}</div>
+    ${installPrompt && !geinstalleerd() ? `<div class="kaart installeer"><p>Zet de app op je telefoon, dan open je hem met één tik.</p><button data-act="installeer">Installeren</button></div>` : ""}`;
   }
 
   function viewLes() {
@@ -559,9 +560,14 @@
       <h1>Instellingen</h1>
       <label class="schakel"><input type="checkbox" id="bedenkEerst" ${S.settings.bedenkEerst ? "checked" : ""}>
         <span>Eerst zelf bedenken, dan de opties tonen</span></label>
+      ${geinstalleerd()
+        ? `<p class="meta">De app is geïnstalleerd op dit apparaat.</p>`
+        : installPrompt
+          ? `<button data-act="installeer">App installeren op dit apparaat</button>`
+          : `<p class="meta">Installeren: open het menu van Chrome (⋮) en kies <em>App installeren</em> of <em>Toevoegen aan startscherm</em>.</p>`}
       <p class="meta">Ingelogd als ${esc(S.user.email || "")}</p>
       <button data-act="uitloggen">Uitloggen</button>
-      <p class="meta versie">Versie 1.1</p>`;
+      <p class="meta versie">Versie 1.2</p>`;
   }
 
   const svgBalk = `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`;
@@ -628,6 +634,7 @@
           .catch(() => toast("Kopiëren lukte niet."));
         break;
       }
+      case "installeer": installeer(); break;
       case "uitloggen":
         Store.signOut().then(() => { S.user = null; S.view = "login"; render(); });
         break;
@@ -674,6 +681,30 @@
       return;
     }
     render();
+  }
+
+  // ---------- installeren als app ----------
+  let installPrompt = null;
+  const geinstalleerd = () => window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    installPrompt = e;
+    if (S.view === "home" || S.view === "instellingen") render();
+  });
+  window.addEventListener("appinstalled", () => {
+    installPrompt = null;
+    toast("De app staat nu op je telefoon.");
+    if (S.view === "home" || S.view === "instellingen") render();
+  });
+  async function installeer() {
+    if (!installPrompt) return;
+    installPrompt.prompt();
+    await installPrompt.userChoice;
+    installPrompt = null;
+    render();
+  }
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch((e) => console.error(e)));
   }
 
   // ---------- start ----------
