@@ -344,12 +344,11 @@
     registreer(h, gekozen, goed, null, { oordeel });
   }
 
-  // Eerst de familie: een familie kiezen (zonder zekerheid, het patroon volgt)
+  // Eerst de familie: een familie kiezen
   function kiesFamilie(code) {
     const h = S.sessie.huidig;
     const optie = h.opties.find((o) => o.code === code);
     h.keuze = optie.tekst;
-    if (laatsteStap(h)) { h.wachtOpZekerheid = true; render(); return; }
     registreer(h, code, optie.type === "juist", null);
   }
 
@@ -368,15 +367,14 @@
     return !S.attempts.some((a) => a.item_id === itemId && a.oefenvorm === vorm && a.stap === stap);
   }
 
-  function bevestig(zekerheid) {
+  function bevestig() {
     const h = S.sessie.huidig;
     const optie = h.opties.find((o) => o.tekst === h.keuze);
     const goed = optie.type === "juist";
     const gekozen = h.vorm === "tweestappen" ? optie.type
       : h.vorm === "familie" && h.stap === 1 ? optie.code
       : optie.tekst;
-    h.wachtOpZekerheid = false;
-    registreer(h, gekozen, goed, zekerheid);
+    registreer(h, gekozen, goed, null);
   }
 
   function rondItemAf(overslaan) {
@@ -416,7 +414,7 @@
       : h.vorm === "signaal" ? herkenOpties(h.item)
       : patroonInFamilieOpties(h.item);
     Object.assign(h, {
-      stap: 2, fase: "kies", keuze: null, vlagOpen: false, wachtOpZekerheid: false,
+      stap: 2, fase: "kies", keuze: null, vlagOpen: false,
       getoond: h.vorm === "tweestappen" ? !S.settings.bedenkEerst : true,
       start: now(), opties
     });
@@ -594,15 +592,6 @@
     </div>`;
   }
 
-  function zekerKnoppen() {
-    return `<p class="klein label">Hoe zeker ben je?</p>
-      <div class="zeker">
-        <button data-act="zeker" data-z="gok">Gok</button>
-        <button data-act="zeker" data-z="twijfel">Twijfel</button>
-        <button data-act="zeker" data-z="zeker">Zeker</button>
-      </div>`;
-  }
-
   function viewSessie() {
     const s = S.sessie, h = s.huidig, it = h.item;
     const voortgang = Math.round((s.i / s.rij.length) * 100);
@@ -636,14 +625,13 @@
             <button class="primair" data-act="controleer">Controleer</button>
           </div><p class="fout" id="signaalFout"></p>`;
       }
-    } else if (v === "familie" && h.stap === 1 && !h.wachtOpZekerheid && !fb) {
+    } else if (v === "familie" && h.stap === 1 && !fb) {
       midden = `<div class="opties">${h.opties.map((o) =>
         `<button class="optie" data-act="familie" data-code="${esc(o.code)}">${esc(o.tekst)}</button>`).join("")}</div>`;
     } else if (h.fase === "kies" && !h.getoond) {
       midden = `<button class="bedenk" data-act="toon">${v === "herken" ? "Benoem eerst zelf het patroon." : "Bedenk eerst zelf wat je zou zeggen."}<br><span class="klein">Tik om de opties te tonen</span></button>`;
     } else {
       midden = `<div class="opties">${h.opties.map((o) => optieKnop(o, h)).join("")}</div>`;
-      if (h.fase === "kies" && h.keuze) midden += zekerKnoppen();
     }
 
     let onder = "";
@@ -659,7 +647,7 @@
         oordeel = u.goed ? `Goed: ${esc(famNaam(p.familie))}.` : `Het is ${esc(famNaam(p.familie))}.`;
       } else {
         oordeel = u.goed
-          ? (!u.zekerheid || u.zekerheid === "zeker" ? "Goed." : "Goed, maar je was niet zeker.")
+          ? "Goed."
           : "Niet de beste keuze.";
       }
       const knopTekst = !laatste
@@ -687,14 +675,12 @@
   function viewEinde() {
     const r = S.sessie.resultaten;
     const goed = r.filter((x) => x.goed).length;
-    const onzeker = r.filter((x) => x.goed && !x.zeker).length;
     return `<section class="einde">
       <h1>Ronde klaar</h1>
       <div class="cijfers">
         <div class="cijfer"><span class="klein">Goed</span><strong>${goed} / ${r.length}</strong></div>
-        <div class="cijfer"><span class="klein">Goed maar onzeker</span><strong>${onzeker}</strong></div>
       </div>
-      <p class="meta">Wat je fout had, komt over tien minuten terug in de dagmix. Wat goed maar onzeker was, komt morgen terug.</p>
+      <p class="meta">Wat je fout had, komt over tien minuten terug in de dagmix.</p>
       <button class="primair" data-act="home">Naar start</button>
     </section>`;
   }
@@ -705,7 +691,6 @@
       const st = S.states.get(key(it.id, "tweestappen"));
       return st && st.bak >= BEHEERST_BAK;
     }).length;
-    const onzeker = [...S.states.values()].filter((s) => s.laatst_goed && s.laatste_zekerheid !== "zeker").length;
     const stap1 = S.attempts.filter((a) => a.stap === 1).slice(0, 50);
     const tempo = stap1.length ? (stap1.reduce((t, a) => t + (a.duur_ms || 0), 0) / stap1.length / 1000).toFixed(1).replace(".", ",") : "–";
 
@@ -780,7 +765,6 @@
       <div class="cijfers">
         <div class="cijfer"><span class="klein">Beheerst</span><strong>${beheerst}</strong></div>
         <div class="cijfer"><span class="klein">Tempo stap 1</span><strong>${tempo} s</strong></div>
-        <div class="cijfer"><span class="klein">Goed maar onzeker</span><strong>${onzeker}</strong></div>
         <div class="cijfer"><span class="klein">Gemarkeerd</span><strong>${S.flags.size}</strong></div>
       </div>
       <h3 class="label">Nieuwe zinnen per patroon</h3>
@@ -853,8 +837,7 @@
         if (!S.sessie) { S.view = "les"; render(); }
         break;
       case "toon": h.getoond = true; h.start = now(); render(); break;
-      case "kies": if (h.fase === "kies") { h.keuze = el.dataset.tekst; render(); } break;
-      case "zeker": bevestig(el.dataset.z); break;
+      case "kies": if (h.fase === "kies") { h.keuze = el.dataset.tekst; bevestig(); } break;
       case "woord":
         if (h.fase !== "kies") break;
         { const i = Number(el.dataset.i); h.gemarkeerd.has(i) ? h.gemarkeerd.delete(i) : h.gemarkeerd.add(i); }

@@ -1,4 +1,4 @@
-# Invloedrijk Communiceren App, versie 1.5: broncode
+# Invloedrijk Communiceren App, versie 1.6: broncode
 
 Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
@@ -33,12 +33,15 @@ Een opgave heeft deze velden: `id` (L1-BP-CODE-NN), `zin`, `patroon`, `signaal`,
 - **Twee stappen** (`tweestappen`): een belangmodelvraag, daarna een vervolgvraag naar het belang.
 
 ## Planning
-- Herhalen volgt Leitner-bakken met de intervallen 0, 1, 3, 7, 16, 35 en 75 dagen; vanaf bak 3 geldt een opgave als beheerst. Fout: de opgave komt na 10 minuten terug. Goed maar onzeker: morgen terug.
+- Herhalen volgt Leitner-bakken met de intervallen 0, 1, 3, 7, 16, 35 en 75 dagen; vanaf bak 3 geldt een opgave als beheerst. Goed: één bak hoger. Fout: de opgave komt na 10 minuten terug. Er wordt niet meer naar zekerheid gevraagd (sinds 1.6).
 - Dagmix van ongeveer 10 minuten, berekend met een geschatte tijd per vorm: familie 20 s, signaal 25 s, herken 15 s, twee stappen 75 s.
   - Eerst de herhalingen, tot ongeveer 7 minuten.
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.6 (10-12-2026)
+- De vraag ‘Hoe zeker ben je?’ (gok, twijfel, zeker) is weg. Je tikt een antwoord aan en krijgt direct de terugkoppeling. Goed telt zoals ‘zeker goed’ eerder telde, fout zoals voorheen. De tellers ‘Goed maar onzeker’ op het eindscherm en in de analyse zijn vervallen. In Supabase blijft de kolom zekerheid bestaan; nieuwe pogingen krijgen daar leeg.
 
 ## Wijzigingen in 1.5 (10-12-2026)
 - Families A–E vervangen door vijf benoemde families, gelijk aan het hulpmiddel Belangmodelvragen v1.2: 1 Oplossingen (Verzoek, Middel, Precieze maat, Vage aanduiding), 2 Afwijzingen (Vermijding, Besluit of nee, Uitstel), 3 Vergelijkingen (Voorkeur, Verandering, Herhaling, Lang gekoesterd), 4 Inkledingen (Verkleiner, Collectief, Aankondiger), 5 Oordelen (Oordeel zonder maatstaf, Moeten en niet kunnen). De app toont overal de familienaam in plaats van een letter.
