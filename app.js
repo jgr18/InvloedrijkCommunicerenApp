@@ -1,4 +1,4 @@
-// Invloedrijk Communiceren App, versie 1.3
+// Invloedrijk Communiceren App, versie 1.3.1
 (function () {
   "use strict";
 
@@ -593,7 +593,7 @@
           : `<p class="meta">Installeren: open het menu van Chrome (⋮) en kies <em>App installeren</em> of <em>Toevoegen aan startscherm</em>.</p>`}
       <p class="meta">Ingelogd als ${esc(S.user.email || "")}</p>
       <button data-act="uitloggen">Uitloggen</button>
-      <p class="meta versie">Versie 1.3</p>`;
+      <p class="meta versie">Versie 1.3.1</p>`;
   }
 
   const svgBalk = `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`;
@@ -691,7 +691,7 @@
       await naInloggen();
     } catch (err) {
       console.error(err);
-      fout.textContent = "Inloggen lukte niet. Controleer je gegevens.";
+      fout.textContent = inlogFout(err);
     }
   });
 
@@ -700,6 +700,17 @@
       const f = app.querySelector("#loginFout"); if (f) f.textContent = "";
     }
   });
+
+  function inlogFout(err) {
+    const m = String((err && (err.message || err.error_description || err.msg)) || err || "");
+    const l = m.toLowerCase();
+    if (l.includes("invalid login credentials")) return "E-mailadres of wachtwoord klopt niet.";
+    if (l.includes("email not confirmed")) return "Je account is nog niet bevestigd. Maak de gebruiker in Supabase opnieuw aan met ‘Auto Confirm User’ aan.";
+    if (l.includes("invalid api key") || l.includes("no api key") || l.includes("apikey")) return "De sleutel in config.js wordt niet geaccepteerd. Kopieer de publishable key opnieuw.";
+    if (l.includes("failed to fetch") || l.includes("networkerror") || l.includes("load failed")) return "Geen verbinding met Supabase. Controleer de URL in config.js en je internetverbinding.";
+    if (l.includes("supabase is not defined") || l.includes("createclient")) return "De Supabase-bibliotheek is niet geladen. Probeer een ander netwerk of zet een adblocker uit.";
+    return "Inloggen lukte niet. Melding van Supabase: " + (m || "onbekend");
+  }
 
   async function naInloggen() {
     S.view = "laden"; render();
