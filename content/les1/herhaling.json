@@ -58,7 +58,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "lokaal",
+    "is",
+    "weer",
+    "dubbel",
+    "geboekt."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-HH-02",
@@ -114,7 +125,18 @@
       "uitleg": "advies dat zijn positie miskent."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "rooster",
+    "komt",
+    "altijd",
+    "te",
+    "laat."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-HH-03",
@@ -170,7 +192,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Je",
+    "bent",
+    "elke",
+    "keer",
+    "te",
+    "laat",
+    "bij",
+    "het",
+    "eten."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-HH-04",
@@ -226,7 +263,18 @@
       "uitleg": "doorverwijzen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "krijg",
+    "steeds",
+    "de",
+    "vervelende",
+    "klussen."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-HH-05",
@@ -282,7 +330,22 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ook",
+    "deze",
+    "keer",
+    "zijn",
+    "de",
+    "verkeerde",
+    "mensen",
+    "uitgenodigd."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-HH-06",
@@ -338,7 +401,17 @@
       "uitleg": "regel als antwoord."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "sta",
+    "altijd",
+    "op",
+    "vrijdagmiddag."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-HH-07",
@@ -394,7 +467,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Weer",
+    "is",
+    "de",
+    "beamer",
+    "in",
+    "de",
+    "aula",
+    "kapot."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-HH-08",
@@ -450,7 +536,21 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Steeds",
+    "weer",
+    "worden",
+    "mijn",
+    "docenten",
+    "ingezet",
+    "zonder",
+    "overleg."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-HH-09",
@@ -506,7 +606,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Je",
+    "zegt",
+    "altijd",
+    "op",
+    "het",
+    "laatste",
+    "moment",
+    "af."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-HH-10",
@@ -562,7 +675,22 @@
       "uitleg": "regel als antwoord."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Elke",
+    "keer",
+    "als",
+    "ik",
+    "iets",
+    "vraag,",
+    "duurt",
+    "het",
+    "weken."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-HH-11",
@@ -618,7 +746,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Alweer",
+    "is",
+    "de",
+    "factuur",
+    "niet",
+    "goed."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-HH-12",
@@ -674,7 +813,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Je",
+    "vergeet",
+    "altijd",
+    "de",
+    "vuilnis",
+    "buiten",
+    "te",
+    "zetten."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-HH-13",
@@ -730,7 +882,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "krijgen",
+    "steeds",
+    "te",
+    "weinig",
+    "lokalen",
+    "toegewezen."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-HH-14",
@@ -786,7 +950,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "herkansing",
+    "wordt",
+    "altijd",
+    "op",
+    "het",
+    "laatste",
+    "moment",
+    "ingeroosterd."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-HH-15",
@@ -842,7 +1020,21 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Je",
+    "stuurt",
+    "de",
+    "notulen",
+    "steeds",
+    "pas",
+    "na",
+    "een",
+    "week."
+   ],
+   "signaalIdx": [
+    4
+   ]
   },
   {
    "id": "L1-BP-HH-16",
@@ -898,7 +1090,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Weer",
+    "zijn",
+    "mijn",
+    "tentamenuitslagen",
+    "te",
+    "laat",
+    "gepubliceerd."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-HH-17",
@@ -954,7 +1158,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Altijd",
+    "komen",
+    "de",
+    "wijzigingen",
+    "op",
+    "vrijdagmiddag",
+    "binnen."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-HH-18",
@@ -1010,7 +1226,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Weer",
+    "is",
+    "het",
+    "concept",
+    "niet",
+    "met",
+    "mij",
+    "afgestemd."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-HH-19",
@@ -1066,7 +1295,19 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Je",
+    "hebt",
+    "het",
+    "altijd",
+    "over",
+    "je",
+    "werk."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-HH-20",
@@ -1122,7 +1363,24 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Steeds",
+    "weer",
+    "is",
+    "de",
+    "helft",
+    "van",
+    "mijn",
+    "groep",
+    "afwezig",
+    "door",
+    "stagedagen."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-HH-21",
@@ -1178,7 +1436,24 @@
       "uitleg": "verdedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Elke",
+    "keer",
+    "dat",
+    "we",
+    "iets",
+    "afspreken,",
+    "wordt",
+    "het",
+    "later",
+    "toch",
+    "anders."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-HH-22",
@@ -1234,7 +1509,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Altijd",
+    "ben",
+    "ik",
+    "degene",
+    "die",
+    "de",
+    "open",
+    "dag",
+    "regelt."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-HH-23",
@@ -1290,7 +1579,18 @@
       "uitleg": "druk zetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "ben",
+    "er",
+    "weer!",
+    "Mijn",
+    "verlof",
+    "is",
+    "voorbij."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-HH-24",
@@ -1346,7 +1646,24 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Altijd",
+    "zeggen",
+    "de",
+    "studenten",
+    "dat",
+    "het",
+    "rooster",
+    "te",
+    "vol",
+    "is."
+   ],
+   "signaalIdx": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-HH-25",
@@ -1402,7 +1719,21 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "de",
+    "mentoruren",
+    "weer",
+    "op",
+    "dinsdag",
+    "zetten?"
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-HH-26",
@@ -1458,7 +1789,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "doe",
+    "dat",
+    "soort",
+    "klussen",
+    "voortaan",
+    "nooit",
+    "meer."
+   ],
+   "signaalIdx": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-HH-27",
@@ -1514,7 +1860,20 @@
       "uitleg": "de regel negeren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "rooster",
+    "moet",
+    "altijd",
+    "eerst",
+    "langs",
+    "de",
+    "teamleider."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-HH-28",
@@ -1570,7 +1929,22 @@
       "uitleg": "belerend."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Wil",
+    "je",
+    "de",
+    "link",
+    "weer",
+    "even",
+    "sturen?",
+    "Ik",
+    "kan",
+    "hem",
+    "niet",
+    "vinden."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-HH-29",
@@ -1626,7 +2000,19 @@
       "uitleg": "verdedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Vroeger",
+    "was",
+    "het",
+    "rooster",
+    "altijd",
+    "op",
+    "tijd."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-HH-30",
@@ -1682,7 +2068,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Er",
+    "is",
+    "steeds",
+    "iets",
+    "met",
+    "de",
+    "bezetting",
+    "op",
+    "woensdag."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   }
  ]
 }

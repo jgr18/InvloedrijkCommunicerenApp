@@ -58,7 +58,20 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "hebben",
+    "een",
+    "nieuwe",
+    "planningstool",
+    "nodig."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MI-02",
@@ -114,7 +127,22 @@
       "uitleg": "vergelijken met anderen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "eigen",
+    "werkplek",
+    "op",
+    "de",
+    "afdeling."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MI-03",
@@ -170,7 +198,21 @@
       "uitleg": "zijn voorstel wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Laten",
+    "we",
+    "een",
+    "overleg",
+    "plannen",
+    "over",
+    "de",
+    "toetsweek."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-04",
@@ -226,7 +268,20 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "zoeken",
+    "een",
+    "workshop",
+    "over",
+    "feedback",
+    "geven."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-05",
@@ -282,7 +337,23 @@
       "uitleg": "zijn doel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "dashboard",
+    "met",
+    "de",
+    "bezetting",
+    "van",
+    "alle",
+    "lokalen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-06",
@@ -338,7 +409,17 @@
       "uitleg": "haar ervaring ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "vaatwasser."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-07",
@@ -394,7 +475,20 @@
       "uitleg": "zijn wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "assistent",
+    "voor",
+    "de",
+    "practica."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-08",
@@ -450,7 +544,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "denk",
+    "aan",
+    "een",
+    "handleiding",
+    "voor",
+    "het",
+    "roosterverzoek."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MI-09",
@@ -506,7 +614,22 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "denk",
+    "erover",
+    "een",
+    "personal",
+    "trainer",
+    "te",
+    "nemen."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-MI-10",
@@ -562,7 +685,20 @@
       "uitleg": "zijn voorstel wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "heidag",
+    "met",
+    "het",
+    "team."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-11",
@@ -618,7 +754,20 @@
       "uitleg": "zijn wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "digibord",
+    "in",
+    "lokaal",
+    "1.12."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-12",
@@ -674,7 +823,21 @@
       "uitleg": "de vraag wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "willen",
+    "een",
+    "coachingstraject",
+    "voor",
+    "onze",
+    "nieuwe",
+    "teamleider."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-13",
@@ -730,7 +893,22 @@
       "uitleg": "alternatief dat zijn wens wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "extra",
+    "werkcollege",
+    "in",
+    "week",
+    "5."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MI-14",
@@ -786,7 +964,21 @@
       "uitleg": "verdedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Laten",
+    "we",
+    "een",
+    "kalender",
+    "in",
+    "de",
+    "keuken",
+    "hangen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-15",
@@ -842,7 +1034,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "hebben",
+    "een",
+    "nieuw",
+    "formulier",
+    "nodig",
+    "voor",
+    "lokaalaanvragen."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MI-16",
@@ -898,7 +1105,22 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "externe",
+    "trainer",
+    "voor",
+    "ons",
+    "team."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MI-17",
@@ -954,7 +1176,19 @@
       "uitleg": "zijn wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "nieuwe",
+    "laptop."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MI-18",
@@ -1010,7 +1244,20 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "tutor",
+    "voor",
+    "de",
+    "eerstejaars."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-19",
@@ -1066,7 +1313,18 @@
       "uitleg": "jezelf als alternatief aanbieden."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "intervisiegroep",
+    "starten."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-20",
@@ -1122,7 +1380,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "hebben",
+    "een",
+    "vaste",
+    "vervangerspool",
+    "nodig."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MI-21",
@@ -1178,7 +1449,22 @@
       "uitleg": "haar wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "gedeelde",
+    "map",
+    "voor",
+    "alle",
+    "roosterverzoeken."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MI-22",
@@ -1234,7 +1520,18 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "cursus",
+    "Excel."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-23",
@@ -1290,7 +1587,18 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Is",
+    "er",
+    "morgen",
+    "een",
+    "beamer",
+    "in",
+    "lokaal",
+    "2.03?"
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-MI-24",
@@ -1346,7 +1654,22 @@
       "uitleg": "zijn ervaring ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Een",
+    "overleg",
+    "op",
+    "locatie",
+    "werkt",
+    "beter",
+    "dan",
+    "via",
+    "Teams."
+   ],
+   "signaalIdx": [
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-MI-25",
@@ -1402,7 +1725,25 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Sinds",
+    "de",
+    "nieuwe",
+    "tool",
+    "zie",
+    "ik",
+    "mijn",
+    "rooster",
+    "pas",
+    "op",
+    "het",
+    "laatste",
+    "moment."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-MI-26",
@@ -1458,7 +1799,21 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "training",
+    "van",
+    "vorig",
+    "jaar",
+    "had",
+    "geen",
+    "nut."
+   ],
+   "signaalIdx": [
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-MI-27",
@@ -1514,7 +1869,29 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Er",
+    "moet",
+    "een",
+    "tweede",
+    "beamer",
+    "in",
+    "de",
+    "collegezaal,",
+    "anders",
+    "kan",
+    "het",
+    "niet."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    8,
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "L1-BP-MI-28",
@@ -1570,7 +1947,20 @@
       "uitleg": "alternatief dat de vraag wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "team",
+    "wil",
+    "een",
+    "eigen",
+    "koffieruimte."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-MI-29",
@@ -1626,7 +2016,21 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kom",
+    "terug",
+    "op",
+    "die",
+    "nieuwe",
+    "tool."
+   ],
+   "signaalIdx": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MI-30",
@@ -1682,7 +2086,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zoek",
+    "iets",
+    "met",
+    "teambuilding."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   }
  ]
 }

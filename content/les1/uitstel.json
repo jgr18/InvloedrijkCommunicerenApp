@@ -58,7 +58,22 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "er",
+    "nog",
+    "even",
+    "over",
+    "nadenken."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-UI-02",
@@ -114,7 +129,19 @@
       "uitleg": "geruststellen zonder onderzoek."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kom",
+    "erop",
+    "terug."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-UI-03",
@@ -170,7 +197,19 @@
       "uitleg": "geruststellen zonder onderzoek."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Laten",
+    "we",
+    "het",
+    "volgende",
+    "week",
+    "bekijken."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-UI-04",
@@ -226,7 +265,23 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "het",
+    "verhuisplan",
+    "nog",
+    "even",
+    "laten",
+    "bezinken."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-UI-05",
@@ -282,7 +337,21 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "besluiten",
+    "pas",
+    "na",
+    "de",
+    "zomer."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-UI-06",
@@ -338,7 +407,22 @@
       "uitleg": "vergelijken met anderen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "laat",
+    "het",
+    "je",
+    "nog",
+    "weten."
+   ],
+   "signaalIdx": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-UI-07",
@@ -394,7 +478,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Laten",
+    "we",
+    "het",
+    "besluit",
+    "uitstellen",
+    "tot",
+    "de",
+    "volgende",
+    "vergadering."
+   ],
+   "signaalIdx": [
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-UI-08",
@@ -450,7 +549,24 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "weet",
+    "nog",
+    "niet",
+    "of",
+    "ik",
+    "meega",
+    "op",
+    "vakantie."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-UI-09",
@@ -506,7 +622,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "er",
+    "nog",
+    "een",
+    "nachtje",
+    "over",
+    "slapen."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-UI-10",
@@ -562,7 +694,23 @@
       "uitleg": "jezelf verkopen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Stuur",
+    "het",
+    "maar",
+    "op,",
+    "dan",
+    "kijk",
+    "ik",
+    "ernaar."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-UI-11",
@@ -618,7 +766,29 @@
       "uitleg": "haar prioriteit wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "denk",
+    "er",
+    "nog",
+    "over",
+    "na",
+    "of",
+    "ik",
+    "de",
+    "minor",
+    "wil",
+    "geven."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-UI-12",
@@ -674,7 +844,19 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Laten",
+    "we",
+    "het",
+    "er",
+    "later",
+    "over",
+    "hebben."
+   ],
+   "signaalIdx": [
+    4
+   ]
   },
   {
    "id": "L1-BP-UI-13",
@@ -730,7 +912,21 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "het",
+    "eerst",
+    "met",
+    "de",
+    "directeur",
+    "bespreken."
+   ],
+   "signaalIdx": [
+    3,
+    7
+   ]
   },
   {
    "id": "L1-BP-UI-14",
@@ -786,7 +982,25 @@
       "uitleg": "de concurrent afkraken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "hebben",
+    "nog",
+    "meer",
+    "offertes",
+    "opgevraagd;",
+    "we",
+    "laten",
+    "het",
+    "weten."
+   ],
+   "signaalIdx": [
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "L1-BP-UI-15",
@@ -842,7 +1056,25 @@
       "uitleg": "geruststellen zonder onderzoek."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "weet",
+    "het",
+    "nog",
+    "niet;",
+    "ik",
+    "wil",
+    "eerst",
+    "de",
+    "nieuwe",
+    "studiegids",
+    "zien."
+   ],
+   "signaalIdx": [
+    7,
+    11
+   ]
   },
   {
    "id": "L1-BP-UI-16",
@@ -898,7 +1130,21 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Samen",
+    "een",
+    "bedrijf",
+    "beginnen?",
+    "Misschien",
+    "volgend",
+    "jaar."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-UI-17",
@@ -954,7 +1200,23 @@
       "uitleg": "overtuigen zonder onderzoek."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kom",
+    "er",
+    "na",
+    "de",
+    "toetsweek",
+    "op",
+    "terug."
+   ],
+   "signaalIdx": [
+    1,
+    2,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-UI-18",
@@ -1010,7 +1272,23 @@
       "uitleg": "de afweging wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "wachten",
+    "even",
+    "af",
+    "hoe",
+    "de",
+    "pilot",
+    "loopt."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-UI-19",
@@ -1066,7 +1344,25 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "er",
+    "nog",
+    "even",
+    "met",
+    "mijn",
+    "collega’s",
+    "over",
+    "praten."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    8,
+    9
+   ]
   },
   {
    "id": "L1-BP-UI-20",
@@ -1122,7 +1418,20 @@
       "uitleg": "geruststellen zonder onderzoek."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Daar",
+    "wil",
+    "ik",
+    "nu",
+    "niet",
+    "over",
+    "beslissen."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-UI-21",
@@ -1178,7 +1487,22 @@
       "uitleg": "regel als druk."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kan",
+    "nu",
+    "nog",
+    "geen",
+    "ja",
+    "zeggen."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-UI-22",
@@ -1234,7 +1558,24 @@
       "uitleg": "druk zetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Interessant",
+    "voorstel.",
+    "We",
+    "nemen",
+    "het",
+    "mee",
+    "naar",
+    "ons",
+    "overleg."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-UI-23",
@@ -1290,7 +1631,23 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kom",
+    "zo",
+    "bij",
+    "je",
+    "terug;",
+    "ik",
+    "zit",
+    "nog",
+    "even",
+    "in",
+    "een",
+    "gesprek."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-UI-24",
@@ -1346,7 +1703,26 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Daar",
+    "denk",
+    "ik",
+    "niet",
+    "meer",
+    "over",
+    "na:",
+    "ik",
+    "doe",
+    "het",
+    "niet."
+   ],
+   "signaalIdx": [
+    7,
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "L1-BP-UI-25",
@@ -1402,7 +1778,25 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "de",
+    "beslissing",
+    "over",
+    "mijn",
+    "rooster",
+    "uitstellen",
+    "tot",
+    "na",
+    "mijn",
+    "vakantie?"
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-UI-26",
@@ -1458,7 +1852,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Steeds",
+    "weer",
+    "wordt",
+    "het",
+    "besluit",
+    "uitgesteld."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-UI-27",
@@ -1514,7 +1920,23 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "het",
+    "uiterlijk",
+    "over",
+    "twee",
+    "weken",
+    "weten."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-UI-28",
@@ -1570,7 +1992,29 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "het",
+    "eerst",
+    "aan",
+    "de",
+    "examencommissie",
+    "voorleggen;",
+    "dat",
+    "is",
+    "de",
+    "regel."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    8,
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "L1-BP-UI-29",
@@ -1626,7 +2070,19 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "niet",
+    "weer",
+    "overhaast",
+    "beslissen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-UI-30",
@@ -1682,7 +2138,25 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Later",
+    "dit",
+    "jaar",
+    "moet",
+    "het",
+    "eindelijk",
+    "gebeuren:",
+    "de",
+    "nieuwe",
+    "roostertool."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5,
+    6
+   ]
   }
  ]
 }

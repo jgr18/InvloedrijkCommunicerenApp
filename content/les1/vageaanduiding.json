@@ -58,7 +58,19 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "iets",
+    "met",
+    "teamontwikkeling",
+    "doen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-02",
@@ -114,7 +126,23 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Er",
+    "moet",
+    "zoiets",
+    "als",
+    "een",
+    "overzicht",
+    "komen",
+    "van",
+    "alle",
+    "toetsen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-03",
@@ -170,7 +198,21 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "zoeken",
+    "een",
+    "soort",
+    "coaching",
+    "voor",
+    "ons",
+    "managementteam."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-04",
@@ -226,7 +268,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "iets",
+    "anders",
+    "met",
+    "mijn",
+    "leven."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-05",
@@ -282,7 +337,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Er",
+    "is",
+    "iets",
+    "met",
+    "de",
+    "bezetting",
+    "van",
+    "de",
+    "practicumlokalen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-06",
@@ -338,7 +408,25 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zoek",
+    "een",
+    "soort",
+    "systeem",
+    "voor",
+    "de",
+    "verdeling",
+    "van",
+    "de",
+    "open",
+    "dagen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-07",
@@ -394,7 +482,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "iets",
+    "doen",
+    "aan",
+    "de",
+    "motivatie",
+    "van",
+    "mijn",
+    "tweedejaars."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VG-08",
@@ -450,7 +555,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "iets",
+    "met",
+    "mijn",
+    "conditie."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-09",
@@ -506,7 +623,18 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "willen",
+    "iets",
+    "met",
+    "feedbackcultuur."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-10",
@@ -562,7 +690,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Er",
+    "moet",
+    "een",
+    "soort",
+    "regel",
+    "komen",
+    "voor",
+    "last-minutewijzigingen."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VG-11",
@@ -618,7 +761,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "voel",
+    "dat",
+    "er",
+    "iets",
+    "niet",
+    "klopt",
+    "in",
+    "mijn",
+    "groep."
+   ],
+   "signaalIdx": [
+    4
+   ]
   },
   {
    "id": "L1-BP-VG-12",
@@ -674,7 +832,20 @@
       "uitleg": "haar wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "iets",
+    "aan",
+    "de",
+    "tuin",
+    "doen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-13",
@@ -730,7 +901,20 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "hebben",
+    "zoiets",
+    "als",
+    "een",
+    "kwartiermaker",
+    "nodig."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-14",
@@ -786,7 +970,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Er",
+    "is",
+    "gedoe",
+    "rond",
+    "de",
+    "toetsweek."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-15",
@@ -842,7 +1038,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "zoeken",
+    "een",
+    "soort",
+    "opfriscursus",
+    "voor",
+    "de",
+    "senioren."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-16",
@@ -898,7 +1108,22 @@
       "uitleg": "zijn wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "iets",
+    "meer",
+    "ruimte",
+    "in",
+    "mijn",
+    "week."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VG-17",
@@ -954,7 +1179,23 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Er",
+    "moet",
+    "iets",
+    "gebeuren",
+    "met",
+    "de",
+    "communicatie",
+    "naar",
+    "studenten."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VG-18",
@@ -1010,7 +1251,19 @@
       "uitleg": "zijn wens verkleinen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "iets",
+    "creatiefs",
+    "gaan",
+    "doen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-19",
@@ -1066,7 +1319,24 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zoek",
+    "iets",
+    "om",
+    "het",
+    "verzuim",
+    "in",
+    "mijn",
+    "team",
+    "te",
+    "verlagen."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-20",
@@ -1122,7 +1392,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Er",
+    "is",
+    "iets",
+    "met",
+    "mijn",
+    "rooster",
+    "op",
+    "donderdag."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-21",
@@ -1178,7 +1462,23 @@
       "uitleg": "afdoen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "willen",
+    "zoiets",
+    "als",
+    "een",
+    "kick-off",
+    "voor",
+    "het",
+    "nieuwe",
+    "jaar."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VG-22",
@@ -1234,7 +1534,21 @@
       "uitleg": "verdedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "iets",
+    "meer",
+    "rust",
+    "in",
+    "huis."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VG-23",
@@ -1290,7 +1604,17 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Is",
+    "er",
+    "iets",
+    "veranderd",
+    "aan",
+    "mijn",
+    "rooster?"
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-VG-24",
@@ -1346,7 +1670,23 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "doe",
+    "het",
+    "een",
+    "of",
+    "andere",
+    "keer",
+    "wel."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-VG-25",
@@ -1402,7 +1742,20 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "is",
+    "een",
+    "soort",
+    "chaos",
+    "op",
+    "het",
+    "roosterbureau."
+   ],
+   "signaalIdx": [
+    4
+   ]
   },
   {
    "id": "L1-BP-VG-26",
@@ -1458,7 +1811,19 @@
       "uitleg": "ompraten met een compliment."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "stop",
+    "met",
+    "dat",
+    "soort",
+    "klussen."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VG-27",
@@ -1514,7 +1879,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Echt",
+    "iedereen",
+    "heeft",
+    "wel",
+    "iets",
+    "aan",
+    "te",
+    "merken",
+    "op",
+    "het",
+    "rooster."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VG-28",
@@ -1570,7 +1952,23 @@
       "uitleg": "belerend."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "heb",
+    "zo’n",
+    "twee",
+    "uur",
+    "nodig",
+    "voor",
+    "de",
+    "toets;",
+    "iets",
+    "meer",
+    "mag",
+    "ook."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-VG-29",
@@ -1626,7 +2024,22 @@
       "uitleg": "haar grens negeren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "soort",
+    "wijzigingen",
+    "mag",
+    "niet",
+    "meer",
+    "na",
+    "woensdag."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-VG-30",
@@ -1682,7 +2095,27 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zeg",
+    "het",
+    "maar",
+    "gewoon:",
+    "er",
+    "is",
+    "iets",
+    "wat",
+    "me",
+    "dwarszit."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   }
  ]
 }

@@ -58,7 +58,18 @@
       "uitleg": "vergelijken met anderen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Iedereen",
+    "klaagt",
+    "over",
+    "het",
+    "nieuwe",
+    "rooster."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-VS-02",
@@ -114,7 +125,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Zelfs",
+    "de",
+    "directeur",
+    "vindt",
+    "dat",
+    "de",
+    "toetsweek",
+    "anders",
+    "moet."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VS-03",
@@ -170,7 +197,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Echt",
+    "niemand",
+    "snapt",
+    "dat",
+    "nieuwe",
+    "formulier."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VS-04",
@@ -226,7 +265,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Onze",
+    "medewerkers",
+    "zeggen",
+    "ook",
+    "dat",
+    "ze",
+    "meer",
+    "begeleiding",
+    "nodig",
+    "hebben."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VS-05",
@@ -282,7 +337,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Iedereen",
+    "vindt",
+    "dat",
+    "je",
+    "te",
+    "hard",
+    "werkt."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-VS-06",
@@ -338,7 +405,25 @@
       "uitleg": "advies."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "studenten",
+    "zeggen",
+    "ook",
+    "dat",
+    "dit",
+    "lokaal",
+    "te",
+    "klein",
+    "is."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VS-07",
@@ -394,7 +479,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "hele",
+    "team",
+    "is",
+    "echt",
+    "op."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    4
+   ]
   },
   {
    "id": "L1-BP-VS-08",
@@ -450,7 +549,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Zelfs",
+    "de",
+    "conciërge",
+    "weet",
+    "niet",
+    "meer",
+    "welk",
+    "lokaal",
+    "vrij",
+    "is."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VS-09",
@@ -506,7 +622,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Echt",
+    "iedereen",
+    "gaat",
+    "tegenwoordig",
+    "op",
+    "een",
+    "cursus",
+    "mindfulness."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VS-10",
@@ -562,7 +692,22 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Alle",
+    "docenten",
+    "willen",
+    "de",
+    "herkansingen",
+    "in",
+    "de",
+    "laatste",
+    "week."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VS-11",
@@ -618,7 +763,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Echt",
+    "alle",
+    "leidinggevenden",
+    "worstelen",
+    "met",
+    "verzuimgesprekken."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VS-12",
@@ -674,7 +831,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "opleidingsmanager",
+    "zegt",
+    "ook",
+    "dat",
+    "het",
+    "rooster",
+    "te",
+    "laat",
+    "is."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VS-13",
@@ -730,7 +903,25 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Zelfs",
+    "mijn",
+    "moeder",
+    "vindt",
+    "dat",
+    "we",
+    "een",
+    "grotere",
+    "auto",
+    "nodig",
+    "hebben."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VS-14",
@@ -786,7 +977,20 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Iedereen",
+    "weet",
+    "dat",
+    "de",
+    "maandagochtend",
+    "niet",
+    "werkt."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VS-15",
@@ -842,7 +1046,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Echt",
+    "elke",
+    "opleiding",
+    "heeft",
+    "last",
+    "van",
+    "de",
+    "nieuwe",
+    "tool."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VS-16",
@@ -898,7 +1117,24 @@
       "uitleg": "advies."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Zelfs",
+    "onze",
+    "klanten",
+    "merken",
+    "dat",
+    "het",
+    "team",
+    "niet",
+    "goed",
+    "samenwerkt."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VS-17",
@@ -954,7 +1190,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Iedereen",
+    "zegt",
+    "dat",
+    "ik",
+    "een",
+    "nieuwe",
+    "baan",
+    "moet",
+    "zoeken."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VS-18",
@@ -1010,7 +1261,26 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ook",
+    "de",
+    "examencommissie",
+    "vindt",
+    "dat",
+    "de",
+    "toetsen",
+    "te",
+    "dicht",
+    "op",
+    "elkaar",
+    "zitten."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VS-19",
@@ -1066,7 +1336,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Echt",
+    "alle",
+    "mentoren",
+    "hebben",
+    "het",
+    "te",
+    "druk."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VS-20",
@@ -1122,7 +1405,18 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Iedereen",
+    "vindt",
+    "de",
+    "nieuwe",
+    "roosterapp",
+    "onduidelijk."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-VS-21",
@@ -1178,7 +1472,25 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "buren",
+    "zeggen",
+    "ook",
+    "dat",
+    "onze",
+    "hond",
+    "te",
+    "veel",
+    "blaft."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VS-22",
@@ -1234,7 +1546,23 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Zelfs",
+    "de",
+    "stagebedrijven",
+    "vragen",
+    "of",
+    "de",
+    "lessen",
+    "anders",
+    "kunnen."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VS-23",
@@ -1290,7 +1618,18 @@
       "uitleg": "afstandelijk."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Echt",
+    "bedankt",
+    "voor",
+    "je",
+    "hulp",
+    "met",
+    "het",
+    "rooster."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-VS-24",
@@ -1346,7 +1685,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Echt",
+    "weer",
+    "hetzelfde",
+    "probleem",
+    "met",
+    "de",
+    "lokalen."
+   ],
+   "signaalIdx": [
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VS-25",
@@ -1402,7 +1754,23 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "team",
+    "vindt",
+    "echt",
+    "dat",
+    "de",
+    "vergaderingen",
+    "korter",
+    "moeten."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VS-26",
@@ -1458,7 +1826,28 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zeg",
+    "het",
+    "maar",
+    "gewoon:",
+    "dit",
+    "rooster",
+    "is",
+    "voor",
+    "mij",
+    "niet",
+    "werkbaar."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VS-27",
@@ -1514,7 +1903,17 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "overleg",
+    "is",
+    "echt",
+    "zinloos."
+   ],
+   "signaalIdx": [
+    4
+   ]
   },
   {
    "id": "L1-BP-VS-28",
@@ -1570,7 +1969,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "echt",
+    "even",
+    "naar",
+    "mijn",
+    "rooster",
+    "kijken?"
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VS-29",
@@ -1626,7 +2039,20 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "studenten",
+    "zeggen",
+    "dat",
+    "het",
+    "lokaal",
+    "vanmiddag",
+    "op",
+    "slot",
+    "zit."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-VS-30",
@@ -1682,7 +2108,25 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Echt,",
+    "dit",
+    "jaar",
+    "moet",
+    "de",
+    "toetsplanning",
+    "eindelijk",
+    "op",
+    "orde",
+    "zijn."
+   ],
+   "signaalIdx": [
+    1,
+    2,
+    3,
+    6
+   ]
   }
  ]
 }

@@ -58,7 +58,27 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "moet",
+    "het",
+    "rooster",
+    "nu",
+    "echt",
+    "op",
+    "tijd",
+    "zijn."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-LG-02",
@@ -114,7 +134,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eindelijk",
+    "krijg",
+    "ik",
+    "mijn",
+    "eigen",
+    "vak."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-LG-03",
@@ -170,7 +201,23 @@
       "uitleg": "haar wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "gaan",
+    "we",
+    "nu",
+    "echt",
+    "op",
+    "vakantie."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-LG-04",
@@ -226,7 +273,23 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "moet",
+    "het",
+    "eindelijk",
+    "lukken",
+    "met",
+    "de",
+    "cultuurverandering."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-LG-05",
@@ -282,7 +345,19 @@
       "uitleg": "regel als antwoord."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eindelijk",
+    "heb",
+    "ik",
+    "tijd",
+    "voor",
+    "mijn",
+    "onderzoek."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-LG-06",
@@ -338,7 +413,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "moet",
+    "de",
+    "werkdruk",
+    "nu",
+    "echt",
+    "omlaag."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-LG-07",
@@ -394,7 +486,20 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "ga",
+    "ik",
+    "eindelijk",
+    "de",
+    "deeltijdopleiding",
+    "opzetten."
+   ],
+   "signaalIdx": [
+    0,
+    3
+   ]
   },
   {
    "id": "L1-BP-LG-08",
@@ -450,7 +555,22 @@
       "uitleg": "zijn doel verkleinen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "ga",
+    "ik",
+    "eindelijk",
+    "die",
+    "marathon",
+    "lopen."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    4
+   ]
   },
   {
    "id": "L1-BP-LG-09",
@@ -506,7 +626,22 @@
       "uitleg": "haar wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "moet",
+    "het",
+    "archief",
+    "eindelijk",
+    "eens",
+    "op",
+    "orde."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    4
+   ]
   },
   {
    "id": "L1-BP-LG-10",
@@ -562,7 +697,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "willen",
+    "we",
+    "nu",
+    "echt",
+    "een",
+    "goede",
+    "onboarding."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-LG-11",
@@ -618,7 +770,16 @@
       "uitleg": "haar wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eindelijk",
+    "gaan",
+    "we",
+    "verbouwen."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-LG-12",
@@ -674,7 +835,25 @@
       "uitleg": "zijn doel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "moet",
+    "de",
+    "samenwerking",
+    "met",
+    "Deventer",
+    "echt",
+    "van",
+    "de",
+    "grond",
+    "komen."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    6
+   ]
   },
   {
    "id": "L1-BP-LG-13",
@@ -730,7 +909,27 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "wil",
+    "ik",
+    "nu",
+    "echt",
+    "mijn",
+    "nakijkwerk",
+    "op",
+    "tijd",
+    "af",
+    "hebben."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-LG-14",
@@ -786,7 +985,18 @@
       "uitleg": "zijn wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eindelijk",
+    "komt",
+    "er",
+    "een",
+    "nieuwe",
+    "roostertool."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-LG-15",
@@ -842,7 +1052,23 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "moet",
+    "het",
+    "echt",
+    "anders",
+    "met",
+    "de",
+    "klantgesprekken."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-LG-16",
@@ -898,7 +1124,27 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "moet",
+    "het",
+    "eindelijk",
+    "lukken",
+    "met",
+    "de",
+    "excursie",
+    "naar",
+    "Brussel."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-LG-17",
@@ -954,7 +1200,21 @@
       "uitleg": "zijn wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eindelijk",
+    "krijgen",
+    "we",
+    "een",
+    "vaste",
+    "roostermaker",
+    "voor",
+    "ons",
+    "team."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-LG-18",
@@ -1010,7 +1270,20 @@
       "uitleg": "zijn doel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "ga",
+    "ik",
+    "eindelijk",
+    "mijn",
+    "rijbewijs",
+    "halen."
+   ],
+   "signaalIdx": [
+    0,
+    3
+   ]
   },
   {
    "id": "L1-BP-LG-19",
@@ -1066,7 +1339,26 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "moet",
+    "de",
+    "toetsplanning",
+    "nu",
+    "echt",
+    "eerder",
+    "rond",
+    "zijn."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-LG-20",
@@ -1122,7 +1414,18 @@
       "uitleg": "haar wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eindelijk",
+    "hebben",
+    "we",
+    "een",
+    "weekend",
+    "samen."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-LG-21",
@@ -1178,7 +1481,22 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "gaat",
+    "het",
+    "eindelijk",
+    "gebeuren:",
+    "mijn",
+    "vak",
+    "wordt",
+    "geaccrediteerd."
+   ],
+   "signaalIdx": [
+    0,
+    3
+   ]
   },
   {
    "id": "L1-BP-LG-22",
@@ -1234,7 +1552,23 @@
       "uitleg": "de maatstaf wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "moet",
+    "de",
+    "leiderschapstraining",
+    "eindelijk",
+    "effect",
+    "hebben."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    5
+   ]
   },
   {
    "id": "L1-BP-LG-23",
@@ -1290,7 +1624,17 @@
       "uitleg": "ongevraagd oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eindelijk,",
+    "je",
+    "bent",
+    "er!",
+    "Zullen",
+    "we",
+    "beginnen?"
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-LG-24",
@@ -1346,7 +1690,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "stop",
+    "ik",
+    "er",
+    "echt",
+    "mee."
+   ],
+   "signaalIdx": [
+    1,
+    5
+   ]
   },
   {
    "id": "L1-BP-LG-25",
@@ -1402,7 +1758,25 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "moet",
+    "het",
+    "rooster",
+    "volgens",
+    "de",
+    "cao",
+    "vóór",
+    "1",
+    "juni",
+    "bekend",
+    "zijn."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-LG-26",
@@ -1458,7 +1832,22 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "nu",
+    "echt",
+    "even",
+    "naar",
+    "mijn",
+    "rooster",
+    "kijken?"
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-LG-27",
@@ -1514,7 +1903,22 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "ga",
+    "het",
+    "nu",
+    "echt",
+    "eens",
+    "bekijken,",
+    "volgende",
+    "week."
+   ],
+   "signaalIdx": [
+    7,
+    8
+   ]
   },
   {
    "id": "L1-BP-LG-28",
@@ -1570,7 +1974,28 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eindelijk",
+    "durf",
+    "ik",
+    "het",
+    "te",
+    "zeggen:",
+    "ik",
+    "voel",
+    "me",
+    "niet",
+    "gesteund."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-LG-29",
@@ -1626,7 +2051,18 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "rooster",
+    "is",
+    "eindelijk",
+    "gepubliceerd;",
+    "klopt",
+    "mijn",
+    "lokaal?"
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-LG-30",
@@ -1682,7 +2118,25 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "is",
+    "het",
+    "echt",
+    "de",
+    "derde",
+    "keer",
+    "dat",
+    "mijn",
+    "lokaal",
+    "verandert."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6
+   ]
   }
  ]
 }

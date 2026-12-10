@@ -58,7 +58,26 @@
       "uitleg": "zijn ervaring wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "ben",
+    "ik",
+    "niet",
+    "blij",
+    "met",
+    "hoe",
+    "het",
+    "rooster",
+    "tot",
+    "stand",
+    "komt."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-AK-02",
@@ -114,7 +133,30 @@
       "uitleg": "geruststellen zonder onderzoek."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zeg",
+    "het",
+    "maar",
+    "gewoon:",
+    "ik",
+    "heb",
+    "er",
+    "geen",
+    "vertrouwen",
+    "in",
+    "dat",
+    "dit",
+    "lukt."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-AK-03",
@@ -170,7 +212,28 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Om",
+    "eerlijk",
+    "te",
+    "zijn",
+    "voel",
+    "ik",
+    "me",
+    "een",
+    "beetje",
+    "overvallen",
+    "door",
+    "deze",
+    "taak."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-AK-04",
@@ -226,7 +289,23 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "twijfel",
+    "ik",
+    "of",
+    "jouw",
+    "aanpak",
+    "bij",
+    "ons",
+    "past."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-AK-05",
@@ -282,7 +361,26 @@
       "uitleg": "haar ervaring ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zeg",
+    "het",
+    "maar",
+    "gewoon:",
+    "ik",
+    "voel",
+    "me",
+    "niet",
+    "gehoord."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-AK-06",
@@ -338,7 +436,30 @@
       "uitleg": "verdedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Om",
+    "eerlijk",
+    "te",
+    "zijn",
+    "begrijp",
+    "ik",
+    "niet",
+    "waarom",
+    "mijn",
+    "vak",
+    "naar",
+    "de",
+    "avond",
+    "is",
+    "verplaatst."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-AK-07",
@@ -394,7 +515,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "snap",
+    "ik",
+    "niet",
+    "waarom",
+    "dit",
+    "bij",
+    "mij",
+    "terechtkomt."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-AK-08",
@@ -450,7 +587,25 @@
       "uitleg": "haar ervaring ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "niet",
+    "zeuren,",
+    "maar",
+    "de",
+    "werkverdeling",
+    "is",
+    "scheef."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-AK-09",
@@ -506,7 +661,27 @@
       "uitleg": "zijn gevoel wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "vond",
+    "ik",
+    "het",
+    "niet",
+    "leuk",
+    "dat",
+    "je",
+    "niet",
+    "op",
+    "mijn",
+    "verjaardag",
+    "kwam."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-AK-10",
@@ -562,7 +737,26 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zeg",
+    "het",
+    "maar",
+    "gewoon:",
+    "de",
+    "toetsweek",
+    "is",
+    "slecht",
+    "georganiseerd."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-AK-11",
@@ -618,7 +812,27 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Om",
+    "eerlijk",
+    "te",
+    "zijn",
+    "hadden",
+    "we",
+    "meer",
+    "verwacht",
+    "van",
+    "de",
+    "eerste",
+    "sessie."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-AK-12",
@@ -674,7 +888,24 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "even",
+    "iets",
+    "kwijt",
+    "over",
+    "de",
+    "vakantieplannen."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-AK-13",
@@ -730,7 +961,30 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Niet",
+    "om",
+    "moeilijk",
+    "te",
+    "doen,",
+    "maar",
+    "het",
+    "concept",
+    "klopt",
+    "niet",
+    "voor",
+    "mijn",
+    "team."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-AK-14",
@@ -786,7 +1040,23 @@
       "uitleg": "de kant van de ander kiezen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "voel",
+    "ik",
+    "me",
+    "niet",
+    "gesteund",
+    "door",
+    "de",
+    "teamleider."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-AK-15",
@@ -842,7 +1112,27 @@
       "uitleg": "verdedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zeg",
+    "het",
+    "maar",
+    "even:",
+    "jouw",
+    "mails",
+    "zijn",
+    "soms",
+    "erg",
+    "kortaf."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-AK-16",
@@ -898,7 +1188,27 @@
       "uitleg": "zijn probleem ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Om",
+    "eerlijk",
+    "te",
+    "zijn",
+    "vond",
+    "ik",
+    "de",
+    "offerte",
+    "aan",
+    "de",
+    "hoge",
+    "kant."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-AK-17",
@@ -954,7 +1264,30 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "niet",
+    "zeuren,",
+    "maar",
+    "ik",
+    "voel",
+    "me",
+    "een",
+    "beetje",
+    "vergeten",
+    "bij",
+    "de",
+    "planning."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-AK-18",
@@ -1010,7 +1343,25 @@
       "uitleg": "ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "heb",
+    "ik",
+    "het",
+    "moeilijk",
+    "met",
+    "hoe",
+    "het",
+    "tussen",
+    "ons",
+    "gaat."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-AK-19",
@@ -1066,7 +1417,29 @@
       "uitleg": "haar gevoel wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Om",
+    "eerlijk",
+    "te",
+    "zijn",
+    "heb",
+    "ik",
+    "geen",
+    "zin",
+    "in",
+    "dat",
+    "gesprek",
+    "met",
+    "de",
+    "opleidingsmanager."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-AK-20",
@@ -1122,7 +1495,29 @@
       "uitleg": "zijn probleem wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zeg",
+    "het",
+    "maar",
+    "eerlijk:",
+    "ik",
+    "ben",
+    "niet",
+    "blij",
+    "met",
+    "de",
+    "nieuwe",
+    "werkplekken."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-AK-21",
@@ -1178,7 +1573,28 @@
       "uitleg": "haar gevoel ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "eerlijk",
+    "zijn:",
+    "ik",
+    "zie",
+    "op",
+    "tegen",
+    "het",
+    "weekend",
+    "bij",
+    "je",
+    "ouders."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-AK-22",
@@ -1234,7 +1650,30 @@
       "uitleg": "de last bij hem leggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Niet",
+    "om",
+    "lastig",
+    "te",
+    "zijn,",
+    "maar",
+    "ik",
+    "vind",
+    "de",
+    "communicatie",
+    "over",
+    "roosterwijzigingen",
+    "onduidelijk."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-AK-23",
@@ -1290,7 +1729,23 @@
       "uitleg": "afwimpelen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "weet",
+    "ik",
+    "het",
+    "lokaalnummer",
+    "niet",
+    "meer;",
+    "welk",
+    "was",
+    "het",
+    "ook",
+    "alweer?"
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-AK-24",
@@ -1346,7 +1801,24 @@
       "uitleg": "je eigen werk wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "is",
+    "eerlijk:",
+    "het",
+    "nieuwe",
+    "rooster",
+    "is",
+    "beter",
+    "dan",
+    "het",
+    "oude."
+   ],
+   "signaalIdx": [
+    7,
+    8
+   ]
   },
   {
    "id": "L1-BP-AK-25",
@@ -1402,7 +1874,19 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "vind",
+    "het",
+    "eerlijk",
+    "als",
+    "iedereen",
+    "één",
+    "avond",
+    "lesgeeft."
+   ],
+   "signaalIdx": null
   },
   {
    "id": "L1-BP-AK-26",
@@ -1458,7 +1942,25 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "waar,",
+    "iedereen",
+    "in",
+    "mijn",
+    "team",
+    "is",
+    "boos",
+    "over",
+    "de",
+    "toetsweek."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-AK-27",
@@ -1514,7 +2016,24 @@
       "uitleg": "geruststellen zonder onderzoek."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "wil",
+    "ik",
+    "er",
+    "nog",
+    "even",
+    "over",
+    "nadenken."
+   ],
+   "signaalIdx": [
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "L1-BP-AK-28",
@@ -1570,7 +2089,24 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Om",
+    "eerlijk",
+    "te",
+    "zijn",
+    "heb",
+    "ik",
+    "de",
+    "mail",
+    "nog",
+    "niet",
+    "gelezen;",
+    "wat",
+    "stond",
+    "erin?"
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-AK-29",
@@ -1626,7 +2162,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "eerlijkste",
+    "is",
+    "als",
+    "we",
+    "loten",
+    "wie",
+    "de",
+    "open",
+    "dag",
+    "draait."
+   ],
+   "signaalIdx": [
+    5
+   ]
   },
   {
    "id": "L1-BP-AK-30",
@@ -1682,7 +2234,30 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Een",
+    "eerlijke",
+    "verdeling",
+    "van",
+    "de",
+    "zware",
+    "groepen:",
+    "daar",
+    "wacht",
+    "ik",
+    "al",
+    "jaren",
+    "op."
+   ],
+   "signaalIdx": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
   }
  ]
 }

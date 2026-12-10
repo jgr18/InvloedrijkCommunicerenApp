@@ -58,7 +58,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "team",
+    "vindt",
+    "dat",
+    "de",
+    "toetsweek",
+    "te",
+    "vol",
+    "zit."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-02",
@@ -114,7 +130,23 @@
       "uitleg": "hun wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Wij",
+    "als",
+    "vakgroep",
+    "willen",
+    "een",
+    "vaste",
+    "dag",
+    "voor",
+    "overleg."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-03",
@@ -170,7 +202,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "mensen",
+    "willen",
+    "meer",
+    "praktijk",
+    "en",
+    "minder",
+    "theorie."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-04",
@@ -226,7 +273,22 @@
       "uitleg": "hun wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "kinderen",
+    "willen",
+    "dit",
+    "jaar",
+    "naar",
+    "een",
+    "camping."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-05",
@@ -282,7 +344,21 @@
       "uitleg": "regel als antwoord."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "docenten",
+    "willen",
+    "het",
+    "rooster",
+    "eerder",
+    "hebben."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-06",
@@ -338,7 +414,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "mensen",
+    "zijn",
+    "het",
+    "niet",
+    "eens",
+    "met",
+    "de",
+    "nieuwe",
+    "verdeling."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-NA-07",
@@ -394,7 +486,26 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Wij",
+    "van",
+    "het",
+    "secretariaat",
+    "willen",
+    "niet",
+    "meer",
+    "gebeld",
+    "worden",
+    "over",
+    "roosters."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-NA-08",
@@ -450,7 +561,22 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Onze",
+    "directie",
+    "wil",
+    "binnen",
+    "een",
+    "halfjaar",
+    "resultaten",
+    "zien."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-09",
@@ -506,7 +632,23 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "studenten",
+    "willen",
+    "liever",
+    "geen",
+    "lessen",
+    "na",
+    "vier",
+    "uur."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-10",
@@ -562,7 +704,23 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Je",
+    "moeder",
+    "vindt",
+    "dat",
+    "we",
+    "vaker",
+    "langs",
+    "moeten",
+    "komen."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-11",
@@ -618,7 +776,25 @@
       "uitleg": "hun wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Voor",
+    "ons",
+    "team",
+    "is",
+    "het",
+    "belangrijk",
+    "dat",
+    "we",
+    "de",
+    "vrijdag",
+    "houden."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-12",
@@ -674,7 +850,23 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "collega’s",
+    "vinden",
+    "dat",
+    "ik",
+    "te",
+    "veel",
+    "uren",
+    "krijg."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-13",
@@ -730,7 +922,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "management",
+    "wil",
+    "dat",
+    "iedereen",
+    "dezelfde",
+    "training",
+    "krijgt."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-14",
@@ -786,7 +993,21 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "opleidingsmanagers",
+    "willen",
+    "inzage",
+    "in",
+    "alle",
+    "roosters."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-15",
@@ -842,7 +1063,24 @@
       "uitleg": "de groep tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "rest",
+    "van",
+    "de",
+    "groep",
+    "wil",
+    "naar",
+    "Barcelona."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-NA-16",
@@ -898,7 +1136,20 @@
       "uitleg": "afdoen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "docenten",
+    "hebben",
+    "behoefte",
+    "aan",
+    "meer",
+    "duidelijkheid."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-NA-17",
@@ -954,7 +1205,22 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Onze",
+    "buren",
+    "willen",
+    "dat",
+    "we",
+    "de",
+    "schutting",
+    "vervangen."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-18",
@@ -1010,7 +1276,20 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Wij",
+    "als",
+    "praktijkdocenten",
+    "worden",
+    "niet",
+    "gehoord."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-19",
@@ -1066,7 +1345,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "medewerkers",
+    "vragen",
+    "om",
+    "meer",
+    "begeleiding",
+    "bij",
+    "de",
+    "nieuwe",
+    "software."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-20",
@@ -1122,7 +1418,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "examenbureau",
+    "wil",
+    "de",
+    "toetsen",
+    "niet",
+    "meer",
+    "op",
+    "zaterdag."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-21",
@@ -1178,7 +1490,27 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Voor",
+    "de",
+    "opleiding",
+    "is",
+    "het",
+    "belangrijk",
+    "dat",
+    "de",
+    "stages",
+    "in",
+    "blok",
+    "3",
+    "blijven."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-22",
@@ -1234,7 +1566,24 @@
       "uitleg": "doorverwijzen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "mentoren",
+    "willen",
+    "een",
+    "vast",
+    "moment",
+    "om",
+    "samen",
+    "te",
+    "komen."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-NA-23",
@@ -1290,7 +1639,20 @@
       "uitleg": "afwimpelen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Wij",
+    "zijn",
+    "met",
+    "twaalf",
+    "studenten;",
+    "past",
+    "dat",
+    "in",
+    "lokaal",
+    "2.03?"
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-NA-24",
@@ -1346,7 +1708,25 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Wij",
+    "doen",
+    "als",
+    "team",
+    "niet",
+    "meer",
+    "mee",
+    "aan",
+    "de",
+    "pilot."
+   ],
+   "signaalIdx": [
+    1,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-NA-25",
@@ -1402,7 +1782,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ons",
+    "team",
+    "staat",
+    "weer",
+    "op",
+    "de",
+    "slechtste",
+    "tijden."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-NA-26",
@@ -1458,7 +1851,24 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Wij",
+    "moeten",
+    "de",
+    "lokalen",
+    "om",
+    "vijf",
+    "uur",
+    "vrijgeven",
+    "voor",
+    "de",
+    "avondopleiding."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-NA-27",
@@ -1514,7 +1924,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Wij",
+    "hebben",
+    "de",
+    "lokalen",
+    "tot",
+    "uiterlijk",
+    "1",
+    "maart",
+    "nodig."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-NA-28",
@@ -1570,7 +1997,16 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ons",
+    "rooster",
+    "is",
+    "onlogisch."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-NA-29",
@@ -1626,7 +2062,21 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "moeten",
+    "het",
+    "eerst",
+    "in",
+    "het",
+    "team",
+    "bespreken."
+   ],
+   "signaalIdx": [
+    3,
+    7
+   ]
   },
   {
    "id": "L1-BP-NA-30",
@@ -1682,7 +2132,23 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "hebben",
+    "de",
+    "teamdag",
+    "op",
+    "12",
+    "maart;",
+    "kun",
+    "je",
+    "die",
+    "dag",
+    "lesvrij",
+    "houden?"
+   ],
+   "signaalIdx": []
   }
  ]
 }

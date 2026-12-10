@@ -115,3 +115,17 @@ label { display: block; margin-bottom: 12px; color: var(--zacht); font-size: 14p
 .installeer button { width: 100%; margin-top: 4px; }
 .setkaart { padding: 6px 8px; margin-bottom: 8px; }
 .rij.kaal { border: none; background: transparent; }
+
+/* 1.4: markeer het signaal, oefenvormen per les */
+.zin.woorden { line-height: 2.1; }
+.woord { font: inherit; display: inline; padding: 2px 3px; margin: 0 -1px; border: 1px solid transparent; border-radius: 6px; background: none; color: inherit; cursor: pointer; }
+button.woord:hover { background: var(--accent-licht); }
+.woord.aan { background: var(--accent-licht); border-color: var(--accent); }
+.woord.raak { background: var(--goed-licht); border-color: var(--goed); }
+.woord.gemist { border: 2px dashed var(--goed); }
+.woord.naast { background: var(--fout-licht); border-color: var(--fout); text-decoration: line-through; }
+.knoppen button.gekozen { border: 2px solid var(--accent); }
+.vormknop { align-items: center; }
+.vormknop > span:first-child { display: flex; flex-direction: column; text-align: left; }
+.vormknop .klein { color: var(--zacht); font-size: 13px; }
+.vormknop .meta { white-space: nowrap; margin-left: 8px; }

@@ -58,7 +58,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "het",
+    "tentamen",
+    "om",
+    "half",
+    "tien",
+    "laten",
+    "beginnen."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-PM-02",
@@ -114,7 +130,23 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "heb",
+    "het",
+    "concept",
+    "drie",
+    "weken",
+    "voor",
+    "de",
+    "start",
+    "nodig."
+   ],
+   "signaalIdx": [
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-PM-03",
@@ -170,7 +202,24 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "tussen",
+    "mijn",
+    "twee",
+    "colleges",
+    "precies",
+    "een",
+    "uur",
+    "pauze."
+   ],
+   "signaalIdx": [
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "L1-BP-PM-04",
@@ -226,7 +275,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "willen",
+    "de",
+    "training",
+    "binnen",
+    "zes",
+    "weken",
+    "afronden."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-PM-05",
@@ -282,7 +346,22 @@
       "uitleg": "haar zorg wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "zaterdag",
+    "om",
+    "vijf",
+    "uur",
+    "thuis",
+    "zijn?"
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-PM-06",
@@ -338,7 +417,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "heb",
+    "de",
+    "gegevens",
+    "uiterlijk",
+    "donderdag",
+    "twaalf",
+    "uur",
+    "nodig."
+   ],
+   "signaalIdx": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-PM-07",
@@ -394,7 +489,23 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "twee",
+    "dagen",
+    "tussen",
+    "de",
+    "toets",
+    "en",
+    "de",
+    "herkansing."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-PM-08",
@@ -450,7 +561,20 @@
       "uitleg": "alternatief dat zijn punt wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "maximaal",
+    "twintig",
+    "studenten",
+    "per",
+    "werkgroep."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-PM-09",
@@ -506,7 +630,25 @@
       "uitleg": "zijn plan wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zoek",
+    "een",
+    "huis",
+    "dat",
+    "ik",
+    "binnen",
+    "een",
+    "maand",
+    "kan",
+    "betrekken."
+   ],
+   "signaalIdx": [
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "L1-BP-PM-10",
@@ -562,7 +704,18 @@
       "uitleg": "alternatief dat haar wens wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "het",
+    "overzicht",
+    "op",
+    "A3-formaat."
+   ],
+   "signaalIdx": [
+    5
+   ]
   },
   {
    "id": "L1-BP-PM-11",
@@ -618,7 +771,22 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "de",
+    "inleverdatum",
+    "een",
+    "week",
+    "later",
+    "zetten."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-PM-12",
@@ -674,7 +842,18 @@
       "uitleg": "alternatief dat haar punt wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "maximaal",
+    "twaalf",
+    "deelnemers."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-PM-13",
@@ -730,7 +909,22 @@
       "uitleg": "haar wens wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Laten",
+    "we",
+    "de",
+    "verbouwing",
+    "in",
+    "twee",
+    "weken",
+    "afronden."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-PM-14",
@@ -786,7 +980,26 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "dat",
+    "de",
+    "roosters",
+    "om",
+    "acht",
+    "uur",
+    "’s",
+    "ochtends",
+    "worden",
+    "gepubliceerd."
+   ],
+   "signaalIdx": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-PM-15",
@@ -842,7 +1055,24 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "drie",
+    "weken",
+    "voor",
+    "het",
+    "tentamen",
+    "de",
+    "proeftoets",
+    "geven."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-PM-16",
@@ -898,7 +1128,26 @@
       "uitleg": "haar wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "elke",
+    "maandag",
+    "om",
+    "negen",
+    "uur",
+    "een",
+    "kwartier",
+    "afstemmen."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-PM-17",
@@ -954,7 +1203,19 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "de",
+    "offerte",
+    "vóór",
+    "vrijdag."
+   ],
+   "signaalIdx": [
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-PM-18",
@@ -1010,7 +1271,20 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "maximaal",
+    "vier",
+    "contacturen",
+    "per",
+    "dag."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-PM-19",
@@ -1066,7 +1340,23 @@
       "uitleg": "alternatief dat zijn plan wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "het",
+    "boek",
+    "binnen",
+    "twee",
+    "weken",
+    "uit",
+    "hebben."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-PM-20",
@@ -1122,7 +1412,25 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "dat",
+    "iedere",
+    "docent",
+    "minstens",
+    "één",
+    "dag",
+    "zonder",
+    "lessen",
+    "heeft."
+   ],
+   "signaalIdx": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-PM-21",
@@ -1178,7 +1486,22 @@
       "uitleg": "geruststellen zonder te luisteren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "om",
+    "tien",
+    "uur",
+    "in",
+    "bed",
+    "liggen."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-PM-22",
@@ -1234,7 +1557,22 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "de",
+    "cijfers",
+    "binnen",
+    "tien",
+    "werkdagen",
+    "publiceren."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-PM-23",
@@ -1290,7 +1628,25 @@
       "uitleg": "haar inschatting wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "toets",
+    "duurt",
+    "twee",
+    "uur,",
+    "dus",
+    "ik",
+    "heb",
+    "de",
+    "zaal",
+    "van",
+    "negen",
+    "tot",
+    "elf",
+    "nodig."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-PM-24",
@@ -1346,7 +1702,30 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "is",
+    "al",
+    "de",
+    "vierde",
+    "keer",
+    "dat",
+    "mijn",
+    "rooster",
+    "om",
+    "negen",
+    "uur",
+    "’s",
+    "avonds",
+    "wijzigt."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-PM-25",
@@ -1402,7 +1781,26 @@
       "uitleg": "geruststellen zonder onderzoek."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Zelfs",
+    "de",
+    "studenten",
+    "zeggen",
+    "dat",
+    "vier",
+    "uur",
+    "achter",
+    "elkaar",
+    "te",
+    "veel",
+    "is."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-PM-26",
@@ -1458,7 +1856,26 @@
       "uitleg": "zijn doel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "jaar",
+    "moet",
+    "het",
+    "eindelijk",
+    "lukken",
+    "met",
+    "de",
+    "vierdaagse",
+    "lesweek."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-PM-27",
@@ -1514,7 +1931,23 @@
       "uitleg": "zijn voorstel wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "een",
+    "overleg",
+    "van",
+    "een",
+    "uur",
+    "met",
+    "alle",
+    "mentoren."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-PM-28",
@@ -1570,7 +2003,20 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "rooster",
+    "moet",
+    "vóór",
+    "1",
+    "juni",
+    "klaar",
+    "zijn."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-PM-29",
@@ -1626,7 +2072,23 @@
       "uitleg": "geruststellen zonder onderzoek."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "laat",
+    "het",
+    "je",
+    "over",
+    "twee",
+    "weken",
+    "weten."
+   ],
+   "signaalIdx": [
+    1,
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "L1-BP-PM-30",
@@ -1682,7 +2144,23 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "team",
+    "wil",
+    "de",
+    "vergaderingen",
+    "terug",
+    "naar",
+    "één",
+    "uur."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   }
  ]
 }

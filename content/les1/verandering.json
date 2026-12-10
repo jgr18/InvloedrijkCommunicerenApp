@@ -58,7 +58,22 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Tegenwoordig",
+    "krijg",
+    "ik",
+    "mijn",
+    "rooster",
+    "pas",
+    "een",
+    "week",
+    "van",
+    "tevoren."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-VA-02",
@@ -114,7 +129,23 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Sinds",
+    "de",
+    "fusie",
+    "werken",
+    "de",
+    "teams",
+    "niet",
+    "meer",
+    "samen."
+   ],
+   "signaalIdx": [
+    0,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-VA-03",
@@ -170,7 +201,21 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Onze",
+    "mensen",
+    "komen",
+    "niet",
+    "meer",
+    "naar",
+    "de",
+    "intervisie."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VA-04",
@@ -226,7 +271,19 @@
       "uitleg": "haar ervaring ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Je",
+    "kookt",
+    "niet",
+    "meer",
+    "op",
+    "zondag."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VA-05",
@@ -282,7 +339,22 @@
       "uitleg": "zijn ervaring ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "heb",
+    "tegenwoordig",
+    "nooit",
+    "meer",
+    "een",
+    "vast",
+    "lokaal."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VA-06",
@@ -338,7 +410,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Sinds",
+    "de",
+    "nieuwe",
+    "teamleider",
+    "er",
+    "is,",
+    "hoor",
+    "ik",
+    "niets",
+    "meer."
+   ],
+   "signaalIdx": [
+    0,
+    8,
+    9
+   ]
   },
   {
    "id": "L1-BP-VA-07",
@@ -394,7 +483,19 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Studenten",
+    "komen",
+    "tegenwoordig",
+    "minder",
+    "naar",
+    "de",
+    "colleges."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-VA-08",
@@ -450,7 +551,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "slaap",
+    "niet",
+    "meer",
+    "zo",
+    "goed",
+    "sinds",
+    "de",
+    "verhuizing."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    6
+   ]
   },
   {
    "id": "L1-BP-VA-09",
@@ -506,7 +623,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Vroeger",
+    "kon",
+    "ik",
+    "zelf",
+    "lokalen",
+    "boeken."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-VA-10",
@@ -562,7 +690,19 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Onze",
+    "leidinggevenden",
+    "geven",
+    "geen",
+    "feedback",
+    "meer."
+   ],
+   "signaalIdx": [
+    3,
+    5
+   ]
   },
   {
    "id": "L1-BP-VA-11",
@@ -618,7 +758,21 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "word",
+    "niet",
+    "meer",
+    "betrokken",
+    "bij",
+    "het",
+    "roosteroverleg."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VA-12",
@@ -674,7 +828,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "gaan",
+    "tegenwoordig",
+    "nooit",
+    "meer",
+    "uit."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VA-13",
@@ -730,7 +897,22 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "rooster",
+    "sluit",
+    "niet",
+    "meer",
+    "aan",
+    "op",
+    "de",
+    "stageweken."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VA-14",
@@ -786,7 +968,23 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "krijg",
+    "tegenwoordig",
+    "geen",
+    "kopieën",
+    "meer",
+    "van",
+    "de",
+    "toetsen."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    5
+   ]
   },
   {
    "id": "L1-BP-VA-15",
@@ -842,7 +1040,19 @@
       "uitleg": "haar punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Vroeger",
+    "hadden",
+    "we",
+    "elke",
+    "maand",
+    "een",
+    "teamlunch."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-VA-16",
@@ -898,7 +1108,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "heb",
+    "tegenwoordig",
+    "geen",
+    "zin",
+    "meer",
+    "in",
+    "mijn",
+    "werk."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    5
+   ]
   },
   {
    "id": "L1-BP-VA-17",
@@ -954,7 +1180,27 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "sfeer",
+    "in",
+    "ons",
+    "team",
+    "is",
+    "niet",
+    "meer",
+    "wat",
+    "hij",
+    "was."
+   ],
+   "signaalIdx": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "L1-BP-VA-18",
@@ -1010,7 +1256,25 @@
       "uitleg": "zijn ervaring ontkennen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "geef",
+    "sinds",
+    "dit",
+    "jaar",
+    "alleen",
+    "nog",
+    "online",
+    "les."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-VA-19",
@@ -1066,7 +1330,22 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "krijg",
+    "de",
+    "mail",
+    "van",
+    "de",
+    "examencommissie",
+    "niet",
+    "meer."
+   ],
+   "signaalIdx": [
+    7,
+    8
+   ]
   },
   {
    "id": "L1-BP-VA-20",
@@ -1122,7 +1401,20 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Docenten",
+    "melden",
+    "zich",
+    "tegenwoordig",
+    "vaker",
+    "ziek",
+    "op",
+    "maandag."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-VA-21",
@@ -1178,7 +1470,23 @@
       "uitleg": "afschuiven."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Je",
+    "belt",
+    "je",
+    "moeder",
+    "niet",
+    "meer",
+    "zo",
+    "vaak."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-VA-22",
@@ -1234,7 +1542,22 @@
       "uitleg": "advies dat zijn ervaring wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "werkgroepen",
+    "zijn",
+    "sinds",
+    "dit",
+    "blok",
+    "veel",
+    "groter."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-VA-23",
@@ -1290,7 +1613,19 @@
       "uitleg": "klacht in plaats van afronden."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "werk",
+    "sinds",
+    "maandag",
+    "op",
+    "de",
+    "locatie",
+    "in",
+    "Deventer."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-VA-24",
@@ -1346,7 +1681,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "doe",
+    "niet",
+    "meer",
+    "mee",
+    "aan",
+    "het",
+    "roosteroverleg."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VA-25",
@@ -1402,7 +1754,25 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "rooster",
+    "klopt",
+    "al",
+    "weken",
+    "niet;",
+    "steeds",
+    "weer",
+    "is",
+    "er",
+    "iets",
+    "anders."
+   ],
+   "signaalIdx": [
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-VA-26",
@@ -1458,7 +1828,28 @@
       "uitleg": "zijn wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "moet",
+    "het",
+    "er",
+    "echt",
+    "van",
+    "komen:",
+    "een",
+    "vaste",
+    "overlegdag."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-VA-27",
@@ -1514,7 +1905,20 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "even",
+    "niet,",
+    "misschien",
+    "volgend",
+    "jaar."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VA-28",
@@ -1570,7 +1974,24 @@
       "uitleg": "haar grens negeren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "niet",
+    "meer",
+    "dat",
+    "mijn",
+    "toetsen",
+    "op",
+    "vrijdag",
+    "vallen."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VA-29",
@@ -1626,7 +2047,21 @@
       "uitleg": "vergelijken met anderen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "rooster",
+    "is",
+    "niet",
+    "meer",
+    "te",
+    "volgen."
+   ],
+   "signaalIdx": [
+    3,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-VA-30",
@@ -1682,7 +2117,19 @@
       "uitleg": "klagen in plaats van afronden."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Vroeger",
+    "heette",
+    "dit",
+    "lokaal",
+    "2.14;",
+    "nu",
+    "is",
+    "het",
+    "B2.14."
+   ],
+   "signaalIdx": []
   }
  ]
 }

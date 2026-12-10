@@ -58,7 +58,24 @@
       "uitleg": "advies dat zijn ervaring wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "geef",
+    "liever",
+    "les",
+    "in",
+    "de",
+    "ochtend",
+    "dan",
+    "in",
+    "de",
+    "middag."
+   ],
+   "signaalIdx": [
+    2,
+    7
+   ]
   },
   {
    "id": "L1-BP-VO-02",
@@ -114,7 +131,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "liever",
+    "één",
+    "groot",
+    "overleg",
+    "dan",
+    "drie",
+    "kleine."
+   ],
+   "signaalIdx": [
+    2,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-03",
@@ -170,7 +202,22 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "willen",
+    "liever",
+    "een",
+    "maatwerktraining",
+    "dan",
+    "een",
+    "open",
+    "inschrijving."
+   ],
+   "signaalIdx": [
+    2,
+    5
+   ]
   },
   {
    "id": "L1-BP-VO-04",
@@ -226,7 +273,23 @@
       "uitleg": "haar voorkeur wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "ga",
+    "liever",
+    "naar",
+    "de",
+    "bergen",
+    "dan",
+    "naar",
+    "het",
+    "strand."
+   ],
+   "signaalIdx": [
+    2,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-05",
@@ -282,7 +345,21 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "liever",
+    "toetsen",
+    "op",
+    "papier",
+    "dan",
+    "digitaal."
+   ],
+   "signaalIdx": [
+    2,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-06",
@@ -338,7 +415,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "In",
+    "plaats",
+    "van",
+    "mail",
+    "wil",
+    "ik",
+    "verzoeken",
+    "via",
+    "een",
+    "formulier."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-VO-07",
@@ -394,7 +488,24 @@
       "uitleg": "zijn voorkeur wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "werk",
+    "liever",
+    "voor",
+    "een",
+    "kleine",
+    "organisatie",
+    "dan",
+    "voor",
+    "een",
+    "grote."
+   ],
+   "signaalIdx": [
+    2,
+    7
+   ]
   },
   {
    "id": "L1-BP-VO-08",
@@ -450,7 +561,23 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "heb",
+    "liever",
+    "een",
+    "vaste",
+    "roosterdag",
+    "dan",
+    "steeds",
+    "wisselende",
+    "dagen."
+   ],
+   "signaalIdx": [
+    2,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-09",
@@ -506,7 +633,18 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "hebben",
+    "liever",
+    "een",
+    "vrouwelijke",
+    "trainer."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-VO-10",
@@ -562,7 +700,22 @@
       "uitleg": "afwijzend oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "liever",
+    "één",
+    "lange",
+    "dag",
+    "dan",
+    "twee",
+    "halve."
+   ],
+   "signaalIdx": [
+    2,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-11",
@@ -618,7 +771,21 @@
       "uitleg": "haar voorkeur wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "eet",
+    "liever",
+    "thuis",
+    "dan",
+    "in",
+    "een",
+    "restaurant."
+   ],
+   "signaalIdx": [
+    2,
+    4
+   ]
   },
   {
    "id": "L1-BP-VO-12",
@@ -674,7 +841,22 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "de",
+    "roosterwijzigingen",
+    "liever",
+    "bundelen",
+    "dan",
+    "los",
+    "doorvoeren."
+   ],
+   "signaalIdx": [
+    4,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-13",
@@ -730,7 +912,22 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "werk",
+    "liever",
+    "met",
+    "kleine",
+    "groepen",
+    "dan",
+    "met",
+    "hoorcolleges."
+   ],
+   "signaalIdx": [
+    2,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-14",
@@ -786,7 +983,29 @@
       "uitleg": "zijn voorkeur wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "heb",
+    "liever",
+    "dat",
+    "jij",
+    "het",
+    "met",
+    "de",
+    "docent",
+    "bespreekt",
+    "in",
+    "plaats",
+    "van",
+    "ik."
+   ],
+   "signaalIdx": [
+    2,
+    10,
+    11,
+    12
+   ]
   },
   {
    "id": "L1-BP-VO-15",
@@ -842,7 +1061,19 @@
       "uitleg": "tegenargument."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "doen",
+    "liever",
+    "praktijkopdrachten",
+    "dan",
+    "rollenspellen."
+   ],
+   "signaalIdx": [
+    2,
+    4
+   ]
   },
   {
    "id": "L1-BP-VO-16",
@@ -898,7 +1129,26 @@
       "uitleg": "zijn voorkeur wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "fiets",
+    "liever",
+    "naar",
+    "mijn",
+    "werk",
+    "dan",
+    "dat",
+    "ik",
+    "met",
+    "de",
+    "auto",
+    "ga."
+   ],
+   "signaalIdx": [
+    2,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-17",
@@ -954,7 +1204,29 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "de",
+    "herkansing",
+    "liever",
+    "in",
+    "week",
+    "10",
+    "dan",
+    "in",
+    "week",
+    "2",
+    "van",
+    "het",
+    "volgende",
+    "blok."
+   ],
+   "signaalIdx": [
+    4,
+    8
+   ]
   },
   {
    "id": "L1-BP-VO-18",
@@ -1010,7 +1282,22 @@
       "uitleg": "haar prioriteit wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "liever",
+    "een",
+    "tweedehands",
+    "auto",
+    "dan",
+    "een",
+    "nieuwe."
+   ],
+   "signaalIdx": [
+    2,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-19",
@@ -1066,7 +1353,22 @@
       "uitleg": "zijn voorkeur wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "bespreek",
+    "dit",
+    "liever",
+    "persoonlijk",
+    "dan",
+    "in",
+    "de",
+    "groep."
+   ],
+   "signaalIdx": [
+    3,
+    5
+   ]
   },
   {
    "id": "L1-BP-VO-20",
@@ -1122,7 +1424,23 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "liever",
+    "een",
+    "stabiel",
+    "rooster",
+    "dan",
+    "een",
+    "perfect",
+    "rooster."
+   ],
+   "signaalIdx": [
+    2,
+    6
+   ]
   },
   {
    "id": "L1-BP-VO-21",
@@ -1178,7 +1496,25 @@
       "uitleg": "haar voorkeur wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "liever",
+    "een",
+    "korte",
+    "sessie",
+    "per",
+    "week",
+    "dan",
+    "één",
+    "hele",
+    "dag."
+   ],
+   "signaalIdx": [
+    2,
+    8
+   ]
   },
   {
    "id": "L1-BP-VO-22",
@@ -1234,7 +1570,20 @@
       "uitleg": "zijn voorkeur wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "heb",
+    "liever",
+    "vrijdagmiddag",
+    "vrij",
+    "dan",
+    "maandagochtend."
+   ],
+   "signaalIdx": [
+    2,
+    5
+   ]
   },
   {
    "id": "L1-BP-VO-23",
@@ -1290,7 +1639,22 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "stop",
+    "liever",
+    "nu",
+    "met",
+    "de",
+    "werkgroep",
+    "dan",
+    "later."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VO-24",
@@ -1346,7 +1710,25 @@
       "uitleg": "twijfel zaaien."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Zet",
+    "mijn",
+    "mentoruur",
+    "liever",
+    "op",
+    "dinsdag",
+    "dan",
+    "op",
+    "woensdag;",
+    "zo",
+    "staat",
+    "het",
+    "in",
+    "mijn",
+    "taakbrief."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-VO-25",
@@ -1402,7 +1784,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "zeg",
+    "het",
+    "steeds:",
+    "liever",
+    "geen",
+    "lessen",
+    "na",
+    "vijven."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VO-26",
@@ -1458,7 +1857,22 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "werk",
+    "ik",
+    "liever",
+    "niet",
+    "met",
+    "dat",
+    "team."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VO-27",
@@ -1514,7 +1928,17 @@
       "uitleg": "tegenargument."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Vroeger",
+    "was",
+    "het",
+    "rooster",
+    "beter."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-VO-28",
@@ -1570,7 +1994,26 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "moeten",
+    "het",
+    "in",
+    "de",
+    "ochtend",
+    "doen",
+    "in",
+    "plaats",
+    "van",
+    "in",
+    "de",
+    "middag."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VO-29",
@@ -1626,7 +2069,17 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Iedereen",
+    "heeft",
+    "liever",
+    "online",
+    "les."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-VO-30",
@@ -1682,7 +2135,24 @@
       "uitleg": "de twijfel wegzetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kies",
+    "liever",
+    "later,",
+    "als",
+    "ik",
+    "meer",
+    "weet."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   }
  ]
 }

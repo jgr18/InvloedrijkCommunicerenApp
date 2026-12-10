@@ -1,4 +1,4 @@
-// Invloedrijk Communiceren App, versie 1.3.1
+// Invloedrijk Communiceren App, versie 1.4
 (function () {
   "use strict";
 
@@ -9,11 +9,28 @@
   const INTERVAL_DAGEN = [0, 1, 3, 7, 16, 35, 75];
   const BEHEERST_BAK = 3;
   const SESSIE_GROOTTE = 10;
-  const MAX_NIEUW_DAGMIX = 5;
   const VORMEN = {
-    tweestappen: "Twee stappen",
-    herken: "Herken het patroon"
+    familie: "Eerst de familie, dan het patroon",
+    signaal: "Markeer het signaal",
+    herken: "Herken het patroon",
+    tweestappen: "Twee stappen"
   };
+  const VORM_UITLEG = {
+    familie: "Kies eerst de familie, daarna het patroon daarbinnen",
+    signaal: "Tik de woorden aan die het patroon verraden",
+    herken: "Kies direct het patroon",
+    tweestappen: "Eerste vraag en vervolgvraag naar het belang"
+  };
+  const VORM_KORT = { familie: "Familie", signaal: "Signaal", herken: "Herkennen", tweestappen: "Twee stappen" };
+  // geschatte seconden per opgave, voor de dagmix van ongeveer tien minuten
+  const DUUR = { familie: 20, signaal: 25, herken: 15, tweestappen: 75 };
+  const DAGMIX_SEC = 600;
+  const HERHAAL_SEC = 420;
+  // nieuwe zinnen erbij zolang er niet te veel tegelijk in de leerfase zitten
+  const MAX_LEREND = 30;
+  // de treden die een nieuwe zin in de dagmix doorloopt
+  const LADDER = ["familie", "signaal", "tweestappen"];
+  const HERKENNEN = ["familie", "signaal", "herken"];
   const REDENEN = [
     "Twee antwoorden zijn goed",
     "Het juiste antwoord klopt niet",
@@ -117,60 +134,111 @@
     if (scope.onderdeel) lijst = lijst.filter((i) => i.onderdeel === scope.onderdeel);
     return lijst.filter((i) => !S.flags.has(i.id));
   }
+  const geschikt = (it, vorm) => vorm !== "signaal" || Array.isArray(it.signaalIdx);
 
   function dagmixTelling() {
-    const items = itemsVan({});
-    const due = new Set();
-    let nieuw = 0;
-    for (const it of items) {
-      for (const v of Object.keys(VORMEN)) if (isDue(S.states.get(key(it.id, v)))) due.add(it.id);
-    }
-    nieuw = nieuwInIntroductievolgorde(items.filter((it) => !S.states.has(key(it.id, "tweestappen")))).length;
-    return { due: due.size, nieuw: Math.min(nieuw, MAX_NIEUW_DAGMIX) };
+    const rij = bouwDagmix(false);
+    const sec = rij.reduce((t, r) => t + DUUR[r.vorm], 0);
+    return { due: rij.filter((r) => r.soort === "herhaling").length, nieuw: rij.filter((r) => r.soort === "nieuw").length, min: Math.max(1, Math.round(sec / 60)) };
   }
 
+  // Oefenen vanuit een les: één oefenvorm, tien opgaven.
   function bouwRij(opts) {
-    const items = itemsVan(opts.scope || {});
-    const vormen = opts.vorm ? [opts.vorm] : Object.keys(VORMEN);
+    const vorm = opts.vorm;
+    const items = itemsVan(opts.scope || {}).filter((it) => geschikt(it, vorm));
     const gebruikt = new Set();
     const rij = [];
-    const voegToe = (item, vorm) => {
+    const voegToe = (item) => {
       if (gebruikt.has(item.id) || rij.length >= SESSIE_GROOTTE) return;
       gebruikt.add(item.id);
       rij.push({ item, vorm });
     };
-
-    const due = [];
-    for (const it of items) for (const v of vormen) {
-      const st = S.states.get(key(it.id, v));
-      if (isDue(st)) due.push({ it, v, t: new Date(st.volgende).getTime() });
-    }
-    due.sort((a, b) => a.t - b.t).forEach((d) => voegToe(d.it, d.v));
-
-    const nieuwVorm = opts.vorm || "tweestappen";
-    let nieuw = items.filter((it) => !S.states.has(key(it.id, nieuwVorm)));
-    if (opts.dagmix) nieuw = nieuwInIntroductievolgorde(nieuw);
-    nieuw = shuffle(nieuw);
-    const maxNieuw = opts.dagmix ? MAX_NIEUW_DAGMIX : SESSIE_GROOTTE;
-    nieuw.slice(0, maxNieuw).forEach((it) => voegToe(it, nieuwVorm));
-
-    if (opts.aanvullen) {
-      const later = [];
-      for (const it of items) for (const v of vormen) {
-        const st = S.states.get(key(it.id, v));
-        if (st && !isDue(st)) later.push({ it, v, t: new Date(st.volgende).getTime() });
-      }
-      later.sort((a, b) => a.t - b.t).forEach((d) => voegToe(d.it, d.v));
-    }
+    items.filter((it) => isDue(S.states.get(key(it.id, vorm))))
+      .sort((a, b) => new Date(S.states.get(key(a.id, vorm)).volgende) - new Date(S.states.get(key(b.id, vorm)).volgende))
+      .forEach(voegToe);
+    shuffle(items.filter((it) => !S.states.has(key(it.id, vorm)))).forEach(voegToe);
+    items.filter((it) => S.states.has(key(it.id, vorm)) && !isDue(S.states.get(key(it.id, vorm))))
+      .sort((a, b) => new Date(S.states.get(key(a.id, vorm)).volgende) - new Date(S.states.get(key(b.id, vorm)).volgende))
+      .forEach(voegToe);
     return shuffle(rij);
   }
 
-  // De dagmix introduceert patronen geleidelijk: nieuwe opgaven komen uit de
-  // eerste twee sets (in de volgorde van index.json) die nog onbekende opgaven hebben.
-  function nieuwInIntroductievolgorde(nieuw) {
-    const open = new Set(nieuw.map((it) => it.set));
-    const volgorde = [...S.content.sets.keys()].filter((pad) => open.has(pad)).slice(0, 2);
-    return nieuw.filter((it) => volgorde.includes(it.set));
+  // De volgende trede voor een zin: familie → signaal → twee stappen.
+  // Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
+  function volgendeTrede(it) {
+    for (let i = 0; i < LADDER.length; i++) {
+      const v = LADDER[i];
+      if (!geschikt(it, v)) continue;
+      if (S.states.has(key(it.id, v))) continue;
+      const vorige = LADDER.slice(0, i).reverse().find((p) => geschikt(it, p));
+      if (!vorige) return v;
+      const st = S.states.get(key(it.id, vorige));
+      return st && st.bak >= 1 ? v : null;
+    }
+    return null;
+  }
+
+  // Dagmix van ongeveer tien minuten: eerst herhalingen, dan nieuwe treden.
+  // Nieuwe zinnen komen uit de eerste twee patronen (volgorde van index.json) die nog niet begonnen zijn.
+  function bouwDagmix(aanvullen) {
+    const items = itemsVan({});
+    const gebruikt = new Set();
+    const rij = [];
+    let tijd = 0;
+    const voegToe = (item, vorm, soort, grens) => {
+      if (gebruikt.has(item.id) || tijd + DUUR[vorm] > grens) return;
+      gebruikt.add(item.id);
+      tijd += DUUR[vorm];
+      rij.push({ item, vorm, soort });
+    };
+
+    const due = [];
+    for (const it of items) for (const v of Object.keys(VORMEN)) {
+      const st = S.states.get(key(it.id, v));
+      if (geschikt(it, v) && isDue(st)) due.push({ it, v, t: new Date(st.volgende).getTime() });
+    }
+    const nieuw = [];
+    const zonderFamilie = items.filter((it) => !S.states.has(key(it.id, "familie")));
+    const open = new Set(zonderFamilie.map((it) => it.set));
+    const intro = [...S.content.sets.keys()].filter((pad) => open.has(pad)).slice(0, 2);
+    for (const it of items) {
+      const v = volgendeTrede(it);
+      if (!v) continue;
+      if (v === "familie" && !intro.includes(it.set)) continue;
+      nieuw.push({ it, v });
+    }
+
+    const herhaalGrens = nieuw.length ? HERHAAL_SEC : DAGMIX_SEC;
+    due.sort((a, b) => a.t - b.t).forEach((d) => voegToe(d.it, d.v, "herhaling", herhaalGrens));
+
+    // verder op de ladder gaat voor; nieuwe zinnen alleen als de leerstapel klein genoeg is
+    const lerend = items.filter((it) => {
+      const st = S.states.get(key(it.id, "familie"));
+      return st && st.bak < 2;
+    }).length;
+    const MAX_NIEUW_FAMILIE = Math.max(0, MAX_LEREND - lerend);
+    let familieNieuw = 0;
+    const prio = (v) => LADDER.length - LADDER.indexOf(v);
+    shuffle(nieuw).sort((a, b) => prio(a.v) - prio(b.v)).forEach((n) => {
+      if (n.v === "familie" && familieNieuw >= MAX_NIEUW_FAMILIE) return;
+      const voor = rij.length;
+      voegToe(n.it, n.v, "nieuw", DAGMIX_SEC);
+      if (rij.length > voor && n.v === "familie") familieNieuw++;
+    });
+
+    if (aanvullen) {
+      const later = [];
+      for (const it of items) for (const v of Object.keys(VORMEN)) {
+        const st = S.states.get(key(it.id, v));
+        if (st && !isDue(st) && geschikt(it, v)) later.push({ it, v, t: new Date(st.volgende).getTime() });
+      }
+      later.sort((a, b) => a.t - b.t).forEach((d) => voegToe(d.it, d.v, "extra", DAGMIX_SEC));
+    }
+
+    // herkennen eerst (opwarmen), reageren daarna
+    const eerst = shuffle(rij.filter((r) => HERKENNEN.includes(r.vorm)));
+    const dan = shuffle(rij.filter((r) => !HERKENNEN.includes(r.vorm)));
+    return eerst.concat(dan);
   }
 
   function plan(oud, goed, zeker) {
@@ -192,7 +260,7 @@
   // ---------- sessie ----------
   function startSessie(titel, rij, terug) {
     if (!rij.length) { toast("Er zijn hier nu geen opgaven."); return; }
-    S.sessie = { titel, rij, i: 0, terug, resultaten: [] };
+    S.sessie = { titel, rij, i: 0, terug, resultaten: [], start: now() };
     startItem();
   }
 
@@ -201,11 +269,88 @@
     const { item, vorm } = s.rij[s.i];
     s.huidig = {
       item, vorm, fase: "kies", stap: 1,
-      getoond: !S.settings.bedenkEerst,
+      getoond: !S.settings.bedenkEerst || vorm === "familie" || vorm === "signaal",
       start: now(), keuze: null, uitkomst: {}, vlagOpen: false,
-      opties: vorm === "herken" ? herkenOpties(item) : shuffle(item.stap1.opties)
+      gemarkeerd: new Set(), geenSignaal: false,
+      opties: vorm === "herken" ? herkenOpties(item)
+        : vorm === "familie" ? familieOpties(item)
+        : vorm === "signaal" ? []
+        : shuffle(item.stap1.opties)
     };
     render();
+  }
+
+  function familieOpties(item) {
+    const juist = S.content.patronen.get(item.patroon).familie;
+    const lijst = S.content.index.families.map((f) => ({ code: f.code, tekst: f.code + " · " + f.naam }));
+    lijst.push({ code: "-", tekst: "Geen patroon" });
+    return lijst.map((o) => Object.assign(o, { type: o.code === juist ? "juist" : "fout" }));
+  }
+
+  function patroonInFamilieOpties(item) {
+    const fam = S.content.patronen.get(item.patroon).familie;
+    return shuffle([...S.content.patronen.values()].filter((p) => p.familie === fam))
+      .map((p) => ({ type: p.naam === item.patroon ? "juist" : "fout", tekst: p.naam }));
+  }
+
+  function laatsteStap(h) {
+    if (h.vorm === "herken") return true;
+    if ((h.vorm === "familie" || h.vorm === "signaal") && h.stap === 1) return h.item.patroon === "Geen patroon";
+    return h.stap === 2;
+  }
+
+  // Een poging vastleggen (alle oefenvormen)
+  function registreer(h, gekozen, goed, zekerheid, extra) {
+    const poging = {
+      user_id: S.user.id,
+      item_id: h.item.id,
+      oefenvorm: h.vorm,
+      stap: h.stap,
+      gekozen,
+      goed,
+      zekerheid: zekerheid || null,
+      eerste_keer: eersteKeer(h.item.id, h.vorm, h.stap),
+      duur_ms: Math.round(now() - h.start),
+      patroon: h.item.patroon
+    };
+    S.attempts.unshift(Object.assign({ gemaakt_op: new Date().toISOString() }, poging));
+    veilig(Store.addAttempt(poging));
+    h.uitkomst["stap" + h.stap] = Object.assign({ goed, zekerheid: zekerheid || null, keuze: h.keuze }, extra || {});
+    h.fase = "feedback";
+    render();
+  }
+
+  // Markeer het signaal: de aangetikte woorden beoordelen
+  function controleerSignaal() {
+    const h = S.sessie.huidig;
+    const fout = app.querySelector("#signaalFout");
+    if (!h.geenSignaal && h.gemarkeerd.size === 0) {
+      fout.textContent = "Tik eerst een of meer woorden aan, of kies ‘Geen signaal’.";
+      return;
+    }
+    const sig = new Set(h.item.signaalIdx);
+    let goed, oordeel;
+    if (sig.size === 0) {
+      goed = h.geenSignaal;
+      oordeel = goed ? "goed" : "mis";
+    } else {
+      const raak = [...h.gemarkeerd].filter((i) => sig.has(i)).length;
+      const naast = [...h.gemarkeerd].filter((i) => !sig.has(i)).length;
+      goed = raak > 0 && naast === 0;
+      oordeel = goed ? "goed" : raak > 0 ? "deels" : "mis";
+    }
+    const gekozen = h.geenSignaal ? "geen signaal"
+      : [...h.gemarkeerd].sort((a, b) => a - b).map((i) => h.item.woorden[i]).join(" ");
+    registreer(h, gekozen, goed, null, { oordeel });
+  }
+
+  // Eerst de familie: een familie kiezen (zonder zekerheid, het patroon volgt)
+  function kiesFamilie(code) {
+    const h = S.sessie.huidig;
+    const optie = h.opties.find((o) => o.code === code);
+    h.keuze = optie.tekst;
+    if (laatsteStap(h)) { h.wachtOpZekerheid = true; render(); return; }
+    registreer(h, code, optie.type === "juist", null);
   }
 
   function herkenOpties(item) {
@@ -227,32 +372,21 @@
     const h = S.sessie.huidig;
     const optie = h.opties.find((o) => o.tekst === h.keuze);
     const goed = optie.type === "juist";
-    const poging = {
-      user_id: S.user.id,
-      item_id: h.item.id,
-      oefenvorm: h.vorm,
-      stap: h.stap,
-      gekozen: h.vorm === "herken" ? optie.tekst : optie.type,
-      goed,
-      zekerheid,
-      eerste_keer: eersteKeer(h.item.id, h.vorm, h.stap),
-      duur_ms: Math.round(now() - h.start),
-      patroon: h.item.patroon
-    };
-    S.attempts.unshift(Object.assign({ gemaakt_op: new Date().toISOString() }, poging));
-    veilig(Store.addAttempt(poging));
-    h.uitkomst["stap" + h.stap] = { goed, zekerheid, keuze: h.keuze };
-    h.fase = "feedback";
-    render();
+    const gekozen = h.vorm === "tweestappen" ? optie.type
+      : h.vorm === "familie" && h.stap === 1 ? optie.code
+      : optie.tekst;
+    h.wachtOpZekerheid = false;
+    registreer(h, gekozen, goed, zekerheid);
   }
 
   function rondItemAf(overslaan) {
     const s = S.sessie;
     const h = s.huidig;
     if (!overslaan) {
-      const u1 = h.uitkomst.stap1, u2 = h.uitkomst.stap2;
-      const goed = u1.goed && (h.vorm === "herken" || u2.goed);
-      const zeker = u1.zekerheid === "zeker" && (h.vorm === "herken" || u2.zekerheid === "zeker");
+      const stappen = Object.values(h.uitkomst);
+      const goed = stappen.every((u) => u.goed);
+      const metZekerheid = stappen.filter((u) => u.zekerheid);
+      const zeker = metZekerheid.length ? metZekerheid.every((u) => u.zekerheid === "zeker") : goed;
       const oud = S.states.get(key(h.item.id, h.vorm));
       const p = plan(oud, goed, zeker);
       const st = {
@@ -277,16 +411,16 @@
 
   function volgende() {
     const h = S.sessie.huidig;
-    if (h.vorm === "tweestappen" && h.stap === 1) {
-      Object.assign(h, {
-        stap: 2, fase: "kies", keuze: null, vlagOpen: false,
-        getoond: !S.settings.bedenkEerst, start: now(),
-        opties: shuffle(h.item.stap2.opties)
-      });
-      render();
-    } else {
-      rondItemAf(false);
-    }
+    if (laatsteStap(h)) { rondItemAf(false); return; }
+    const opties = h.vorm === "tweestappen" ? shuffle(h.item.stap2.opties)
+      : h.vorm === "signaal" ? herkenOpties(h.item)
+      : patroonInFamilieOpties(h.item);
+    Object.assign(h, {
+      stap: 2, fase: "kies", keuze: null, vlagOpen: false, wachtOpZekerheid: false,
+      getoond: h.vorm === "tweestappen" ? !S.settings.bedenkEerst : true,
+      start: now(), opties
+    });
+    render();
   }
 
   async function markeer(reden, toelichting) {
@@ -360,7 +494,7 @@
     </header>
     <section class="kaart dagmix">
       <h2>Dagmix</h2>
-      <p class="meta">${t.due} te herhalen · ${t.nieuw} nieuw</p>
+      <p class="meta">ca. ${t.min} min · ${t.due} herhalen · ${t.nieuw} nieuw</p>
       ${t.due + t.nieuw > 0
         ? `<button class="primair" data-act="dagmix">Start</button>`
         : `<p>Niets te herhalen vandaag.</p><button data-act="dagmixExtra">Toch oefenen</button>`}
@@ -377,8 +511,7 @@
       const alle = ond.setData.flatMap((set) => set.items).filter((i) => !S.flags.has(i.id));
       const mix = `<div class="kaart dagmix">
           <div class="rijkop"><h3>Alle patronen door elkaar</h3><span class="meta">${alle.length} opgaven · ${percentage(alle)}% beheerst</span></div>
-          <div class="lijst">${Object.entries(VORMEN).map(([v, naam]) =>
-            `<button class="rij" data-act="oefenOnderdeel" data-ond="${esc(ond.id)}" data-vorm="${v}"><span>${esc(naam)}</span><span class="pijl">›</span></button>`).join("")}</div></div>`;
+          <div class="lijst">${vormKnoppen("oefenOnderdeel", `data-ond="${esc(ond.id)}"`, alle)}</div></div>`;
       const perFamilie = new Map();
       for (const set of ond.setData) {
         const f = set.familie || "";
@@ -389,8 +522,7 @@
         const sets = perFamilie.get(f).sort((a, b) => a.titel.localeCompare(b.titel, "nl")).map((set) => {
           const items = set.items.filter((i) => !S.flags.has(i.id));
           const open = S.openSet === set.pad;
-          const vormen = open ? `<div class="lijst" style="margin-top:8px">${Object.entries(VORMEN).map(([v, naam]) =>
-            `<button class="rij" data-act="oefenSet" data-set="${esc(set.pad)}" data-vorm="${v}"><span>${esc(naam)}</span><span class="pijl">›</span></button>`).join("")}</div>` : "";
+          const vormen = open ? `<div class="lijst" style="margin-top:8px">${vormKnoppen("oefenSet", `data-set="${esc(set.pad)}"`, items)}</div>` : "";
           return `<div class="kaart setkaart">
             <button class="rij kaal" data-act="toggleSet" data-set="${esc(set.pad)}">
               <span>${esc(set.titel)}</span><span class="meta">${items.length} · ${percentage(items)}% ${open ? "▾" : "▸"}</span></button>${vormen}</div>`;
@@ -401,6 +533,31 @@
     }).join("");
     return `<header class="kop"><button class="terug" data-act="home">‹ Start</button></header>
       <h1>${esc(les.titel)}</h1>${blokken}`;
+  }
+
+  function vormKnoppen(act, attr, items) {
+    return Object.entries(VORMEN).map(([v, naam]) => {
+      const lijst = items.filter((it) => geschikt(it, v));
+      const due = lijst.filter((it) => isDue(S.states.get(key(it.id, v)))).length;
+      const gezien = lijst.filter((it) => S.states.has(key(it.id, v))).length;
+      const meta = due ? `${due} te herhalen` : `${gezien}/${lijst.length} gezien`;
+      return `<button class="rij vormknop" data-act="${act}" ${attr} data-vorm="${v}">
+        <span><span class="vnaam">${esc(naam)}</span><span class="klein">${esc(VORM_UITLEG[v])}</span></span>
+        <span class="meta">${meta} ›</span></button>`;
+    }).join("");
+  }
+
+  function zinMetWoorden(it, h, toonSignaal) {
+    const sig = new Set(it.signaalIdx || []);
+    const woorden = it.woorden.map((w, i) => {
+      if (toonSignaal) {
+        const gem = h.gemarkeerd.has(i), isSig = sig.has(i);
+        const cls = gem && isSig ? "raak" : isSig ? "gemist" : gem ? "naast" : "";
+        return `<span class="woord ${cls}">${esc(w)}</span>`;
+      }
+      return `<button class="woord ${h.gemarkeerd.has(i) ? "aan" : ""}" data-act="woord" data-i="${i}">${esc(w)}</button>`;
+    }).join(" ");
+    return `<blockquote class="zin woorden">${woorden}</blockquote>`;
   }
 
   function optieKnop(o, h) {
@@ -437,49 +594,82 @@
     </div>`;
   }
 
+  function zekerKnoppen() {
+    return `<p class="klein label">Hoe zeker ben je?</p>
+      <div class="zeker">
+        <button data-act="zeker" data-z="gok">Gok</button>
+        <button data-act="zeker" data-z="twijfel">Twijfel</button>
+        <button data-act="zeker" data-z="zeker">Zeker</button>
+      </div>`;
+  }
+
   function viewSessie() {
     const s = S.sessie, h = s.huidig, it = h.item;
     const voortgang = Math.round((s.i / s.rij.length) * 100);
-    const herken = h.vorm === "herken";
+    const v = h.vorm;
+    const fb = h.fase === "feedback";
+    const famNaam = (code) => (S.content.index.families.find((f) => f.code === code) || {}).naam || "";
+    const p = S.content.patronen.get(it.patroon);
+
     let opdracht;
-    if (herken) opdracht = "Welk patroon hoor je?";
-    else if (h.stap === 1) opdracht = "Stap 1 · Wat is je eerste reactie?";
-    else opdracht = "Stap 2 · Wat zeg je nu?";
+    if (v === "herken") opdracht = "Welk patroon hoor je?";
+    else if (v === "tweestappen") opdracht = h.stap === 1 ? "Stap 1 · Wat is je eerste reactie?" : "Stap 2 · Wat zeg je nu?";
+    else if (v === "familie") opdracht = h.stap === 1 ? "Stap 1 · In welke familie zit deze zin?" : `Stap 2 · Welk patroon binnen familie ${esc(p.familie)}?`;
+    else opdracht = h.stap === 1 ? "Stap 1 · Tik de woorden aan die het patroon verraden" : "Stap 2 · Welk patroon hoort bij dit signaal?";
 
     let context = `<blockquote class="zin">“${esc(it.zin)}”</blockquote>`;
-    if (!herken && h.stap === 2) {
+    if (v === "tweestappen" && h.stap === 2) {
       const juist1 = it.stap1.opties.find((o) => o.type === "juist").tekst;
       context = `<div class="gesprek">
         <p class="ander">“${esc(it.zin)}”</p>
         <p class="jij">${esc(juist1)}</p>
         <p class="ander">“${esc(it.antwoord)}”</p></div>`;
+    } else if (v === "signaal") {
+      context = zinMetWoorden(it, h, fb || h.stap === 2);
     }
 
-    let midden;
-    if (h.fase === "kies" && !h.getoond) {
-      midden = `<button class="bedenk" data-act="toon">${herken ? "Benoem eerst zelf het patroon." : "Bedenk eerst zelf wat je zou zeggen."}<br><span class="klein">Tik om de opties te tonen</span></button>`;
+    let midden = "";
+    if (v === "signaal" && h.stap === 1) {
+      if (!fb) {
+        midden = `<div class="knoppen">
+            <button class="${h.geenSignaal ? "gekozen" : ""}" data-act="geenSignaal">Geen signaal</button>
+            <button class="primair" data-act="controleer">Controleer</button>
+          </div><p class="fout" id="signaalFout"></p>`;
+      }
+    } else if (v === "familie" && h.stap === 1 && !h.wachtOpZekerheid && !fb) {
+      midden = `<div class="opties">${h.opties.map((o) =>
+        `<button class="optie" data-act="familie" data-code="${esc(o.code)}">${esc(o.tekst)}</button>`).join("")}</div>`;
+    } else if (h.fase === "kies" && !h.getoond) {
+      midden = `<button class="bedenk" data-act="toon">${v === "herken" ? "Benoem eerst zelf het patroon." : "Bedenk eerst zelf wat je zou zeggen."}<br><span class="klein">Tik om de opties te tonen</span></button>`;
     } else {
       midden = `<div class="opties">${h.opties.map((o) => optieKnop(o, h)).join("")}</div>`;
-      if (h.fase === "kies" && h.keuze) {
-        midden += `<p class="klein label">Hoe zeker ben je?</p>
-          <div class="zeker">
-            <button data-act="zeker" data-z="gok">Gok</button>
-            <button data-act="zeker" data-z="twijfel">Twijfel</button>
-            <button data-act="zeker" data-z="zeker">Zeker</button>
-          </div>`;
-      }
+      if (h.fase === "kies" && h.keuze) midden += zekerKnoppen();
     }
 
     let onder = "";
-    if (h.fase === "feedback") {
+    if (fb) {
       const u = h.uitkomst["stap" + h.stap];
-      const oordeel = u.goed
-        ? (u.zekerheid === "zeker" ? "Goed." : "Goed, maar je was niet zeker.")
-        : "Niet de beste keuze.";
-      const laatste = herken || h.stap === 2;
-      const knopTekst = !laatste ? "Verder naar stap 2" : (s.i + 1 >= s.rij.length ? "Afronden" : "Volgende");
+      const laatste = laatsteStap(h);
+      let oordeel;
+      if (v === "signaal" && h.stap === 1) {
+        oordeel = u.oordeel === "goed" ? "Goed gemarkeerd."
+          : u.oordeel === "deels" ? "Deels: je zag het signaal, maar markeerde ook woorden die er niet bij horen."
+          : it.patroon === "Geen patroon" ? "Deze zin heeft geen signaalwoord." : "Het signaal zat ergens anders.";
+      } else if (v === "familie" && h.stap === 1 && !laatste) {
+        oordeel = u.goed ? `Goed, familie ${esc(p.familie)}.` : `Het is familie ${esc(p.familie)} · ${esc(famNaam(p.familie))}.`;
+      } else {
+        oordeel = u.goed
+          ? (!u.zekerheid || u.zekerheid === "zeker" ? "Goed." : "Goed, maar je was niet zeker.")
+          : "Niet de beste keuze.";
+      }
+      const knopTekst = !laatste
+        ? (v === "tweestappen" ? "Verder naar stap 2" : "Kies het patroon")
+        : (s.i + 1 >= s.rij.length ? "Afronden" : "Volgende");
+      let kaart = "";
+      if (laatste) kaart = patroonKaart(it, v === "tweestappen" ? h.stap : 0);
+      else if (v === "signaal") kaart = `<p class="meta">Groen omlijnd: signaal dat je miste. Rood: geen signaal.</p>`;
       onder = `<p class="oordeel ${u.goed ? "ok" : "nok"}">${oordeel}</p>
-        ${patroonKaart(it, herken ? 0 : h.stap)}
+        ${kaart}
         ${h.vlagOpen ? vlagPaneel() : ""}
         <button class="primair vast" data-act="volgende">${knopTekst}</button>
         ${h.vlagOpen ? "" : `<button class="link" data-act="vlagOpen">Opgave onbruikbaar</button>`}`;
@@ -487,7 +677,7 @@
 
     return `<header class="kop sessiekop">
         <button class="terug" data-act="stopSessie">‹ Stoppen</button>
-        <span class="meta">${esc(VORMEN[h.vorm])} · ${s.i + 1}/${s.rij.length}</span>
+        <span class="meta">${esc(VORM_KORT[v])} · ${s.i + 1}/${s.rij.length}</span>
       </header>
       <div class="balk"><span style="width:${voortgang}%"></span></div>
       <p class="opdracht">${opdracht}</p>
@@ -539,13 +729,36 @@
     // verwarring bij herkennen
     const verw = new Map();
     for (const a of S.attempts) {
-      if (a.oefenvorm !== "herken" || a.goed) continue;
+      const patroonKeuze = a.oefenvorm === "herken" || ((a.oefenvorm === "familie" || a.oefenvorm === "signaal") && a.stap === 2);
+      if (!patroonKeuze || a.goed) continue;
       const k = a.patroon + " → " + a.gekozen;
       verw.set(k, (verw.get(k) || 0) + 1);
     }
     const verwRijen = [...verw.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5)
       .map(([k, n]) => `<div class="rij statisch"><span>${esc(k)}</span><span class="meta">${n}×</span></div>`).join("")
       || `<p class="meta">Nog geen verwarring gemeten.</p>`;
+
+    const famMis = new Map();
+    for (const a of S.attempts) {
+      if (a.oefenvorm !== "familie" || a.stap !== 1 || a.goed) continue;
+      const juist = (S.content.patronen.get(a.patroon) || {}).familie || "?";
+      const k = `${a.patroon} (${juist}) → ${a.gekozen === "-" ? "geen patroon" : a.gekozen}`;
+      famMis.set(k, (famMis.get(k) || 0) + 1);
+    }
+    const famRijen = [...famMis.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5)
+      .map(([k, n]) => `<div class="rij statisch"><span>${esc(k)}</span><span class="meta">${n}×</span></div>`).join("")
+      || `<p class="meta">Nog geen fouten in de familiekeuze.</p>`;
+    const sigTel = { goed: 0, deels: 0, mis: 0 };
+    for (const a of S.attempts) {
+      if (a.oefenvorm !== "signaal" || a.stap !== 1) continue;
+      if (a.goed) sigTel.goed++;
+      else {
+        const it = S.content.items.get(a.item_id);
+        const sig = new Set(it && it.signaalIdx ? it.signaalIdx.map((i) => it.woorden[i]) : []);
+        const raak = a.gekozen.split(" ").some((w) => sig.has(w));
+        raak ? sigTel.deels++ : sigTel.mis++;
+      }
+    }
 
     // keuzes bij twee stappen
     const fout = S.attempts.filter((a) => a.oefenvorm === "tweestappen" && !a.goed);
@@ -572,8 +785,14 @@
       <h3 class="label">Nieuwe zinnen per patroon</h3>
       <p class="meta">Alleen de eerste keer dat je een zin ziet telt mee. Beheerst: 4 van de laatste 5 goed.</p>
       ${patroonRijen}
-      <h3 class="label">Vaakst verward (herkennen)</h3>
+      <h3 class="label">Vaakst verward (patroon kiezen)</h3>
       ${verwRijen}
+      <h3 class="label">Familie gemist</h3>
+      ${famRijen}
+      <h3 class="label">Signaal markeren</h3>
+      <div class="rij statisch"><span>Raak</span><span class="meta">${sigTel.goed}×</span></div>
+      <div class="rij statisch"><span>Deels (te veel woorden)</span><span class="meta">${sigTel.deels}×</span></div>
+      <div class="rij statisch"><span>Mis</span><span class="meta">${sigTel.mis}×</span></div>
       <h3 class="label">Twee stappen: soort fout</h3>
       <div class="rij statisch"><span>Bijna goed gekozen</span><span class="meta">${bijna}×</span></div>
       <div class="rij statisch"><span>Misgreep gekozen</span><span class="meta">${mis}×</span></div>
@@ -593,7 +812,7 @@
           : `<p class="meta">Installeren: open het menu van Chrome (⋮) en kies <em>App installeren</em> of <em>Toevoegen aan startscherm</em>.</p>`}
       <p class="meta">Ingelogd als ${esc(S.user.email || "")}</p>
       <button data-act="uitloggen">Uitloggen</button>
-      <p class="meta versie">Versie 1.3.1</p>`;
+      <p class="meta versie">Versie 1.4</p>`;
   }
 
   const svgBalk = `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`;
@@ -612,12 +831,12 @@
       case "instellingen": S.view = "instellingen"; render(); break;
       case "dagmix":
         S.view = "sessie";
-        startSessie("Dagmix", bouwRij({ dagmix: true }), "home");
+        startSessie("Dagmix", bouwDagmix(false), "home");
         if (!S.sessie) { S.view = "home"; render(); }
         break;
       case "dagmixExtra":
         S.view = "sessie";
-        startSessie("Dagmix", bouwRij({ dagmix: true, aanvullen: true }), "home");
+        startSessie("Dagmix", bouwDagmix(true), "home");
         if (!S.sessie) { S.view = "home"; render(); }
         break;
       case "toggleSet":
@@ -635,6 +854,15 @@
       case "toon": h.getoond = true; h.start = now(); render(); break;
       case "kies": if (h.fase === "kies") { h.keuze = el.dataset.tekst; render(); } break;
       case "zeker": bevestig(el.dataset.z); break;
+      case "woord":
+        if (h.fase !== "kies") break;
+        { const i = Number(el.dataset.i); h.gemarkeerd.has(i) ? h.gemarkeerd.delete(i) : h.gemarkeerd.add(i); }
+        h.geenSignaal = false; render(true); break;
+      case "geenSignaal":
+        if (h.fase !== "kies") break;
+        h.geenSignaal = !h.geenSignaal; if (h.geenSignaal) h.gemarkeerd.clear(); render(true); break;
+      case "controleer": if (h.fase === "kies") controleerSignaal(); break;
+      case "familie": if (h.fase === "kies") kiesFamilie(el.dataset.code); break;
       case "volgende": volgende(); break;
       case "stopSessie":
         S.view = S.sessie.terug === "les" ? "les" : "home"; S.sessie = null; render(); break;
@@ -767,5 +995,5 @@
   })();
 
   // voor tests
-  window.__oefenapp = { S, plan, bouwRij, herkenOpties };
+  window.__oefenapp = { S, plan, bouwRij, bouwDagmix, herkenOpties, volgendeTrede };
 })();

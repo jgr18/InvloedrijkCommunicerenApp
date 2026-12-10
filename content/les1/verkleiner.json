@@ -57,7 +57,21 @@
       "uitleg": "waarom-vraag; lokt verantwoording uit."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "me",
+    "gewoon",
+    "één",
+    "middag",
+    "vrij",
+    "roosteren?"
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VK-02",
@@ -113,7 +127,30 @@
       "uitleg": "oordeel en advies."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "is",
+    "maar",
+    "een",
+    "klein",
+    "dingetje,",
+    "maar",
+    "kun",
+    "je",
+    "de",
+    "toetsweek",
+    "een",
+    "weekje",
+    "opschuiven?"
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    5,
+    12
+   ]
   },
   {
    "id": "L1-BP-VK-03",
@@ -169,7 +206,23 @@
       "uitleg": "kaatst terug; ze voelt zich niet geholpen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "alleen",
+    "even",
+    "naar",
+    "mijn",
+    "concept",
+    "kijken",
+    "voor",
+    "vrijdag?"
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VK-04",
@@ -225,7 +278,26 @@
       "uitleg": "vergelijken met anderen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "alleen",
+    "maar",
+    "dat",
+    "mijn",
+    "lessen",
+    "niet",
+    "meer",
+    "het",
+    "eerste",
+    "uur",
+    "staan."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VK-05",
@@ -281,7 +353,24 @@
       "uitleg": "overtuigen en zijn wens afwijzen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "gewoon",
+    "een",
+    "paar",
+    "technieken",
+    "leren,",
+    "geen",
+    "hele",
+    "opleiding."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VK-06",
@@ -337,7 +426,22 @@
       "uitleg": "verdedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Zullen",
+    "we",
+    "gewoon",
+    "een",
+    "weekendje",
+    "weg,",
+    "alleen",
+    "wij",
+    "tweeën?"
+   ],
+   "signaalIdx": [
+    2,
+    4
+   ]
   },
   {
    "id": "L1-BP-VK-07",
@@ -393,7 +497,28 @@
       "uitleg": "zijn zorg wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "vraag",
+    "maar",
+    "één",
+    "ding:",
+    "zorg",
+    "dat",
+    "de",
+    "nieuwe",
+    "collega",
+    "een",
+    "rustig",
+    "rooster",
+    "krijgt."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VK-08",
@@ -449,7 +574,31 @@
       "uitleg": "advies dat hij niet vroeg."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "gaat",
+    "maar",
+    "om",
+    "een",
+    "kwartiertje:",
+    "kan",
+    "de",
+    "les",
+    "om",
+    "8.45",
+    "beginnen",
+    "in",
+    "plaats",
+    "van",
+    "8.30?"
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-VK-09",
@@ -505,7 +654,30 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "gewoon",
+    "even",
+    "de",
+    "inzet",
+    "van",
+    "Mark",
+    "aanpassen?",
+    "Het",
+    "zijn",
+    "maar",
+    "twee",
+    "uurtjes."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    11,
+    12,
+    13
+   ]
   },
   {
    "id": "L1-BP-VK-10",
@@ -561,7 +733,19 @@
       "uitleg": "oordeel dat zijn bezwaar wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kan",
+    "het",
+    "niet",
+    "gewoon",
+    "iets",
+    "goedkoper?"
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VK-11",
@@ -617,7 +801,25 @@
       "uitleg": "vergelijken met anderen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "maar",
+    "één",
+    "ding:",
+    "een",
+    "vast",
+    "lokaal",
+    "voor",
+    "mijn",
+    "practicum."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VK-12",
@@ -673,7 +875,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Klein",
+    "dingetje,",
+    "maar",
+    "de",
+    "werkgroepen",
+    "staan",
+    "door",
+    "elkaar",
+    "in",
+    "de",
+    "export."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VK-13",
@@ -729,7 +948,31 @@
       "uitleg": "doorverwijzen zonder te luisteren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mag",
+    "ik",
+    "heel",
+    "eventjes",
+    "eerder",
+    "weg",
+    "op",
+    "vrijdag?",
+    "Het",
+    "is",
+    "alleen",
+    "voor",
+    "dit",
+    "blok."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    10,
+    11,
+    12,
+    13
+   ]
   },
   {
    "id": "L1-BP-VK-14",
@@ -785,7 +1028,26 @@
       "uitleg": "advies dat haar punt wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "alleen",
+    "dat",
+    "je",
+    "even",
+    "laat",
+    "weten",
+    "als",
+    "je",
+    "later",
+    "thuis",
+    "bent."
+   ],
+   "signaalIdx": [
+    2,
+    5
+   ]
   },
   {
    "id": "L1-BP-VK-15",
@@ -841,7 +1103,26 @@
       "uitleg": "zijn wens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Doe",
+    "gewoon",
+    "mee",
+    "met",
+    "de",
+    "pubquiz,",
+    "het",
+    "is",
+    "maar",
+    "één",
+    "avond."
+   ],
+   "signaalIdx": [
+    1,
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "L1-BP-VK-16",
@@ -897,7 +1178,23 @@
       "uitleg": "neemt het over en zet druk; botst met ‘verder niks’."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "alleen",
+    "even",
+    "een",
+    "offerte,",
+    "verder",
+    "niks."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-VK-17",
@@ -953,7 +1250,24 @@
       "uitleg": "eigen deskundigheid inzetten tegen zijn plan."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "is",
+    "maar",
+    "een",
+    "pilot",
+    "van",
+    "één",
+    "blok."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-VK-18",
@@ -1009,7 +1323,25 @@
       "uitleg": "advies dat haar wens wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "vraag",
+    "niet",
+    "veel,",
+    "alleen",
+    "dat",
+    "ik",
+    "niet",
+    "op",
+    "woensdag",
+    "hoef."
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-VK-19",
@@ -1065,7 +1397,26 @@
       "uitleg": "kaatst terug."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Zet",
+    "me",
+    "gewoon",
+    "in",
+    "de",
+    "cc,",
+    "meer",
+    "hoef",
+    "ik",
+    "niet."
+   ],
+   "signaalIdx": [
+    2,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "L1-BP-VK-20",
@@ -1121,7 +1472,28 @@
       "uitleg": "oordeel."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "is",
+    "maar",
+    "een",
+    "klein",
+    "groepje",
+    "studenten,",
+    "die",
+    "kunnen",
+    "toch",
+    "ook",
+    "’s",
+    "avonds?"
+   ],
+   "signaalIdx": [
+    2,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-VK-21",
@@ -1177,7 +1549,27 @@
       "uitleg": "advies dat zijn punt wegzet."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "gewoon",
+    "dat",
+    "het",
+    "rooster",
+    "eerder",
+    "klaar",
+    "is,",
+    "dat",
+    "is",
+    "alles."
+   ],
+   "signaalIdx": [
+    2,
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "L1-BP-VK-22",
@@ -1233,7 +1625,24 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nog",
+    "één",
+    "kleine",
+    "wijziging:",
+    "kan",
+    "mijn",
+    "tentamen",
+    "naar",
+    "lokaal",
+    "B?"
+   ],
+   "signaalIdx": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-VK-23",
@@ -1289,7 +1698,22 @@
       "uitleg": "verdedigen; bevestigt het wantrouwen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "heb",
+    "mijn",
+    "rooster",
+    "gewoon",
+    "weer",
+    "niet",
+    "op",
+    "tijd",
+    "gekregen."
+   ],
+   "signaalIdx": [
+    5
+   ]
   },
   {
    "id": "L1-BP-VK-24",
@@ -1345,7 +1769,18 @@
       "uitleg": "regel als antwoord."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "nieuwe",
+    "roostersysteem",
+    "is",
+    "gewoon",
+    "onlogisch."
+   ],
+   "signaalIdx": [
+    5
+   ]
   },
   {
    "id": "L1-BP-VK-25",
@@ -1401,7 +1836,21 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Even",
+    "voor",
+    "de",
+    "duidelijkheid:",
+    "ik",
+    "ben",
+    "dinsdag",
+    "de",
+    "hele",
+    "dag",
+    "vrij."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-VK-26",
@@ -1457,7 +1906,25 @@
       "uitleg": "klacht in plaats van informatie."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kan",
+    "maar",
+    "één",
+    "dag",
+    "per",
+    "week",
+    "op",
+    "locatie",
+    "zijn,",
+    "dat",
+    "staat",
+    "in",
+    "mijn",
+    "contract."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-VK-27",
@@ -1513,7 +1980,16 @@
       "uitleg": "doorverwijzen zonder te luisteren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Iedereen",
+    "wil",
+    "gewoon",
+    "duidelijkheid."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-VK-28",
@@ -1569,7 +2045,24 @@
       "uitleg": "probleem bij een ander leggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "moeten",
+    "het",
+    "gewoon",
+    "zo",
+    "doen,",
+    "anders",
+    "klopt",
+    "de",
+    "formatie",
+    "niet."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-VK-29",
@@ -1625,7 +2118,20 @@
       "uitleg": "verwijt."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "even",
+    "kijken",
+    "of",
+    "lokaal",
+    "2.14",
+    "donderdag",
+    "vrij",
+    "is?"
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-VK-30",
@@ -1681,7 +2187,19 @@
       "uitleg": "schuldgevoel als druk."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "stop",
+    "gewoon",
+    "met",
+    "die",
+    "werkgroep."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   }
  ],
  "familie": "C"

@@ -58,7 +58,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Alle",
+    "lessen",
+    "moeten",
+    "op",
+    "de",
+    "hoofdlocatie."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-MO-02",
@@ -114,7 +125,19 @@
       "uitleg": "haar grens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kan",
+    "niet",
+    "op",
+    "maandag."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-MO-03",
@@ -170,7 +193,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "moeten",
+    "de",
+    "deadline",
+    "van",
+    "vrijdag",
+    "halen."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-MO-04",
@@ -226,7 +262,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "moet",
+    "binnen",
+    "het",
+    "budget",
+    "van",
+    "vijfduizend",
+    "euro."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-MO-05",
@@ -282,7 +332,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "moeten",
+    "zondag",
+    "bij",
+    "mijn",
+    "ouders",
+    "zijn."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-MO-06",
@@ -338,7 +401,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "mag",
+    "niet",
+    "volgens",
+    "de",
+    "privacyregels."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-MO-07",
@@ -394,7 +470,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "moeten",
+    "wel",
+    "twee",
+    "docenten",
+    "per",
+    "groep",
+    "hebben."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-MO-08",
@@ -450,7 +541,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kan",
+    "die",
+    "toets",
+    "niet",
+    "binnen",
+    "een",
+    "week",
+    "nakijken."
+   ],
+   "signaalIdx": [
+    1,
+    4
+   ]
   },
   {
    "id": "L1-BP-MO-09",
@@ -506,7 +612,22 @@
       "uitleg": "zijn grens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kan",
+    "echt",
+    "niet",
+    "mee",
+    "dit",
+    "weekend."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MO-10",
@@ -562,7 +683,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "herkansingen",
+    "moeten",
+    "in",
+    "dezelfde",
+    "week",
+    "als",
+    "de",
+    "toetsen."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-MO-11",
@@ -618,7 +753,26 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "moet",
+    "in",
+    "het",
+    "Nederlands;",
+    "dat",
+    "kan",
+    "niet",
+    "anders."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "L1-BP-MO-12",
@@ -674,7 +828,22 @@
       "uitleg": "een veiligheidsregel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Mijn",
+    "practicum",
+    "moet",
+    "in",
+    "lokaal",
+    "1.04,",
+    "nergens",
+    "anders."
+   ],
+   "signaalIdx": [
+    2,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-MO-13",
@@ -730,7 +899,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "moeten",
+    "echt",
+    "gaan",
+    "sparen."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-MO-14",
@@ -786,7 +966,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "roosters",
+    "moeten",
+    "eerst",
+    "langs",
+    "de",
+    "examencommissie."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-MO-15",
@@ -842,7 +1034,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kan",
+    "geen",
+    "docenten",
+    "missen",
+    "in",
+    "de",
+    "toetsweek."
+   ],
+   "signaalIdx": [
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-MO-16",
@@ -898,7 +1104,21 @@
       "uitleg": "aanzetten tot regelovertreding."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "mag",
+    "ik",
+    "niet",
+    "zelf",
+    "beslissen."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MO-17",
@@ -954,7 +1174,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "training",
+    "moet",
+    "op",
+    "locatie;",
+    "dat",
+    "is",
+    "beleid."
+   ],
+   "signaalIdx": [
+    2,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-MO-18",
@@ -1010,7 +1246,19 @@
       "uitleg": "haar grens wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "om",
+    "half",
+    "vier",
+    "weg."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-MO-19",
@@ -1066,7 +1314,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "We",
+    "moeten",
+    "op",
+    "tijd",
+    "vertrekken."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-MO-20",
@@ -1122,7 +1381,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Alle",
+    "docenten",
+    "moeten",
+    "de",
+    "training",
+    "volgen."
+   ],
+   "signaalIdx": [
+    2
+   ]
   },
   {
    "id": "L1-BP-MO-21",
@@ -1178,7 +1448,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "kan",
+    "die",
+    "wijziging",
+    "niet",
+    "meer",
+    "doorvoeren."
+   ],
+   "signaalIdx": [
+    1,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-MO-22",
@@ -1234,7 +1518,22 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "tentamen",
+    "moet",
+    "op",
+    "papier;",
+    "digitaal",
+    "kan",
+    "niet."
+   ],
+   "signaalIdx": [
+    2,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-MO-23",
@@ -1290,7 +1589,24 @@
       "uitleg": "ongepaste eis."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "dinsdag",
+    "naar",
+    "de",
+    "tandarts,",
+    "dus",
+    "ik",
+    "ben",
+    "er",
+    "pas",
+    "om",
+    "tien",
+    "uur."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-MO-24",
@@ -1346,7 +1662,21 @@
       "uitleg": "haar plan wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Kun",
+    "je",
+    "zorgen",
+    "dat",
+    "ik",
+    "op",
+    "dinsdag",
+    "kan?"
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-MO-25",
@@ -1402,7 +1732,21 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "kan",
+    "echt",
+    "niet,",
+    "zo’n",
+    "rooster."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-MO-26",
@@ -1458,7 +1802,26 @@
       "uitleg": "de twijfel wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "moet",
+    "er",
+    "nog",
+    "een",
+    "paar",
+    "dagen",
+    "over",
+    "nadenken."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "L1-BP-MO-27",
@@ -1514,7 +1877,20 @@
       "uitleg": "zijn punt wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Iedereen",
+    "weet",
+    "dat",
+    "het",
+    "zo",
+    "niet",
+    "kan."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-MO-28",
@@ -1570,7 +1946,25 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Nu",
+    "moet",
+    "het",
+    "echt",
+    "eens",
+    "anders",
+    "met",
+    "de",
+    "inzet."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-MO-29",
@@ -1626,7 +2020,20 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Weer",
+    "kan",
+    "ik",
+    "niet",
+    "in",
+    "mijn",
+    "eigen",
+    "lokaal."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-MO-30",
@@ -1682,7 +2089,26 @@
       "uitleg": "bezwaar."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "wil",
+    "niet",
+    "dat",
+    "het",
+    "weer",
+    "moet",
+    "zoals",
+    "vorig",
+    "jaar."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
   }
  ]
 }

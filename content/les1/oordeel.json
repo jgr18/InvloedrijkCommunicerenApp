@@ -58,7 +58,16 @@
       "uitleg": "tegenargument."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "rooster",
+    "is",
+    "slecht."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-OO-02",
@@ -114,7 +123,17 @@
       "uitleg": "tegenargument."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "nieuwe",
+    "procedure",
+    "is",
+    "onwerkbaar."
+   ],
+   "signaalIdx": [
+    4
+   ]
   },
   {
    "id": "L1-BP-OO-03",
@@ -170,7 +189,21 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "vorige",
+    "training",
+    "had",
+    "geen",
+    "enkele",
+    "waarde."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "L1-BP-OO-04",
@@ -226,7 +259,17 @@
       "uitleg": "afdoen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "bank",
+    "is",
+    "echt",
+    "lelijk."
+   ],
+   "signaalIdx": [
+    4
+   ]
   },
   {
    "id": "L1-BP-OO-05",
@@ -282,7 +325,16 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "overleg",
+    "is",
+    "zinloos."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-OO-06",
@@ -338,7 +390,16 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "lokaalindeling",
+    "is",
+    "onlogisch."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-OO-07",
@@ -394,7 +455,20 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dit",
+    "voorstel",
+    "is",
+    "niet",
+    "te",
+    "doen."
+   ],
+   "signaalIdx": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "L1-BP-OO-08",
@@ -450,7 +524,17 @@
       "uitleg": "uitstel als antwoord."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "nieuwe",
+    "app",
+    "is",
+    "waardeloos."
+   ],
+   "signaalIdx": [
+    4
+   ]
   },
   {
    "id": "L1-BP-OO-09",
@@ -506,7 +590,16 @@
       "uitleg": "afdoen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "restaurant",
+    "was",
+    "slecht."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-OO-10",
@@ -562,7 +655,18 @@
       "uitleg": "zijn probleem wegredeneren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "toetsprogramma",
+    "is",
+    "niet",
+    "gebruiksvriendelijk."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-OO-11",
@@ -618,7 +722,18 @@
       "uitleg": "verdedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Jullie",
+    "offerte",
+    "is",
+    "te",
+    "vaag."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-OO-12",
@@ -674,7 +789,18 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "vakantie",
+    "was",
+    "een",
+    "mislukking."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-OO-13",
@@ -730,7 +856,19 @@
       "uitleg": "verantwoordelijkheid verleggen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "communicatie",
+    "vanuit",
+    "het",
+    "roosterbureau",
+    "is",
+    "slecht."
+   ],
+   "signaalIdx": [
+    6
+   ]
   },
   {
    "id": "L1-BP-OO-14",
@@ -786,7 +924,18 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "nieuwe",
+    "werkgroepformat",
+    "werkt",
+    "niet."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-OO-15",
@@ -842,7 +991,19 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "verdeling",
+    "van",
+    "de",
+    "surveillances",
+    "is",
+    "oneerlijk."
+   ],
+   "signaalIdx": [
+    6
+   ]
   },
   {
    "id": "L1-BP-OO-16",
@@ -898,7 +1059,17 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "evaluatieformulieren",
+    "zeggen",
+    "niks."
+   ],
+   "signaalIdx": [
+    2,
+    3
+   ]
   },
   {
    "id": "L1-BP-OO-17",
@@ -954,7 +1125,21 @@
       "uitleg": "ontmoedigen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "rooster",
+    "van",
+    "blok",
+    "2",
+    "was",
+    "een",
+    "ramp."
+   ],
+   "signaalIdx": [
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-OO-18",
@@ -1010,7 +1195,16 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "feest",
+    "was",
+    "saai."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-OO-19",
@@ -1066,7 +1260,16 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "dashboard",
+    "is",
+    "onbruikbaar."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-OO-20",
@@ -1122,7 +1325,18 @@
       "uitleg": "afdoen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "vergaderingen",
+    "zijn",
+    "te",
+    "lang."
+   ],
+   "signaalIdx": [
+    3,
+    4
+   ]
   },
   {
    "id": "L1-BP-OO-21",
@@ -1178,7 +1392,16 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Die",
+    "film",
+    "was",
+    "onzin."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-OO-22",
@@ -1234,7 +1457,16 @@
       "uitleg": "afdoen."
      }
     ]
-   }
+   },
+   "woorden": [
+    "De",
+    "herkansingsregeling",
+    "is",
+    "onrechtvaardig."
+   ],
+   "signaalIdx": [
+    3
+   ]
   },
   {
    "id": "L1-BP-OO-23",
@@ -1290,7 +1522,18 @@
       "uitleg": "afstandelijk."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Goed",
+    "werk,",
+    "het",
+    "rooster",
+    "ziet",
+    "er",
+    "prima",
+    "uit."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-OO-24",
@@ -1346,7 +1589,22 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "kan",
+    "niet:",
+    "twee",
+    "groepen",
+    "in",
+    "één",
+    "lokaal."
+   ],
+   "signaalIdx": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "L1-BP-OO-25",
@@ -1402,7 +1660,24 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Het",
+    "lokaal",
+    "is",
+    "te",
+    "klein:",
+    "er",
+    "zijn",
+    "vijfentwintig",
+    "plaatsen",
+    "en",
+    "ik",
+    "heb",
+    "dertig",
+    "studenten."
+   ],
+   "signaalIdx": []
   },
   {
    "id": "L1-BP-OO-26",
@@ -1458,7 +1733,20 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Sinds",
+    "de",
+    "nieuwe",
+    "planner",
+    "is",
+    "de",
+    "lokaalbezetting",
+    "slechter."
+   ],
+   "signaalIdx": [
+    0
+   ]
   },
   {
    "id": "L1-BP-OO-27",
@@ -1514,7 +1802,23 @@
       "uitleg": "druk zetten."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Dat",
+    "plan",
+    "is",
+    "slecht;",
+    "we",
+    "doen",
+    "het",
+    "niet."
+   ],
+   "signaalIdx": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "L1-BP-OO-28",
@@ -1570,7 +1874,22 @@
       "uitleg": "tegenspreken."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Eerlijk",
+    "gezegd",
+    "vind",
+    "ik",
+    "het",
+    "nieuwe",
+    "beleid",
+    "niet",
+    "goed."
+   ],
+   "signaalIdx": [
+    0,
+    1
+   ]
   },
   {
    "id": "L1-BP-OO-29",
@@ -1626,7 +1945,23 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Een",
+    "halfuur",
+    "pauze",
+    "is",
+    "te",
+    "kort;",
+    "ik",
+    "wil",
+    "drie",
+    "kwartier."
+   ],
+   "signaalIdx": [
+    8,
+    9
+   ]
   },
   {
    "id": "L1-BP-OO-30",
@@ -1682,7 +2017,28 @@
       "uitleg": "bagatelliseren."
      }
     ]
-   }
+   },
+   "woorden": [
+    "Ik",
+    "weet",
+    "nog",
+    "niet",
+    "of",
+    "het",
+    "voorstel",
+    "goed",
+    "is;",
+    "ik",
+    "kom",
+    "erop",
+    "terug."
+   ],
+   "signaalIdx": [
+    9,
+    10,
+    11,
+    12
+   ]
   }
  ]
 }
