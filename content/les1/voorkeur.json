@@ -1,8 +1,8 @@
 {
  "set": "voorkeur",
  "titel": "Voorkeur boven iets anders",
- "familie": "A",
- "versie": "1.0",
+ "familie": "3",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-VO-01",
@@ -2019,8 +2019,8 @@
    "id": "L1-BP-VO-29",
    "soort": "Lokzin",
    "zin": "Iedereen heeft liever online les.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘iedereen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen’",
    "stap1": {
     "opties": [
      {
@@ -2031,7 +2031,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat werkt er online wat op locatie niet werkt?",
-      "uitleg": "voorkeurvraag; mist de versterker."
+      "uitleg": "voorkeurvraag; mist het collectief (bewijs via de groep)."
      },
      {
       "type": "bijna2",
@@ -2051,7 +2051,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent het voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",

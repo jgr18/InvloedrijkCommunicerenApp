@@ -1,8 +1,8 @@
 {
  "set": "herhaling",
  "titel": "Herhaling",
- "familie": "C",
- "versie": "1.0",
+ "familie": "3",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-HH-01",
@@ -1596,8 +1596,8 @@
    "id": "L1-BP-HH-24",
    "soort": "Lokzin",
    "zin": "Altijd zeggen de studenten dat het rooster te vol is.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘de studenten zeggen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘de studenten zeggen’",
    "stap1": {
     "opties": [
      {
@@ -1628,7 +1628,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent het voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",

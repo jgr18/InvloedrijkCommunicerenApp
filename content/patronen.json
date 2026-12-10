@@ -2,8 +2,8 @@
  "patronen": [
   {
    "naam": "Verzoek",
-   "familie": "A",
-   "familieNaam": "De oplossing staat al klaar",
+   "familie": "1",
+   "familieNaam": "Oplossingen",
    "herken": "‘Kun je …’, ‘Mag ik …’, ‘Ik wil …’",
    "verbergt": "een eigen bedachte oplossing; het doel blijft onuitgesproken",
    "eersteVraag": "Wat zou dat je opleveren?",
@@ -11,35 +11,35 @@
   },
   {
    "naam": "Middel",
-   "familie": "A",
-   "familieNaam": "De oplossing staat al klaar",
+   "familie": "1",
+   "familieNaam": "Oplossingen",
    "herken": "‘een training’, ‘een tool’, ‘een overleg’, ‘een vast lokaal’",
    "verbergt": "het middel wordt verward met het resultaat",
    "eersteVraag": "Wat moet er na [die training] anders zijn?",
    "doorNaarBelang": "Waaraan merk je dat het gelukt is?"
   },
   {
-   "naam": "Voorkeur boven iets anders",
-   "familie": "A",
-   "familieNaam": "De oplossing staat al klaar",
-   "herken": "‘liever … dan …’, ‘in plaats van’, ‘beter als’",
-   "verbergt": "een criterium waaraan de oplossing moet voldoen",
-   "eersteVraag": "Wat werkt er bij [X] wat bij [Y] niet werkt?",
-   "doorNaarBelang": "Wat is daar voor jou belangrijk aan?"
-  },
-  {
    "naam": "Precieze maat",
-   "familie": "A",
-   "familieNaam": "De oplossing staat al klaar",
+   "familie": "1",
+   "familieNaam": "Oplossingen",
    "herken": "‘een week eerder’, ‘zes weken’, ‘om half tien’",
    "verbergt": "een concrete afhankelijkheid of eerdere ervaring",
    "eersteVraag": "Wat moet er in [die week] gebeuren?",
    "doorNaarBelang": "Wat hangt er voor jou van af?"
   },
   {
+   "naam": "Vage aanduiding",
+   "familie": "1",
+   "familieNaam": "Oplossingen",
+   "herken": "‘iets met’, ‘zoiets als’, ‘een soort’",
+   "verbergt": "een gevoeld probleem dat nog geen naam heeft",
+   "eersteVraag": "Wat moet er na afloop anders zijn?",
+   "doorNaarBelang": "Hoe merk je dat het gelukt is?"
+  },
+  {
    "naam": "Vermijding",
-   "familie": "B",
-   "familieNaam": "Wat de ander níet wil",
+   "familie": "2",
+   "familieNaam": "Afwijzingen",
    "herken": "‘geen gedoe’, ‘voorkomen dat’, ‘niet weer’, ‘zonder dat’",
    "verbergt": "het belang in negatieve vorm",
    "eersteVraag": "Wat zou je in plaats daarvan willen?",
@@ -47,53 +47,44 @@
   },
   {
    "naam": "Besluit of nee",
-   "familie": "B",
-   "familieNaam": "Wat de ander níet wil",
+   "familie": "2",
+   "familieNaam": "Afwijzingen",
    "herken": "‘Ik stop …’, ‘Ik doe niet meer mee’, ‘We gaan het niet doen’",
    "verbergt": "een afweging die al gemaakt is; doorvragen voelt als ompraten",
    "eersteVraag": "Erkennen, dan: Hoe ben je daartoe gekomen?",
    "doorNaarBelang": "Wat is voor jou belangrijk in hoe het nu verder gaat?"
   },
   {
+   "naam": "Uitstel",
+   "familie": "2",
+   "familieNaam": "Afwijzingen",
+   "herken": "‘even over nadenken’, ‘ik kom erop terug’, ‘nu even niet’",
+   "verbergt": "twijfel waarvan de bron onbekend is: aanbod, beslisser of moment",
+   "eersteVraag": "Wat wil je nog afwegen?",
+   "doorNaarBelang": "Wat moet er gebeuren voordat je kunt besluiten?"
+  },
+  {
+   "naam": "Voorkeur boven iets anders",
+   "familie": "3",
+   "familieNaam": "Vergelijkingen",
+   "herken": "‘liever … dan …’, ‘in plaats van’, ‘beter als’",
+   "verbergt": "een criterium waaraan de oplossing moet voldoen",
+   "eersteVraag": "Wat werkt er bij [X] wat bij [Y] niet werkt?",
+   "doorNaarBelang": "Wat is daar voor jou belangrijk aan?"
+  },
+  {
    "naam": "Verandering",
-   "familie": "B",
-   "familieNaam": "Wat de ander níet wil",
+   "familie": "3",
+   "familieNaam": "Vergelijkingen",
    "herken": "‘niet meer’, ‘tegenwoordig’, ‘sinds’, ‘vroeger wel’",
    "verbergt": "er is iets gebeurd of veranderd",
    "eersteVraag": "Wat is er veranderd?",
    "doorNaarBelang": "Wat zou je terug willen hebben?"
   },
   {
-   "naam": "Verkleiner",
-   "familie": "C",
-   "familieNaam": "Lading in de woorden",
-   "herken": "‘gewoon’, ‘alleen even’, ‘maar één’, ‘een klein dingetje’",
-   "verbergt": "verwachte weerstand, of een belang dat groter is dan het lijkt",
-   "eersteVraag": "Wat zou [die ene middag] je opleveren?",
-   "doorNaarBelang": "Wat maakt het voor jou belangrijk?"
-  },
-  {
-   "naam": "Versterker of bewijs",
-   "familie": "C",
-   "familieNaam": "Lading in de woorden",
-   "herken": "‘zelfs’, ‘iedereen’, ‘echt’, ‘de studenten zeggen ook’",
-   "verbergt": "steun zoeken voor het eigen punt; het probleem is groter dan erkend",
-   "eersteVraag": "Wat merk jij er zelf van?",
-   "doorNaarBelang": "Wat betekent het voor jou?"
-  },
-  {
-   "naam": "Aankondiger",
-   "familie": "C",
-   "familieNaam": "Lading in de woorden",
-   "herken": "‘eerlijk gezegd’, ‘ik zeg het maar gewoon’, ‘om eerlijk te zijn’",
-   "verbergt": "iets wat moeite kost om te zeggen; vaak kritiek of gemis aan invloed",
-   "eersteVraag": "Fijn dat je het zegt. Waar wringt het?",
-   "doorNaarBelang": "Wat zou er voor jou anders moeten?"
-  },
-  {
    "naam": "Herhaling",
-   "familie": "C",
-   "familieNaam": "Lading in de woorden",
+   "familie": "3",
+   "familieNaam": "Vergelijkingen",
    "herken": "‘weer’, ‘altijd’, ‘steeds’, ‘elke keer’",
    "verbergt": "een patroon; vaak gedeukt vertrouwen",
    "eersteVraag": "Wat betekent het voor je dat dit opnieuw gebeurt?",
@@ -101,57 +92,57 @@
   },
   {
    "naam": "Lang gekoesterd",
-   "familie": "C",
-   "familieNaam": "Lading in de woorden",
+   "familie": "3",
+   "familieNaam": "Vergelijkingen",
    "herken": "‘eindelijk’, ‘nu echt’, ‘dit jaar moet het’",
    "verbergt": "eerdere mislukte pogingen of druk",
    "eersteVraag": "Wat zou ‘goed geregeld’ voor je betekenen?",
    "doorNaarBelang": "Wat staat er voor je op het spel?"
   },
   {
+   "naam": "Verkleiner",
+   "familie": "4",
+   "familieNaam": "Inkledingen",
+   "herken": "‘gewoon’, ‘alleen even’, ‘maar één’, ‘een klein dingetje’",
+   "verbergt": "verwachte weerstand, of een belang dat groter is dan het lijkt",
+   "eersteVraag": "Wat zou [die ene middag] je opleveren?",
+   "doorNaarBelang": "Wat maakt het voor jou belangrijk?"
+  },
+  {
+   "naam": "Collectief",
+   "familie": "4",
+   "familieNaam": "Inkledingen",
+   "herken": "Bewijs via de groep: ‘iedereen’, ‘zelfs [persoon]’, ‘de studenten zeggen ook’ · Namens de groep: ‘voor ons’, ‘het team vindt’, ‘mijn mensen willen’",
+   "verbergt": "Bewijs: steun zoeken voor het eigen punt · Namens: wiens belang dit is, en wat het eigen belang is",
+   "eersteVraag": "Bewijs: Wat merk jij er zelf van? · Namens: Wat is voor het team het belangrijkste?",
+   "doorNaarBelang": "Bewijs: Wat betekent het voor jou? · Namens: En voor jou zelf?"
+  },
+  {
+   "naam": "Aankondiger",
+   "familie": "4",
+   "familieNaam": "Inkledingen",
+   "herken": "‘eerlijk gezegd’, ‘ik zeg het maar gewoon’, ‘om eerlijk te zijn’",
+   "verbergt": "iets wat moeite kost om te zeggen; vaak kritiek of gemis aan invloed",
+   "eersteVraag": "Ruimte geven: Fijn dat je het zegt. Waar wringt het?",
+   "doorNaarBelang": "Wat zou er voor jou anders moeten?"
+  },
+  {
    "naam": "Oordeel zonder maatstaf",
-   "familie": "D",
-   "familieNaam": "Oordeel, regel en wie het zegt",
-   "herken": "‘slecht’, ‘geen nut’, ‘niet te doen’, ‘onlogisch’",
+   "familie": "5",
+   "familieNaam": "Oordelen",
+   "herken": "‘slecht’, ‘oneerlijk’, ‘geen nut’, ‘niet te doen’, ‘onlogisch’",
    "verbergt": "het criterium waaraan iets niet voldoet",
-   "eersteVraag": "Wat zou het voor jou wél bruikbaar maken?",
-   "doorNaarBelang": "Waaraan zou je merken dat het werkt?"
+   "eersteVraag": "Wat maakt het [oneerlijk] voor je?",
+   "doorNaarBelang": "Wat zou het wél [eerlijk] maken?"
   },
   {
    "naam": "Moeten en niet kunnen",
-   "familie": "D",
-   "familieNaam": "Oordeel, regel en wie het zegt",
+   "familie": "5",
+   "familieNaam": "Oordelen",
    "herken": "‘het moet’, ‘dat kan niet’, ‘we moeten wel’",
    "verbergt": "een regel die iets beschermt",
    "eersteVraag": "Wat gebeurt er als het anders gaat?",
    "doorNaarBelang": "Wat wil je daarmee veiligstellen?"
-  },
-  {
-   "naam": "Namens anderen",
-   "familie": "D",
-   "familieNaam": "Oordeel, regel en wie het zegt",
-   "herken": "‘voor ons’, ‘het team vindt’, ‘mijn mensen willen’",
-   "verbergt": "wiens belang is dit, en wat is het eigen belang?",
-   "eersteVraag": "Wat is voor het team het belangrijkste?",
-   "doorNaarBelang": "En voor jou zelf?"
-  },
-  {
-   "naam": "Vage aanduiding",
-   "familie": "E",
-   "familieNaam": "Vaag of uitgesteld",
-   "herken": "‘iets met’, ‘zoiets als’, ‘een soort’",
-   "verbergt": "een gevoeld probleem dat nog geen naam heeft",
-   "eersteVraag": "Wat moet er na afloop anders zijn?",
-   "doorNaarBelang": "Hoe merk je dat het gelukt is?"
-  },
-  {
-   "naam": "Uitstel",
-   "familie": "E",
-   "familieNaam": "Vaag of uitgesteld",
-   "herken": "‘even over nadenken’, ‘ik kom erop terug’, ‘nu even niet’",
-   "verbergt": "twijfel waarvan de bron onbekend is: aanbod, beslisser of moment",
-   "eersteVraag": "Wat wil je nog afwegen?",
-   "doorNaarBelang": "Wat moet er gebeuren voordat je kunt besluiten?"
   },
   {
    "naam": "Geen patroon",

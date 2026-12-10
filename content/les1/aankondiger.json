@@ -1,8 +1,8 @@
 {
  "set": "aankondiger",
  "titel": "Aankondiger",
- "familie": "C",
- "versie": "1.0",
+ "familie": "4",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-AK-01",
@@ -1892,8 +1892,8 @@
    "id": "L1-BP-AK-26",
    "soort": "Lokzin",
    "zin": "Eerlijk waar, iedereen in mijn team is boos over de toetsweek.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘eerlijk waar’, ‘iedereen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘eerlijk waar’, ‘iedereen’",
    "stap1": {
     "opties": [
      {
@@ -1904,7 +1904,7 @@
      {
       "type": "bijna1",
       "tekst": "Fijn dat je het zegt. Waar wringt het?",
-      "uitleg": "aankondigervraag; dicht bij, maar mist de versterker."
+      "uitleg": "aankondigervraag; dicht bij, maar mist het collectief (bewijs via de groep)."
      },
      {
       "type": "bijna2",
@@ -1924,7 +1924,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent het voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",

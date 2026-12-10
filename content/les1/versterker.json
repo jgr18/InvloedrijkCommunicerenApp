@@ -1,15 +1,15 @@
 {
  "set": "versterker",
- "titel": "Versterker of bewijs",
- "familie": "C",
- "versie": "1.0",
+ "titel": "Collectief: bewijs via de groep",
+ "familie": "4",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-VS-01",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Iedereen klaagt over het nieuwe rooster.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘iedereen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen’",
    "stap1": {
     "opties": [
      {
@@ -40,7 +40,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -73,10 +73,10 @@
   },
   {
    "id": "L1-BP-VS-02",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Zelfs de directeur vindt dat de toetsweek anders moet.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘zelfs de directeur’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘zelfs de directeur’",
    "stap1": {
     "opties": [
      {
@@ -107,7 +107,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent het voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -145,16 +145,16 @@
   },
   {
    "id": "L1-BP-VS-03",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Echt niemand snapt dat nieuwe formulier.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘echt niemand’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘niemand’",
    "stap1": {
     "opties": [
      {
       "type": "juist",
       "tekst": "Wat merk jij er zelf van?",
-      "uitleg": "haal de versterker terug naar de eigen ervaring."
+      "uitleg": "haal het bewijs via de groep terug naar de eigen ervaring."
      },
      {
       "type": "bijna1",
@@ -179,7 +179,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent het voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -207,16 +207,15 @@
     "formulier."
    ],
    "signaalIdx": [
-    0,
     1
    ]
   },
   {
    "id": "L1-BP-VS-04",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Onze medewerkers zeggen ook dat ze meer begeleiding nodig hebben.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘zeggen ook’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘zeggen ook’",
    "stap1": {
     "opties": [
      {
@@ -247,7 +246,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -285,10 +284,10 @@
   },
   {
    "id": "L1-BP-VS-05",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Iedereen vindt dat je te hard werkt.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘iedereen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen’",
    "stap1": {
     "opties": [
      {
@@ -319,7 +318,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent het voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -353,10 +352,10 @@
   },
   {
    "id": "L1-BP-VS-06",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "De studenten zeggen ook dat dit lokaal te klein is.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘de studenten zeggen ook’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘de studenten zeggen ook’",
    "stap1": {
     "opties": [
      {
@@ -387,7 +386,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -427,10 +426,10 @@
   },
   {
    "id": "L1-BP-VS-07",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Het hele team is echt op.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘het hele team’, ‘echt’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘het hele team’",
    "stap1": {
     "opties": [
      {
@@ -461,7 +460,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent het voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -491,16 +490,15 @@
    "signaalIdx": [
     0,
     1,
-    2,
-    4
+    2
    ]
   },
   {
    "id": "L1-BP-VS-08",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Zelfs de conciërge weet niet meer welk lokaal vrij is.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘zelfs de conciërge’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘zelfs de conciërge’",
    "stap1": {
     "opties": [
      {
@@ -531,7 +529,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -570,10 +568,10 @@
   },
   {
    "id": "L1-BP-VS-09",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Echt iedereen gaat tegenwoordig op een cursus mindfulness.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘echt iedereen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen’",
    "stap1": {
     "opties": [
      {
@@ -604,7 +602,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -634,16 +632,15 @@
     "mindfulness."
    ],
    "signaalIdx": [
-    0,
     1
    ]
   },
   {
    "id": "L1-BP-VS-10",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Alle docenten willen de herkansingen in de laatste week.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘alle docenten’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘alle docenten’",
    "stap1": {
     "opties": [
      {
@@ -674,7 +671,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -711,10 +708,10 @@
   },
   {
    "id": "L1-BP-VS-11",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Echt alle leidinggevenden worstelen met verzuimgesprekken.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘echt alle’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘alle’",
    "stap1": {
     "opties": [
      {
@@ -745,7 +742,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -773,16 +770,15 @@
     "verzuimgesprekken."
    ],
    "signaalIdx": [
-    0,
     1
    ]
   },
   {
    "id": "L1-BP-VS-12",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "De opleidingsmanager zegt ook dat het rooster te laat is.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘zegt ook’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘zegt ook’",
    "stap1": {
     "opties": [
      {
@@ -813,7 +809,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -851,10 +847,10 @@
   },
   {
    "id": "L1-BP-VS-13",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Zelfs mijn moeder vindt dat we een grotere auto nodig hebben.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘zelfs mijn moeder’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘zelfs mijn moeder’",
    "stap1": {
     "opties": [
      {
@@ -885,7 +881,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -925,10 +921,10 @@
   },
   {
    "id": "L1-BP-VS-14",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Iedereen weet dat de maandagochtend niet werkt.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘iedereen weet’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen weet’",
    "stap1": {
     "opties": [
      {
@@ -959,7 +955,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -994,10 +990,10 @@
   },
   {
    "id": "L1-BP-VS-15",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Echt elke opleiding heeft last van de nieuwe tool.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘echt elke’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘elke’",
    "stap1": {
     "opties": [
      {
@@ -1028,7 +1024,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -1059,16 +1055,15 @@
     "tool."
    ],
    "signaalIdx": [
-    0,
     1
    ]
   },
   {
    "id": "L1-BP-VS-16",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Zelfs onze klanten merken dat het team niet goed samenwerkt.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘zelfs onze klanten’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘zelfs onze klanten’",
    "stap1": {
     "opties": [
      {
@@ -1099,7 +1094,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -1138,10 +1133,10 @@
   },
   {
    "id": "L1-BP-VS-17",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Iedereen zegt dat ik een nieuwe baan moet zoeken.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘iedereen zegt’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen zegt’",
    "stap1": {
     "opties": [
      {
@@ -1172,7 +1167,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -1209,10 +1204,10 @@
   },
   {
    "id": "L1-BP-VS-18",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Ook de examencommissie vindt dat de toetsen te dicht op elkaar zitten.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘ook de examencommissie’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘ook de examencommissie’",
    "stap1": {
     "opties": [
      {
@@ -1243,7 +1238,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -1284,10 +1279,10 @@
   },
   {
    "id": "L1-BP-VS-19",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Echt alle mentoren hebben het te druk.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘echt alle’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘alle’",
    "stap1": {
     "opties": [
      {
@@ -1318,7 +1313,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -1347,16 +1342,15 @@
     "druk."
    ],
    "signaalIdx": [
-    0,
     1
    ]
   },
   {
    "id": "L1-BP-VS-20",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Iedereen vindt de nieuwe roosterapp onduidelijk.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘iedereen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen’",
    "stap1": {
     "opties": [
      {
@@ -1387,7 +1381,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -1420,10 +1414,10 @@
   },
   {
    "id": "L1-BP-VS-21",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "De buren zeggen ook dat onze hond te veel blaft.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘de buren zeggen ook’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘de buren zeggen ook’",
    "stap1": {
     "opties": [
      {
@@ -1454,7 +1448,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -1494,10 +1488,10 @@
   },
   {
    "id": "L1-BP-VS-22",
-   "soort": "Versterker of bewijs",
+   "soort": "Collectief",
    "zin": "Zelfs de stagebedrijven vragen of de lessen anders kunnen.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘zelfs de stagebedrijven’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘zelfs de stagebedrijven’",
    "stap1": {
     "opties": [
      {
@@ -1528,7 +1522,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -1580,7 +1574,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat merk jij er zelf van?",
-      "uitleg": "versterkervraag bij een bedankje."
+      "uitleg": "bewijsvraag bij een bedankje."
      },
      {
       "type": "bijna2",
@@ -1647,7 +1641,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat merk jij er zelf van?",
-      "uitleg": "versterkervraag; mist de herhaling."
+      "uitleg": "bewijsvraag; mist de herhaling."
      },
      {
       "type": "bijna2",
@@ -1704,8 +1698,8 @@
    "id": "L1-BP-VS-25",
    "soort": "Lokzin",
    "zin": "Mijn team vindt echt dat de vergaderingen korter moeten.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘mijn team vindt’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘mijn team vindt’",
    "stap1": {
     "opties": [
      {
@@ -1716,7 +1710,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat merk jij er zelf van?",
-      "uitleg": "versterkervraag; komt aan bod, maar pas in de tweede stap."
+      "uitleg": "bewijsvraag; komt aan bod, maar pas in de tweede stap."
      },
      {
       "type": "bijna2",
@@ -1736,7 +1730,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1788,7 +1782,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat merk jij er zelf van?",
-      "uitleg": "versterkervraag; mist de aankondiger."
+      "uitleg": "bewijsvraag; mist de aankondiger."
      },
      {
       "type": "bijna2",
@@ -1859,18 +1853,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het voor jou zinloos?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat merk jij er zelf van?",
-      "uitleg": "versterkervraag; ‘echt’ versterkt hier het oordeel."
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Wie zitten er in dat overleg?",
-      "uitleg": "details."
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "bewijsvraag; ‘echt’ versterkt hier alleen het oordeel."
      },
      {
       "type": "misgreep",
@@ -1879,13 +1873,13 @@
      }
     ]
    },
-   "antwoord": "Als er besluiten worden genomen in plaats van dat alleen informatie wordt gedeeld.",
+   "antwoord": "Er wordt alleen informatie gedeeld; we besluiten nooit iets.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1931,7 +1925,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat merk jij er zelf van?",
-      "uitleg": "versterkervraag; er is geen bewijs of steun."
+      "uitleg": "bewijsvraag; er is geen bewijs of steun."
      },
      {
       "type": "bijna2",
@@ -2001,7 +1995,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat merk jij er zelf van?",
-      "uitleg": "versterkervraag bij een praktische melding."
+      "uitleg": "bewijsvraag bij een praktische melding."
      },
      {
       "type": "bijna2",
@@ -2070,7 +2064,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat merk jij er zelf van?",
-      "uitleg": "versterkervraag; mist de lading van ‘eindelijk’."
+      "uitleg": "bewijsvraag; mist de lading van ‘eindelijk’."
      },
      {
       "type": "bijna2",

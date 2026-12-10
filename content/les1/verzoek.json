@@ -1,8 +1,8 @@
 {
  "set": "verzoek",
  "titel": "Verzoek",
- "familie": "A",
- "versie": "1.0",
+ "familie": "1",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-VZ-01",
@@ -1767,8 +1767,8 @@
    "id": "L1-BP-VZ-26",
    "soort": "Lokzin",
    "zin": "Mag ik namens het team vragen om minder roosterwijzigingen?",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘namens het team’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘namens het team’",
    "stap1": {
     "opties": [
      {
@@ -1799,7 +1799,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -2058,18 +2058,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél logisch maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het rooster onlogisch voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat zou opnieuw bekijken je opleveren?",
-      "uitleg": "verzoekvraag; mist het oordeel."
+      "tekst": "Wat zou het voor jou wél logisch maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Welke week vooral?",
-      "uitleg": "details."
+      "tekst": "Wat zou opnieuw bekijken je opleveren?",
+      "uitleg": "verzoekvraag; mist het oordeel."
      },
      {
       "type": "misgreep",
@@ -2078,13 +2078,13 @@
      }
     ]
    },
-   "antwoord": "Dat mijn hoorcollege vóór de werkgroep staat en niet erna.",
+   "antwoord": "Mijn hoorcollege staat ná de werkgroep, dus studenten komen onvoorbereid.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het rooster voor jou werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél logisch maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",

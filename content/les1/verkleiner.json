@@ -1,7 +1,7 @@
 {
  "set": "verkleiner",
  "titel": "Verkleiner",
- "versie": "1.0",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-VK-01",
@@ -1725,13 +1725,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél logisch maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het onlogisch voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Welk onderdeel vind je onlogisch?",
-      "uitleg": "maakt het concreet, maar je hoort klachten, niet de maatstaf."
+      "tekst": "Wat zou het voor jou wél logisch maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -1745,13 +1745,13 @@
      }
     ]
    },
-   "antwoord": "Dat ik in één scherm zie welke docent waar staat.",
+   "antwoord": "Ik moet drie schermen door om te zien welke docent waar staat.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je in je werk merken dat het systeem werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel: maakt de maatstaf concreet."
+      "tekst": "Wat zou het voor jou wél logisch maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1930,8 +1930,8 @@
    "id": "L1-BP-VK-27",
    "soort": "Lokzin",
    "zin": "Iedereen wil gewoon duidelijkheid.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘iedereen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen’",
    "stap1": {
     "opties": [
      {
@@ -1962,7 +1962,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent die onzekerheid voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker: wat betekent het voor haar?"
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep): wat betekent het voor haar?"
      },
      {
       "type": "bijna1",
@@ -2202,5 +2202,5 @@
    ]
   }
  ],
- "familie": "C"
+ "familie": "4"
 }

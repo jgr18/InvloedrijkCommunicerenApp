@@ -1,8 +1,8 @@
 {
  "set": "verandering",
  "titel": "Verandering",
- "familie": "B",
- "versie": "1.0",
+ "familie": "3",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-VA-01",
@@ -2003,18 +2003,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél te volgen maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het voor jou niet te volgen?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er veranderd?",
-      "uitleg": "veranderingsvraag; dicht bij, maar mist de maatstaf."
+      "tekst": "Wat zou het voor jou wél te volgen maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Welk deel?",
-      "uitleg": "details."
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "veranderingsvraag; dicht bij, maar mist de maatstaf."
      },
      {
       "type": "misgreep",
@@ -2023,13 +2023,13 @@
      }
     ]
    },
-   "antwoord": "Als per week op één scherm staat waar ik wanneer ben.",
+   "antwoord": "Mijn lessen staan verspreid over drie schermen; ik zie mijn week niet in één keer.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél te volgen maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",

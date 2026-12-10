@@ -1,8 +1,8 @@
 {
  "set": "vageaanduiding",
  "titel": "Vage aanduiding",
- "familie": "E",
- "versie": "1.0",
+ "familie": "1",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-VG-01",
@@ -1698,18 +1698,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél overzichtelijk maken?",
-      "uitleg": "het oordeel verbergt een maatstaf."
+      "tekst": "Wat maakt het een chaos voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat moet er na afloop anders zijn?",
-      "uitleg": "vraag bij een vage aanduiding; dicht bij, maar mist het oordeel."
+      "tekst": "Wat zou het voor jou wél overzichtelijk maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Wat voor chaos?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag bij een vage aanduiding; dicht bij, maar mist het oordeel."
      },
      {
       "type": "misgreep",
@@ -1718,13 +1718,13 @@
      }
     ]
    },
-   "antwoord": "Als ik één persoon heb bij wie ik met mijn vragen terechtkan.",
+   "antwoord": "Ik krijg elke keer iemand anders aan de lijn en moet alles opnieuw uitleggen.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél overzichtelijk maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1829,8 +1829,8 @@
    "id": "L1-BP-VG-27",
    "soort": "Lokzin",
    "zin": "Echt iedereen heeft wel iets aan te merken op het rooster.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘echt iedereen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen’",
    "stap1": {
     "opties": [
      {
@@ -1841,7 +1841,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat moet er na afloop anders zijn?",
-      "uitleg": "vraag bij een vage aanduiding; mist de versterker."
+      "uitleg": "vraag bij een vage aanduiding; mist het collectief (bewijs via de groep)."
      },
      {
       "type": "bijna2",
@@ -1861,7 +1861,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent het voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -1894,7 +1894,6 @@
     "rooster."
    ],
    "signaalIdx": [
-    0,
     1
    ]
   },

@@ -1,0 +1,3 @@
+Invloedrijk Communiceren App
+Versie 1.5 (10-12-2026)
+config.js staat alleen op GitHub.

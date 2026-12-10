@@ -1,8 +1,8 @@
 {
  "set": "oordeel",
  "titel": "Oordeel zonder maatstaf",
- "familie": "D",
- "versie": "1.0",
+ "familie": "5",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-OO-01",
@@ -14,13 +14,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél goed maken?",
-      "uitleg": "het oordeel verbergt een maatstaf; vraag ernaar."
+      "tekst": "Wat maakt het rooster slecht voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er slecht aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -34,13 +34,13 @@
      }
     ]
    },
-   "antwoord": "Als mijn lessen per vak op dezelfde dag staan.",
+   "antwoord": "Mijn lessen voor één vak liggen over drie dagen verspreid.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -79,13 +79,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél werkbaar maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het voor jou onwerkbaar?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Welk deel is onwerkbaar?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél werkbaar maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -99,13 +99,13 @@
      }
     ]
    },
-   "antwoord": "Als ik wijzigingen in één keer kan doorgeven in plaats van per docent.",
+   "antwoord": "Ik moet elke wijziging per docent apart doorgeven.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél werkbaar maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -145,13 +145,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou een training voor jullie wél waardevol maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakte dat die training voor jullie geen waarde had?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat was er mis mee?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou een training voor jullie wél waardevol maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -165,13 +165,13 @@
      }
     ]
    },
-   "antwoord": "Als mensen er de volgende dag mee aan de slag kunnen in hun eigen werk.",
+   "antwoord": "Mensen konden er de volgende dag in hun eigen werk niets mee.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zouden jullie merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou een training voor jullie wél waardevol maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -215,13 +215,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou een bank voor jou wél mooi maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt hem lelijk voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat vind je er lelijk aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou een bank voor jou wél mooi maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -235,13 +235,13 @@
      }
     ]
    },
-   "antwoord": "Iets lichters, met hout, zodat de kamer ruimer lijkt.",
+   "antwoord": "Hij is zo donker en zwaar; de kamer lijkt er kleiner door.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het goed is?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou een bank voor jou wél mooi maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -250,8 +250,8 @@
      },
      {
       "type": "bijna2",
-      "tekst": "Welk hout?",
-      "uitleg": "details."
+      "tekst": "Welke kleur wil je dan?",
+      "uitleg": "detailvraag voordat de maatstaf helder is."
      },
      {
       "type": "misgreep",
@@ -281,18 +281,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél zinvol maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het voor jou zinloos?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Waarom vind je dat?",
-      "uitleg": "waarom-vraag; lokt verdediging uit."
+      "tekst": "Wat zou het voor jou wél zinvol maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Duurt het te lang?",
-      "uitleg": "vermoeden."
+      "tekst": "Waarom vind je dat?",
+      "uitleg": "een waarom-vraag vraagt om verantwoording in plaats van betekenis."
      },
      {
       "type": "misgreep",
@@ -301,13 +301,13 @@
      }
     ]
    },
-   "antwoord": "Als we er besluiten nemen in plaats van alleen informatie te horen.",
+   "antwoord": "We horen alleen informatie; er wordt nooit iets besloten.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél zinvol maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -346,13 +346,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél logisch maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het voor jou onlogisch?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er onlogisch aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél logisch maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -366,13 +366,13 @@
      }
     ]
    },
-   "antwoord": "Als mijn practicum naast het lab staat waar de spullen liggen.",
+   "antwoord": "Mijn practicum is aan de andere kant van het gebouw, ver van het lab met de spullen.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél logisch maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -411,13 +411,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél haalbaar maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het voor jou niet te doen?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er niet te doen?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél haalbaar maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -431,13 +431,13 @@
      }
     ]
    },
-   "antwoord": "Als de invoering een blok later begint, na de accreditatie.",
+   "antwoord": "De invoering valt precies in de periode van de accreditatie.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het haalbaar is?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél haalbaar maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -480,13 +480,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou de app voor jou wél bruikbaar maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt de app waardeloos voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat werkt er niet?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou de app voor jou wél bruikbaar maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -500,13 +500,13 @@
      }
     ]
    },
-   "antwoord": "Als ik in één scherm alle wijzigingen van vandaag zie.",
+   "antwoord": "Ik moet door vijf schermen om de wijzigingen van vandaag te vinden.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou de app voor jou wél bruikbaar maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -546,13 +546,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat had het voor jou wél goed gemaakt?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakte het slecht voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat was er slecht?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat had het voor jou wél goed gemaakt?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -566,13 +566,13 @@
      }
     ]
    },
-   "antwoord": "Als we een rustig tafeltje hadden gehad om te praten.",
+   "antwoord": "Het was zo lawaaierig dat we niet met elkaar konden praten.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat een restaurant goed is voor jou?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat had het voor jou wél goed gemaakt?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -581,8 +581,8 @@
      },
      {
       "type": "bijna2",
-      "tekst": "Dus het was te druk?",
-      "uitleg": "samenvatting op hetzelfde niveau."
+      "tekst": "Zaten we te dicht bij de keuken?",
+      "uitleg": "vermoeden in plaats van de maatstaf."
      },
      {
       "type": "misgreep",
@@ -611,13 +611,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél gebruiksvriendelijk maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het voor jou niet gebruiksvriendelijk?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er niet gebruiksvriendelijk aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél gebruiksvriendelijk maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -631,13 +631,13 @@
      }
     ]
    },
-   "antwoord": "Als ik vragen van vorig jaar kan hergebruiken zonder alles opnieuw in te voeren.",
+   "antwoord": "Ik moet de vragen van vorig jaar allemaal opnieuw invoeren.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél gebruiksvriendelijk maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -678,13 +678,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou de offerte voor jou wél concreet genoeg maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt de offerte te vaag voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er vaag aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou de offerte voor jou wél concreet genoeg maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -698,13 +698,13 @@
      }
     ]
    },
-   "antwoord": "Als er per sessie staat wat mensen daarna kunnen.",
+   "antwoord": "Ik kan mijn directie niet uitleggen wat mensen na elke sessie kunnen.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat dat genoeg is voor je directie?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou de offerte voor jou wél concreet genoeg maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -745,13 +745,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou een vakantie voor jou wél geslaagd maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakte het een mislukking voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat ging er mis?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou een vakantie voor jou wél geslaagd maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -765,13 +765,13 @@
      }
     ]
    },
-   "antwoord": "Als we niet elke dag een nieuwe plek hadden hoeven zoeken.",
+   "antwoord": "We moesten elke dag weer een nieuwe slaapplek zoeken.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het geslaagd is?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou een vakantie voor jou wél geslaagd maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -812,13 +812,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél goed maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt de communicatie slecht voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er slecht aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -832,13 +832,13 @@
      }
     ]
    },
-   "antwoord": "Als ik bij een wijziging meteen hoor wat het voor mijn team betekent.",
+   "antwoord": "Bij een wijziging hoor ik niet wat het voor mijn team betekent.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -880,13 +880,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél laten werken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt dat het voor jou niet werkt?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat werkt er niet?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél laten werken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -900,13 +900,13 @@
      }
     ]
    },
-   "antwoord": "Als studenten de opdracht vooraf hebben gelezen, zodat we kunnen bespreken in plaats van uitleggen.",
+   "antwoord": "De studenten hebben de opdracht niet gelezen, dus ik sta weer uit te leggen.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél laten werken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -947,13 +947,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél eerlijk maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het oneerlijk voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er oneerlijk aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél eerlijk maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -967,13 +967,13 @@
      }
     ]
    },
-   "antwoord": "Als de avondsurveillances eerlijk rouleren.",
+   "antwoord": "Ik heb al drie keer de avondsurveillance gehad, anderen nog nooit.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het eerlijk is?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél eerlijk maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1015,13 +1015,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou een evaluatie voor jullie wél zinvol maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt dat ze voor jullie niks zeggen?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat staat erin?",
-      "uitleg": "je blijft bij het huidige formulier."
+      "tekst": "Wat zou een evaluatie voor jullie wél zinvol maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -1035,13 +1035,13 @@
      }
     ]
    },
-   "antwoord": "Als we zien of mensen het geleerde ook toepassen.",
+   "antwoord": "We zien alleen of mensen het leuk vonden, niet of ze het toepassen.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou een evaluatie voor jullie wél zinvol maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1081,13 +1081,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het rooster voor jou wél goed maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakte het een ramp voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat ging er mis?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het rooster voor jou wél goed maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -1101,13 +1101,13 @@
      }
     ]
    },
-   "antwoord": "Als ik aan het begin van het blok weet hoe mijn hele blok eruitziet.",
+   "antwoord": "Ik wist het hele blok niet hoe mijn week eruit zou zien.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het rooster voor jou wél goed maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1151,13 +1151,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat had het voor jou wél leuk gemaakt?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakte het saai voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat was er saai?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat had het voor jou wél leuk gemaakt?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -1171,13 +1171,13 @@
      }
     ]
    },
-   "antwoord": "Als er gedanst was in plaats van alleen gepraat.",
+   "antwoord": "Iedereen stond alleen maar te praten; er werd niet gedanst.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat een feest goed is?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat had het voor jou wél leuk gemaakt?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1216,13 +1216,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het onbruikbaar voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er onbruikbaar aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -1236,13 +1236,13 @@
      }
     ]
    },
-   "antwoord": "Als ik per docent de inzet tegenover de aanstelling zie.",
+   "antwoord": "Ik zie per docent niet de inzet naast de aanstelling.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1281,18 +1281,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél een goed overleg maken?",
-      "uitleg": "‘te lang’ verbergt een maatstaf; vraag ernaar."
+      "tekst": "Wat maakt ze te lang voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Hoe lang duren ze nu?",
-      "uitleg": "maat; je blijft bij het negatieve."
+      "tekst": "Wat zou het voor jou wél een goed overleg maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Hoe kort wil je ze?",
-      "uitleg": "onderhandelen over de maat."
+      "tekst": "Hoe lang duren ze nu?",
+      "uitleg": "maat; je blijft bij het negatieve."
      },
      {
       "type": "misgreep",
@@ -1301,13 +1301,13 @@
      }
     ]
    },
-   "antwoord": "Als de punten die mij aangaan aan het begin staan.",
+   "antwoord": "Mijn punten komen pas aan het eind, dus ik zit er een uur voor niets.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél een goed overleg maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1348,13 +1348,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat had hem voor jou wél de moeite waard gemaakt?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakte het onzin voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat was er onzinnig aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat had hem voor jou wél de moeite waard gemaakt?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -1368,13 +1368,13 @@
      }
     ]
    },
-   "antwoord": "Als de personages echt iets hadden moeten kiezen.",
+   "antwoord": "De personages hoefden nergens echt voor te kiezen.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat een film werkt voor jou?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat had hem voor jou wél de moeite waard gemaakt?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1413,13 +1413,13 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou de regeling voor jou wél rechtvaardig maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt de regeling onrechtvaardig voor je?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is er onrechtvaardig aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat zou de regeling voor jou wél rechtvaardig maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
@@ -1433,13 +1433,13 @@
      }
     ]
    },
-   "antwoord": "Als studenten met een geldige reden voor afwezigheid niet tot het volgende blok hoeven te wachten.",
+   "antwoord": "Studenten die met een geldige reden afwezig waren, moeten een heel blok wachten.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou de regeling voor jou wél rechtvaardig maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",

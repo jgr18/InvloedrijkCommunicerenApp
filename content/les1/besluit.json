@@ -1,8 +1,8 @@
 {
  "set": "besluit",
  "titel": "Besluit of nee",
- "familie": "B",
- "versie": "1.0",
+ "familie": "2",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-BS-01",
@@ -1921,18 +1921,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt dat het voor jou niet werkt?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Hoe ben je tot dat oordeel gekomen?",
-      "uitleg": "besluitvraag; dicht bij, maar je hoort de redenering, niet de maatstaf."
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Welk deel werkt niet?",
-      "uitleg": "details."
+      "tekst": "Hoe ben je tot dat oordeel gekomen?",
+      "uitleg": "besluitvraag; dicht bij, maar je hoort de redenering, niet de maatstaf."
      },
      {
       "type": "misgreep",
@@ -1941,13 +1941,13 @@
      }
     ]
    },
-   "antwoord": "Als de toetsweken van de twee opleidingen niet tegelijk vallen.",
+   "antwoord": "Dan vallen de toetsweken van onze twee opleidingen precies tegelijk.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",

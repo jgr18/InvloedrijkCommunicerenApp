@@ -1,8 +1,8 @@
 {
  "set": "moeten",
  "titel": "Moeten en niet kunnen",
- "familie": "D",
- "versie": "1.0",
+ "familie": "5",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-MO-01",
@@ -1688,18 +1688,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jou wél goed maken?",
-      "uitleg": "een afkeuring; vraag naar de maatstaf."
+      "tekst": "Wat maakt dat het voor jou echt niet kan?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat gebeurt er als het zo blijft?",
-      "uitleg": "moetenvraag; dicht bij, maar het is een oordeel."
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Wat is er mis mee?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat gebeurt er als het zo blijft?",
+      "uitleg": "moetenvraag; dicht bij, maar het is een oordeel."
      },
      {
       "type": "misgreep",
@@ -1708,13 +1708,13 @@
      }
     ]
    },
-   "antwoord": "Als ik niet drie keer per dag van locatie hoef te wisselen.",
+   "antwoord": "Ik moet dan drie keer per dag van locatie wisselen.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1827,8 +1827,8 @@
    "id": "L1-BP-MO-27",
    "soort": "Lokzin",
    "zin": "Iedereen weet dat het zo niet kan.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘iedereen weet’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘iedereen weet’",
    "stap1": {
     "opties": [
      {
@@ -1839,7 +1839,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat gebeurt er als het zo blijft?",
-      "uitleg": "moetenvraag; mist de versterker."
+      "uitleg": "moetenvraag; mist het collectief (bewijs via de groep)."
      },
      {
       "type": "bijna2",
@@ -1859,7 +1859,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent dat voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",

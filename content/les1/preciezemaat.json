@@ -1,8 +1,8 @@
 {
  "set": "preciezemaat",
  "titel": "Precieze maat",
- "familie": "A",
- "versie": "1.0",
+ "familie": "1",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-PM-01",
@@ -1731,8 +1731,8 @@
    "id": "L1-BP-PM-25",
    "soort": "Lokzin",
    "zin": "Zelfs de studenten zeggen dat vier uur achter elkaar te veel is.",
-   "patroon": "Versterker of bewijs",
-   "signaal": "Versterker: ‘zelfs de studenten’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, bewijs via de groep: ‘zelfs de studenten’",
    "stap1": {
     "opties": [
      {
@@ -1743,7 +1743,7 @@
      {
       "type": "bijna1",
       "tekst": "Wat moet er in die vier uur gebeuren?",
-      "uitleg": "maatvraag; mist de versterker."
+      "uitleg": "maatvraag; mist het collectief (bewijs via de groep)."
      },
      {
       "type": "bijna2",
@@ -1763,7 +1763,7 @@
      {
       "type": "juist",
       "tekst": "Wat betekent het voor jou?",
-      "uitleg": "de vervolgvraag bij een versterker."
+      "uitleg": "de vervolgvraag bij collectief (bewijs via de groep)."
      },
      {
       "type": "bijna1",
@@ -2094,8 +2094,8 @@
    "id": "L1-BP-PM-30",
    "soort": "Lokzin",
    "zin": "Mijn team wil de vergaderingen terug naar één uur.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘mijn team wil’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘mijn team wil’",
    "stap1": {
     "opties": [
      {
@@ -2126,7 +2126,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",

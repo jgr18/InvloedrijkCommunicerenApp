@@ -1,15 +1,15 @@
 {
  "set": "namensanderen",
- "titel": "Namens anderen",
- "familie": "D",
- "versie": "1.0",
+ "titel": "Collectief: namens de groep",
+ "familie": "4",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-NA-01",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Het team vindt dat de toetsweek te vol zit.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘het team vindt’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘het team vindt’",
    "stap1": {
     "opties": [
      {
@@ -40,7 +40,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -78,10 +78,10 @@
   },
   {
    "id": "L1-BP-NA-02",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Wij als vakgroep willen een vaste dag voor overleg.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘wij als vakgroep’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘wij als vakgroep’",
    "stap1": {
     "opties": [
      {
@@ -112,7 +112,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -150,10 +150,10 @@
   },
   {
    "id": "L1-BP-NA-03",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Mijn mensen willen meer praktijk en minder theorie.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘mijn mensen willen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘mijn mensen willen’",
    "stap1": {
     "opties": [
      {
@@ -184,7 +184,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -221,10 +221,10 @@
   },
   {
    "id": "L1-BP-NA-04",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "De kinderen willen dit jaar naar een camping.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘de kinderen willen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘de kinderen willen’",
    "stap1": {
     "opties": [
      {
@@ -255,7 +255,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -292,10 +292,10 @@
   },
   {
    "id": "L1-BP-NA-05",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "De docenten willen het rooster eerder hebben.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘de docenten willen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘de docenten willen’",
    "stap1": {
     "opties": [
      {
@@ -326,7 +326,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -362,10 +362,10 @@
   },
   {
    "id": "L1-BP-NA-06",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Mijn mensen zijn het niet eens met de nieuwe verdeling.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘mijn mensen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘mijn mensen’",
    "stap1": {
     "opties": [
      {
@@ -396,7 +396,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -434,10 +434,10 @@
   },
   {
    "id": "L1-BP-NA-07",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Wij van het secretariaat willen niet meer gebeld worden over roosters.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘wij van het secretariaat’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘wij van het secretariaat’",
    "stap1": {
     "opties": [
      {
@@ -468,7 +468,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -509,10 +509,10 @@
   },
   {
    "id": "L1-BP-NA-08",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Onze directie wil binnen een halfjaar resultaten zien.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘onze directie wil’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘onze directie wil’",
    "stap1": {
     "opties": [
      {
@@ -543,7 +543,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -580,10 +580,10 @@
   },
   {
    "id": "L1-BP-NA-09",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "De studenten willen liever geen lessen na vier uur.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘de studenten willen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘de studenten willen’",
    "stap1": {
     "opties": [
      {
@@ -614,7 +614,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -652,10 +652,10 @@
   },
   {
    "id": "L1-BP-NA-10",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Je moeder vindt dat we vaker langs moeten komen.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘je moeder vindt’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘je moeder vindt’",
    "stap1": {
     "opties": [
      {
@@ -686,7 +686,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -724,10 +724,10 @@
   },
   {
    "id": "L1-BP-NA-11",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Voor ons team is het belangrijk dat we de vrijdag houden.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘voor ons team’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘voor ons team’",
    "stap1": {
     "opties": [
      {
@@ -758,7 +758,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -798,10 +798,10 @@
   },
   {
    "id": "L1-BP-NA-12",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Mijn collega’s vinden dat ik te veel uren krijg.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘mijn collega’s vinden’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘mijn collega’s vinden’",
    "stap1": {
     "opties": [
      {
@@ -832,7 +832,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -870,10 +870,10 @@
   },
   {
    "id": "L1-BP-NA-13",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Het management wil dat iedereen dezelfde training krijgt.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘het management wil’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘het management wil’",
    "stap1": {
     "opties": [
      {
@@ -904,7 +904,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -941,10 +941,10 @@
   },
   {
    "id": "L1-BP-NA-14",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "De opleidingsmanagers willen inzage in alle roosters.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘de opleidingsmanagers willen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘de opleidingsmanagers willen’",
    "stap1": {
     "opties": [
      {
@@ -975,7 +975,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1011,10 +1011,10 @@
   },
   {
    "id": "L1-BP-NA-15",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "De rest van de groep wil naar Barcelona.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘de rest van de groep’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘de rest van de groep’",
    "stap1": {
     "opties": [
      {
@@ -1045,7 +1045,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1084,10 +1084,10 @@
   },
   {
    "id": "L1-BP-NA-16",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Mijn docenten hebben behoefte aan meer duidelijkheid.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘mijn docenten’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘mijn docenten’",
    "stap1": {
     "opties": [
      {
@@ -1118,7 +1118,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1153,10 +1153,10 @@
   },
   {
    "id": "L1-BP-NA-17",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Onze buren willen dat we de schutting vervangen.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘onze buren willen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘onze buren willen’",
    "stap1": {
     "opties": [
      {
@@ -1187,7 +1187,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1224,10 +1224,10 @@
   },
   {
    "id": "L1-BP-NA-18",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Wij als praktijkdocenten worden niet gehoord.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘wij als praktijkdocenten’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘wij als praktijkdocenten’",
    "stap1": {
     "opties": [
      {
@@ -1258,7 +1258,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1293,10 +1293,10 @@
   },
   {
    "id": "L1-BP-NA-19",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Mijn medewerkers vragen om meer begeleiding bij de nieuwe software.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘mijn medewerkers vragen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘mijn medewerkers vragen’",
    "stap1": {
     "opties": [
      {
@@ -1327,7 +1327,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1366,10 +1366,10 @@
   },
   {
    "id": "L1-BP-NA-20",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Het examenbureau wil de toetsen niet meer op zaterdag.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘het examenbureau wil’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘het examenbureau wil’",
    "stap1": {
     "opties": [
      {
@@ -1400,7 +1400,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1438,10 +1438,10 @@
   },
   {
    "id": "L1-BP-NA-21",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "Voor de opleiding is het belangrijk dat de stages in blok 3 blijven.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘voor de opleiding’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘voor de opleiding’",
    "stap1": {
     "opties": [
      {
@@ -1472,7 +1472,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1514,10 +1514,10 @@
   },
   {
    "id": "L1-BP-NA-22",
-   "soort": "Namens anderen",
+   "soort": "Collectief",
    "zin": "De mentoren willen een vast moment om samen te komen.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘de mentoren willen’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘de mentoren willen’",
    "stap1": {
     "opties": [
      {
@@ -1548,7 +1548,7 @@
      {
       "type": "juist",
       "tekst": "En wat is voor jou zelf belangrijk?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",
@@ -1953,18 +1953,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou het voor jullie wél logisch maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakt het voor jullie onlogisch?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat is voor het team het belangrijkste?",
-      "uitleg": "namensvraag; mist het oordeel."
+      "tekst": "Wat zou het voor jullie wél logisch maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Wat is er onlogisch aan?",
-      "uitleg": "je blijft bij het negatieve."
+      "tekst": "Wat is voor het team het belangrijkste?",
+      "uitleg": "namensvraag; mist het oordeel."
      },
      {
       "type": "misgreep",
@@ -1973,13 +1973,13 @@
      }
     ]
    },
-   "antwoord": "Als het hoorcollege vóór de werkcolleges staat in plaats van erna.",
+   "antwoord": "Het hoorcollege staat ná de werkcolleges, dus de studenten beginnen zonder uitleg.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat het werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou het voor jullie wél logisch maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",

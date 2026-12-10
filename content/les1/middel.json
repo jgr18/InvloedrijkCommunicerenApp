@@ -1,8 +1,8 @@
 {
  "set": "middel",
  "titel": "Middel",
- "familie": "A",
- "versie": "1.0",
+ "familie": "1",
+ "versie": "1.1",
  "items": [
   {
    "id": "L1-BP-MI-01",
@@ -1755,18 +1755,18 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou een training voor jou wél bruikbaar maken?",
-      "uitleg": "vraagt naar de verborgen maatstaf."
+      "tekst": "Wat maakte dat die training voor jou geen nut had?",
+      "uitleg": "je vraagt eerst wat het oordeel voor de ander betekent, met zijn eigen woord."
      },
      {
       "type": "bijna1",
-      "tekst": "Wat moest er na die training anders zijn?",
-      "uitleg": "middelvraag; dicht bij, maar mist het oordeel."
+      "tekst": "Wat zou een training voor jou wél bruikbaar maken?",
+      "uitleg": "goede vraag, maar een stap te vroeg: eerst wat het oordeel betekent, daarna wat het wél goed maakt."
      },
      {
       "type": "bijna2",
-      "tekst": "Welke training was dat?",
-      "uitleg": "details."
+      "tekst": "Wat moest er na die training anders zijn?",
+      "uitleg": "middelvraag; dicht bij, maar mist het oordeel."
      },
      {
       "type": "misgreep",
@@ -1775,13 +1775,13 @@
      }
     ]
    },
-   "antwoord": "Dat ik het de week erna in mijn eigen les kan gebruiken.",
+   "antwoord": "Ik kon er de week erna in mijn eigen les helemaal niets mee.",
    "stap2": {
     "opties": [
      {
       "type": "juist",
-      "tekst": "Waaraan zou je merken dat een training werkt?",
-      "uitleg": "de vervolgvraag bij een oordeel."
+      "tekst": "Wat zou een training voor jou wél bruikbaar maken?",
+      "uitleg": "nu de betekenis er is, maak je de maatstaf zichtbaar: wat zou het wél goed maken?"
      },
      {
       "type": "bijna1",
@@ -1897,8 +1897,8 @@
    "id": "L1-BP-MI-28",
    "soort": "Lokzin",
    "zin": "Het team wil een eigen koffieruimte.",
-   "patroon": "Namens anderen",
-   "signaal": "Namens anderen: ‘het team wil’",
+   "patroon": "Collectief",
+   "signaal": "Collectief, namens de groep: ‘het team wil’",
    "stap1": {
     "opties": [
      {
@@ -1929,7 +1929,7 @@
      {
       "type": "juist",
       "tekst": "En voor jou zelf?",
-      "uitleg": "de vervolgvraag bij namens anderen."
+      "uitleg": "de vervolgvraag bij collectief (namens de groep)."
      },
      {
       "type": "bijna1",

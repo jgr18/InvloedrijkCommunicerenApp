@@ -1,25 +1,25 @@
 {
- "versie": "1.3",
+ "versie": "1.5",
  "families": [
   {
-   "code": "A",
-   "naam": "De oplossing staat al klaar"
+   "code": "1",
+   "naam": "Oplossingen"
   },
   {
-   "code": "B",
-   "naam": "Wat de ander níet wil"
+   "code": "2",
+   "naam": "Afwijzingen"
   },
   {
-   "code": "C",
-   "naam": "Lading in de woorden"
+   "code": "3",
+   "naam": "Vergelijkingen"
   },
   {
-   "code": "D",
-   "naam": "Oordeel, regel en wie het zegt"
+   "code": "4",
+   "naam": "Inkledingen"
   },
   {
-   "code": "E",
-   "naam": "Vaag of uitgesteld"
+   "code": "5",
+   "naam": "Oordelen"
   }
  ],
  "lessen": [
@@ -29,7 +29,7 @@
    "onderdelen": [
     {
      "id": "belangpatronen",
-     "titel": "Belangpatronen",
+     "titel": "Belangmodelvragen",
      "sets": [
       "les1/verkleiner.json",
       "les1/verzoek.json",

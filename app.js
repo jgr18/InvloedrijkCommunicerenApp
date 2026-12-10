@@ -19,7 +19,7 @@
     familie: "Kies eerst de familie, daarna het patroon daarbinnen",
     signaal: "Tik de woorden aan die het patroon verraden",
     herken: "Kies direct het patroon",
-    tweestappen: "Eerste vraag en vervolgvraag naar het belang"
+    tweestappen: "Belangmodelvraag en vervolgvraag naar het belang"
   };
   const VORM_KORT = { familie: "Familie", signaal: "Signaal", herken: "Herkennen", tweestappen: "Twee stappen" };
   // geschatte seconden per opgave, voor de dagmix van ongeveer tien minuten
@@ -282,7 +282,7 @@
 
   function familieOpties(item) {
     const juist = S.content.patronen.get(item.patroon).familie;
-    const lijst = S.content.index.families.map((f) => ({ code: f.code, tekst: f.code + " · " + f.naam }));
+    const lijst = S.content.index.families.map((f) => ({ code: f.code, tekst: f.naam }));
     lijst.push({ code: "-", tekst: "Geen patroon" });
     return lijst.map((o) => Object.assign(o, { type: o.code === juist ? "juist" : "fout" }));
   }
@@ -527,7 +527,7 @@
             <button class="rij kaal" data-act="toggleSet" data-set="${esc(set.pad)}">
               <span>${esc(set.titel)}</span><span class="meta">${items.length} · ${percentage(items)}% ${open ? "▾" : "▸"}</span></button>${vormen}</div>`;
         }).join("");
-        return `<h3 class="label">${f ? "Familie " + esc(f) + " · " + esc(fam.get(f) || "") : "Overig"}</h3>${sets}`;
+        return `<h3 class="label">${f ? esc(fam.get(f) || f) : "Overig"}</h3>${sets}`;
       }).join("");
       return `<h3 class="label">${esc(ond.titel)}</h3>${mix}${families}`;
     }).join("");
@@ -573,11 +573,11 @@
 
   function patroonKaart(item, stap) {
     const p = S.content.patronen.get(item.patroon);
-    const eerste = `<p><span class="klein">Eerste vraag (tabel)</span><br>${esc(p.eersteVraag)}</p>`;
+    const eerste = `<p><span class="klein">Belangmodelvraag (tabel)</span><br>${esc(p.eersteVraag)}</p>`;
     const door = `<p><span class="klein">Door naar belang (tabel)</span><br>${esc(p.doorNaarBelang)}</p>`;
     const tabelvraag = stap === 1 ? eerste : stap === 2 ? door : eerste + door;
     return `<div class="patroon">
-      <p class="pnaam">${esc(item.patroon)}${p.familie !== "-" ? ` <span class="klein">· familie ${esc(p.familie)}</span>` : ""}</p>
+      <p class="pnaam">${esc(item.patroon)}${p.familie !== "-" ? ` <span class="klein">· ${esc(p.familieNaam)}</span>` : ""}</p>
       <p class="klein">${esc(item.signaal)}</p>
       <p><span class="klein">Verbergt vaak</span><br>${esc(p.verbergt)}</p>
       ${tabelvraag}
@@ -614,7 +614,7 @@
     let opdracht;
     if (v === "herken") opdracht = "Welk patroon hoor je?";
     else if (v === "tweestappen") opdracht = h.stap === 1 ? "Stap 1 · Wat is je eerste reactie?" : "Stap 2 · Wat zeg je nu?";
-    else if (v === "familie") opdracht = h.stap === 1 ? "Stap 1 · In welke familie zit deze zin?" : `Stap 2 · Welk patroon binnen familie ${esc(p.familie)}?`;
+    else if (v === "familie") opdracht = h.stap === 1 ? "Stap 1 · In welke familie zit deze zin?" : `Stap 2 · Welk patroon binnen ${esc(famNaam(p.familie))}?`;
     else opdracht = h.stap === 1 ? "Stap 1 · Tik de woorden aan die het patroon verraden" : "Stap 2 · Welk patroon hoort bij dit signaal?";
 
     let context = `<blockquote class="zin">“${esc(it.zin)}”</blockquote>`;
@@ -656,7 +656,7 @@
           : u.oordeel === "deels" ? "Deels: je zag het signaal, maar markeerde ook woorden die er niet bij horen."
           : it.patroon === "Geen patroon" ? "Deze zin heeft geen signaalwoord." : "Het signaal zat ergens anders.";
       } else if (v === "familie" && h.stap === 1 && !laatste) {
-        oordeel = u.goed ? `Goed, familie ${esc(p.familie)}.` : `Het is familie ${esc(p.familie)} · ${esc(famNaam(p.familie))}.`;
+        oordeel = u.goed ? `Goed: ${esc(famNaam(p.familie))}.` : `Het is ${esc(famNaam(p.familie))}.`;
       } else {
         oordeel = u.goed
           ? (!u.zekerheid || u.zekerheid === "zeker" ? "Goed." : "Goed, maar je was niet zeker.")
@@ -742,7 +742,8 @@
     for (const a of S.attempts) {
       if (a.oefenvorm !== "familie" || a.stap !== 1 || a.goed) continue;
       const juist = (S.content.patronen.get(a.patroon) || {}).familie || "?";
-      const k = `${a.patroon} (${juist}) → ${a.gekozen === "-" ? "geen patroon" : a.gekozen}`;
+      const fn = (c) => (S.content.index.families.find((f) => f.code === c) || {}).naam || c;
+      const k = `${a.patroon} (${fn(juist)}) → ${a.gekozen === "-" ? "geen patroon" : fn(a.gekozen)}`;
       famMis.set(k, (famMis.get(k) || 0) + 1);
     }
     const famRijen = [...famMis.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5)
