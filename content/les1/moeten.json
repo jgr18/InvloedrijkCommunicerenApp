@@ -1,0 +1,1688 @@
+{
+ "set": "moeten",
+ "titel": "Moeten en niet kunnen",
+ "familie": "D",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-MO-01",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Alle lessen moeten op de hoofdlocatie.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘moeten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als lessen op een andere locatie zijn?",
+      "uitleg": "de regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie heeft dat bepaald?",
+      "uitleg": "gezag ter discussie; wekt weerstand."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom op de hoofdlocatie?",
+      "uitleg": "waarom-vraag; lokt verdediging uit."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat lukt niet met het lokaaltekort.",
+      "uitleg": "afwijzen voordat je de reden kent."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen studenten niet tussen twee lessen reizen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik alles op de hoofdlocatie.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang is de reistijd?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten kunnen toch fietsen?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-02",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Ik kan niet op maandag.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet kunnen: ‘ik kan niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het toch op maandag is?",
+      "uitleg": "‘kan niet’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ook niet in de middag?",
+      "uitleg": "onderhandelen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen moet flexibel zijn.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik mijn dochter niet van de opvang halen; die sluit om vijf uur.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou het belangrijkste om te bewaken?",
+      "uitleg": "de vervolgvraag bij niet kunnen, in haar situatie."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik je nooit meer op maandag.",
+      "uitleg": "toezegging die verder gaat dan nodig."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kan iemand anders haar ophalen?",
+      "uitleg": "haar grens ter discussie stellen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De opvang kun je toch verlengen?",
+      "uitleg": "haar grens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-03",
+   "soort": "Moeten en niet kunnen",
+   "zin": "We moeten de deadline van vrijdag halen.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘we moeten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het maandag wordt?",
+      "uitleg": "de deadline beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie heeft die deadline gezet?",
+      "uitleg": "zoekt de verantwoordelijke."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel werk is er nog?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat lukt nooit.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dan mist de opleiding de inschrijvingstermijn bij DUO.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan werk ik donderdag door.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer sluit die termijn?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "DUO is altijd wel flexibel.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-04",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Het moet binnen het budget van vijfduizend euro.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘het moet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het daarboven uitkomt?",
+      "uitleg": "de grens beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kan er echt niets bij?",
+      "uitleg": "onderhandelen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie bepaalt het budget?",
+      "uitleg": "zoekt de beslisser; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Voor dat geld krijg je geen goede training.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dan moet ik terug naar de raad van bestuur, en dat duurt drie maanden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een versie van vijfduizend.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak vergadert de raad?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Drie maanden is toch niet zo lang?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-05",
+   "soort": "Moeten en niet kunnen",
+   "zin": "We moeten zondag bij mijn ouders zijn.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘we moeten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als we niet gaan?",
+      "uitleg": "het ‘moeten’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom moet dat?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang blijven we?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb er eigenlijk geen zin in.",
+      "uitleg": "eigen bezwaar vóór haar belang."
+     }
+    ]
+   },
+   "antwoord": "Mijn vader wordt zeventig, en dan zou hij het niet begrijpen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan gaan we.",
+      "uitleg": "meegaan; prima, maar het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie komen er nog meer?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Hij wordt toch elk jaar ouder?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-06",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Dat mag niet volgens de privacyregels.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet mogen: ‘dat mag niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het toch gebeurt?",
+      "uitleg": "de regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke regel precies?",
+      "uitleg": "details; nuttig, maar later."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heeft dat gezegd?",
+      "uitleg": "gezag ter discussie."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat doet iedereen toch?",
+      "uitleg": "de regel negeren."
+     }
+    ]
+   },
+   "antwoord": "Dan zijn studentgegevens zichtbaar voor mensen die ze niet mogen zien.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten en mogen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan laat ik het zo.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten gaat het om?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het gaat maar om namen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-07",
+   "soort": "Moeten en niet kunnen",
+   "zin": "We moeten wel twee docenten per groep hebben.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘we moeten wel’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als er één docent is?",
+      "uitleg": "de regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is dat een eis van de opleiding?",
+      "uitleg": "vermoeden over de herkomst."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Voor welke groepen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is te duur.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan kan bij een incident niemand de groep overnemen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik twee docenten per groep.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak is er een incident?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Incidenten zijn zeldzaam.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-08",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Ik kan die toets niet binnen een week nakijken.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet kunnen: ‘ik kan niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het binnen een week moet?",
+      "uitleg": "‘kan niet’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel toetsen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is de afspraak.",
+      "uitleg": "regel tegenover regel."
+     }
+    ]
+   },
+   "antwoord": "Dan moet ik snel en oppervlakkig nakijken, en krijgen studenten geen bruikbare feedback.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij niet kunnen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan geef ik je twee weken.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel tijd kost een toets?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten willen vooral hun cijfer.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-09",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Ik kan echt niet mee dit weekend.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet kunnen: ‘ik kan echt niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Oké. Wat zou er gebeuren als je toch meeging?",
+      "uitleg": "respecteert de grens en vraagt naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je moe?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het wordt juist zo gezellig.",
+      "uitleg": "ompraten."
+     }
+    ]
+   },
+   "antwoord": "Dan haal ik de deadline voor mijn scriptie niet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij niet kunnen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kom je dan zaterdagavond nog even?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer is die deadline?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een scriptie kan wel een dagje wachten.",
+      "uitleg": "zijn grens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-10",
+   "soort": "Moeten en niet kunnen",
+   "zin": "De herkansingen moeten in dezelfde week als de toetsen.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘moeten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als ze later vallen?",
+      "uitleg": "de regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie wil dat?",
+      "uitleg": "zoekt de beslisser."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke week?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan worden de toetsweken veel te vol.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan lopen studenten een heel blok achter en halen ze hun propedeuse niet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik ze in dezelfde week.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten herkansen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Achterstand kun je inhalen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-11",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Het moet in het Nederlands; dat kan niet anders.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘het moet’, ‘dat kan niet anders’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het in het Engels is?",
+      "uitleg": "de eis beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ook het materiaal?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Engels is professioneler.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Dan haakt de helft van de monteurs af.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan doe ik het in het Nederlands.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel monteurs zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die kunnen vast wel wat Engels.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-12",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Mijn practicum moet in lokaal 1.04, nergens anders.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘moet’, ‘nergens anders’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het in een ander lokaal is?",
+      "uitleg": "de eis beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er zo speciaal aan 1.04?",
+      "uitleg": "klinkt als twijfel aan de eis."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Elke week?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "1.04 is al vol.",
+      "uitleg": "afwijzen voordat je de reden kent."
+     }
+    ]
+   },
+   "antwoord": "Daar staan de afzuigkasten; zonder afzuiging mogen we niet met de stoffen werken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je in 1.04.",
+      "uitleg": "meegaan; prima, maar je kent de grens nog niet."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel afzuigkasten zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met het raam open kan het toch ook?",
+      "uitleg": "een veiligheidsregel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-13",
+   "soort": "Moeten en niet kunnen",
+   "zin": "We moeten echt gaan sparen.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘we moeten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als we dat niet doen?",
+      "uitleg": "het moeten beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Maak je je zorgen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We sparen toch al?",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen we over twee jaar de verbouwing niet betalen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik elke maand tweehonderd euro apart.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel kost die verbouwing?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Twee jaar is nog ver weg.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-14",
+   "soort": "Moeten en niet kunnen",
+   "zin": "De roosters moeten eerst langs de examencommissie.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘moeten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als ze er niet langs gaan?",
+      "uitleg": "de regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Sinds wanneer?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie in de commissie?",
+      "uitleg": "personen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kost alleen maar extra tijd.",
+      "uitleg": "bezwaar."
+     }
+    ]
+   },
+   "antwoord": "Dan kan een toets ongeldig worden verklaard als hij niet aan de regels voldoet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik ze voortaan eerst daarheen.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak is dat gebeurd?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat risico is klein.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-15",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Ik kan geen docenten missen in de toetsweek.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet kunnen: ‘ik kan niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als je er toch één mist?",
+      "uitleg": "‘kan niet’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan moet je beter plannen.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen we de surveillances niet bemannen en moeten toetsen worden verplaatst.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij niet kunnen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan haal ik niemand uit jouw team.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel surveillances zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er zijn altijd invallers.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-16",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Dat mag ik niet zelf beslissen.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet mogen: ‘dat mag ik niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als je het wel zelf beslist?",
+      "uitleg": "de regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie mag het dan wel?",
+      "uitleg": "nuttig, maar springt over de regel heen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Doe het nou gewoon.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Dan ga ik over de bevoegdheid van de opleidingsmanager heen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij niet mogen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik het de opleidingsmanager.",
+      "uitleg": "actie voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat mag je wel zelf beslissen?",
+      "uitleg": "nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Hij merkt het toch niet.",
+      "uitleg": "aanzetten tot regelovertreding."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-17",
+   "soort": "Moeten en niet kunnen",
+   "zin": "De training moet op locatie; dat is beleid.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘moet’, ‘dat is beleid’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het online is?",
+      "uitleg": "het beleid beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie heeft dat beleid gemaakt?",
+      "uitleg": "gezag ter discussie."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Op welke locatie?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Online is goedkoper.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   },
+   "antwoord": "Dan zitten mensen achter hun eigen bureau en worden ze steeds gestoord.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kom ik naar jullie toe.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak worden ze gestoord?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mensen kunnen hun telefoon toch uitzetten?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-18",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Ik moet om half vier weg.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘ik moet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het later wordt?",
+      "uitleg": "‘moet’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Elke dag?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vergaderingen lopen nu eenmaal uit.",
+      "uitleg": "de grens negeren."
+     }
+    ]
+   },
+   "antwoord": "Dan mis ik de enige bus naar huis en sta ik een uur te wachten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou het belangrijkste om te bewaken?",
+      "uitleg": "de vervolgvraag bij moeten, in haar situatie."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik je laatste les om twee uur.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe ver woon je?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Kun je niet met een collega meerijden?",
+      "uitleg": "haar grens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-19",
+   "soort": "Moeten en niet kunnen",
+   "zin": "We moeten op tijd vertrekken.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘we moeten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als we later gaan?",
+      "uitleg": "‘moeten’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe laat dan?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom ben je zo gestrest?",
+      "uitleg": "vermoeden dat als verwijt klinkt."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het komt heus wel goed.",
+      "uitleg": "geruststellen zonder te luisteren."
+     }
+    ]
+   },
+   "antwoord": "Dan missen we het begin van de voorstelling en komen we er niet meer in.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vertrekken we om zeven uur.",
+      "uitleg": "oplossing; prima, maar het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang is de reis?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We kunnen toch na de pauze naar binnen?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-20",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Alle docenten moeten de training volgen.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘moeten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als iemand hem niet volgt?",
+      "uitleg": "de regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie wil dat?",
+      "uitleg": "zoekt de beslisser."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat gaat nooit lukken.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dan werkt niet iedereen op dezelfde manier met het nieuwe toetsprogramma.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik drie trainingsmomenten.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ze leren het ook zo wel.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-21",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Ik kan die wijziging niet meer doorvoeren.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet kunnen: ‘ik kan niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als je het toch doet?",
+      "uitleg": "‘kan niet’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke wijziging?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het moet echt nog even.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Dan klopt de export naar het studentenportaal niet meer; die is gisteren afgesloten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij niet kunnen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan laat ik het voor deze week zo.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer gaat de export weer open?",
+      "uitleg": "details; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een export kan toch altijd opnieuw?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-22",
+   "soort": "Moeten en niet kunnen",
+   "zin": "Het tentamen moet op papier; digitaal kan niet.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten en niet kunnen: ‘moet’, ‘kan niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het digitaal is?",
+      "uitleg": "de eis beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom kan dat niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Voor hoeveel studenten?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Alles gaat tegenwoordig digitaal.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen studenten hun tekeningen en schema’s niet goed maken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan regel ik een papieren tentamen.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor tekeningen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er zijn tekenprogramma’s voor.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-23",
+   "soort": "Lokzin",
+   "zin": "Ik moet dinsdag naar de tandarts, dus ik ben er pas om tien uur.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een mededeling (‘moet’ is hier feitelijk)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan plan ik dinsdag niets voor je vóór tien uur. Klopt dat?",
+      "uitleg": "samenvatten en controleren."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat gebeurt er als je niet gaat?",
+      "uitleg": "moetenvraag bij een afspraak."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kan dat niet op een andere dag?",
+      "uitleg": "onderhandelen over iets privés."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat had je eerder moeten zeggen.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Ja, klopt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan staat het zo in het rooster.",
+      "uitleg": "afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het iets ernstigs?",
+      "uitleg": "privé."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Volgende keer graag op woensdag.",
+      "uitleg": "ongepaste eis."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-24",
+   "soort": "Lokzin",
+   "zin": "Kun je zorgen dat ik op dinsdag kan?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘kun je’ (‘kan’ is hier geen grens)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou dinsdag je opleveren?",
+      "uitleg": "een verzoek; vraag waarvoor het is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat gebeurt er als het niet op dinsdag is?",
+      "uitleg": "moetenvraag; er is geen regel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk uur?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dinsdag is al vol.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik op woensdag mijn studenten op stage bezoeken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat geregeld is, wat is er dan anders?",
+      "uitleg": "de vervolgvraag bij een verzoek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je op dinsdag.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten bezoek je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Stagebezoeken kunnen ook ’s avonds.",
+      "uitleg": "haar plan wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-25",
+   "soort": "Lokzin",
+   "zin": "Dat kan echt niet, zo’n rooster.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel: ‘dat kan echt niet’ als afkeuring",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "een afkeuring; vraag naar de maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat gebeurt er als het zo blijft?",
+      "uitleg": "moetenvraag; dicht bij, maar het is een oordeel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat is er mis mee?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het voldoet aan de regels.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als ik niet drie keer per dag van locatie hoef te wisselen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je per dag op één locatie.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wissels zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wisselen hoort bij een hogeschool met meerdere locaties.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-26",
+   "soort": "Lokzin",
+   "zin": "Ik moet er nog een paar dagen over nadenken.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nog een paar dagen over nadenken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat gebeurt er als je er niet over nadenkt?",
+      "uitleg": "moetenvraag; mist het uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang heb je nodig?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het vandaag nodig.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of ik mijn collega’s daarmee niet in de problemen breng.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik je collega’s of ze ermee kunnen leven.",
+      "uitleg": "de beslissing overnemen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke collega’s?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je collega’s redden zich wel.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-27",
+   "soort": "Lokzin",
+   "zin": "Iedereen weet dat het zo niet kan.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘iedereen weet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "‘iedereen’ zoekt steun; haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat gebeurt er als het zo blijft?",
+      "uitleg": "moetenvraag; mist de versterker."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie is iedereen?",
+      "uitleg": "technisch juist, maar kan als aanval voelen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er heeft nog niemand geklaagd.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Ik heb drie dagen met de eerste en de laatste les, en daartussen niets.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan haal ik die tussenuren weg.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dagen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Tussenuren kun je goed gebruiken.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-28",
+   "soort": "Lokzin",
+   "zin": "Nu moet het echt eens anders met de inzet.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘nu moet het echt eens’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘anders’ voor je betekenen?",
+      "uitleg": "de lading wijst op eerdere pogingen; maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat gebeurt er als het niet anders wordt?",
+      "uitleg": "moetenvraag; mist de lading."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat ging er mis?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zeg je elk jaar.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Dat de inzet eerlijk over de hele groep is verdeeld en niet steeds dezelfde mensen extra doen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een overzicht per docent.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie doen er steeds extra?",
+      "uitleg": "personen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er zijn altijd mensen die meer doen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-29",
+   "soort": "Lokzin",
+   "zin": "Weer kan ik niet in mijn eigen lokaal.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "de herhaling weegt zwaarder dan het ‘niet kunnen’."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat gebeurt er als je in een ander lokaal zit?",
+      "uitleg": "moetenvraag; mist de herhaling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk lokaal heb je nu?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een eigen lokaal bestaat niet.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dat ik elke week mijn materiaal moet meesjouwen en niet meer weet waar ik aan toe ben.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je lokaal vast.",
+      "uitleg": "oplossing voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel materiaal is het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen sjouwt weleens.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MO-30",
+   "soort": "Lokzin",
+   "zin": "Ik wil niet dat het weer moet zoals vorig jaar.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘ik wil niet dat … weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "een wens in negatieve vorm; vraag naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat gebeurt er als het wel zo gaat?",
+      "uitleg": "moetenvraag; mist dat ze iets wil vermijden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat ging er vorig jaar mis?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vorig jaar ging toch prima?",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Dat we de taken in juni verdelen in plaats van in augustus.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat zo gaat?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik in juni een verdeeloverleg.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel taken zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "In juni weet je nog niet alles.",
+      "uitleg": "bezwaar."
+     }
+    ]
+   }
+  }
+ ]
+}

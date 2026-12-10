@@ -1,0 +1,1688 @@
+{
+ "set": "herhaling",
+ "titel": "Herhaling",
+ "familie": "C",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-HH-01",
+   "soort": "Herhaling",
+   "zin": "Mijn lokaal is weer dubbel geboekt.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "‘weer’ wijst op een patroon en gedeukt vertrouwen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welk lokaal?",
+      "uitleg": "details; je gaat aan de herhaling voorbij."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer is het gebeurd?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat ligt aan het boekingssysteem.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat ik elke week moet controleren of ik wel een lokaal heb.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan controleer ik jouw boekingen elke week.",
+      "uitleg": "belofte voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Sorry, dat is vervelend.",
+      "uitleg": "erkennen, maar zonder vervolg."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Even controleren kost toch weinig tijd?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-02",
+   "soort": "Herhaling",
+   "zin": "Het rooster komt altijd te laat.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘altijd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "‘altijd’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel te laat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ligt het aan de aanlevering?",
+      "uitleg": "zoekt de oorzaak; klinkt als verdediging."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dit jaar was het maar twee dagen te laat.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Dat mijn team mij verantwoordelijk houdt en ik niets kan beloven.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik beloof dat het volgend blok op tijd is.",
+      "uitleg": "belofte die het patroon niet doorbreekt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat zeggen ze dan tegen je?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt toch uitleggen dat het niet aan jou ligt?",
+      "uitleg": "advies dat zijn positie miskent."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-03",
+   "soort": "Herhaling",
+   "zin": "Je bent elke keer te laat bij het eten.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘elke keer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "‘elke keer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe laat was ik dan?",
+      "uitleg": "bewijs opvragen; klinkt als verdediging."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je boos?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik was vandaag maar tien minuten te laat.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat ik het gevoel heb dat mijn tijd minder telt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik zal voortaan op tijd zijn.",
+      "uitleg": "belofte; het vertrouwen blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je voelt je niet gewaardeerd?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het eten kan toch even warm blijven?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-04",
+   "soort": "Herhaling",
+   "zin": "Ik krijg steeds de vervelende klussen.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘steeds’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds zo gaat?",
+      "uitleg": "‘steeds’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke klussen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie verdeelt die?",
+      "uitleg": "zoekt de oorzaak."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen krijgt weleens een vervelende klus.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat mijn eigen werk steeds blijft liggen en ik daar later op word aangesproken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het eerlijker gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan neem ik de volgende klus.",
+      "uitleg": "oplossing voor één keer; het patroon blijft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel werk blijft er liggen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat moet je bij de teamleider aankaarten.",
+      "uitleg": "doorverwijzen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-05",
+   "soort": "Herhaling",
+   "zin": "Ook deze keer zijn de verkeerde mensen uitgenodigd.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘ook deze keer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "‘ook deze keer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie zijn er uitgenodigd?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie verstuurt de uitnodigingen?",
+      "uitleg": "zoekt de schuldige."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wij volgen de lijst die we van jullie kregen.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat ik bij mijn directeur moet uitleggen waarom het traject niet de juiste mensen bereikt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het nu goed gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan controleer ik de lijst samen met je.",
+      "uitleg": "oplossing voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat zegt je directeur?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die lijst is jullie eigen verantwoordelijkheid.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-06",
+   "soort": "Herhaling",
+   "zin": "Ik sta altijd op vrijdagmiddag.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘altijd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dat steeds zo is?",
+      "uitleg": "‘altijd’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel vrijdagen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je niet op vrijdag?",
+      "uitleg": "gesloten; springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iemand moet de vrijdag vullen.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik het gevoel heb dat mijn wensen nooit meetellen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat ze wel meetellen?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan haal ik je volgend blok van de vrijdag.",
+      "uitleg": "oplossing voor één keer."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke wensen had je opgegeven?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Niet alle wensen kunnen worden gehonoreerd.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-07",
+   "soort": "Herhaling",
+   "zin": "Weer is de beamer in de aula kapot.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "‘weer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je het al gemeld?",
+      "uitleg": "springt naar de procedure."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke beamer?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is iets voor ICT.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat ik bij elke grote bijeenkomst een reserveplan moet hebben.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het nu goed gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bestel ik een reservebeamer.",
+      "uitleg": "oplossing voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak is hij kapot gegaan?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een reserveplan is toch altijd verstandig?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-08",
+   "soort": "Herhaling",
+   "zin": "Steeds weer worden mijn docenten ingezet zonder overleg.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘steeds weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "‘steeds weer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Door wie?",
+      "uitleg": "zoekt de schuldige."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke docenten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat gebeurt alleen bij spoed.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik mijn team niet kan beschermen tegen te veel werk.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je voortaan een bericht vóór elke inzet.",
+      "uitleg": "belofte voordat je weet wat hij nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak is het gebeurd?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Docenten kunnen zelf ook nee zeggen.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-09",
+   "soort": "Herhaling",
+   "zin": "Je zegt altijd op het laatste moment af.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘altijd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "‘altijd’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer dan?",
+      "uitleg": "bewijs opvragen; klinkt als verdediging."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je boos?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het gewoon heel druk.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet meer durf te plannen met jou.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik beloof dat het niet meer gebeurt.",
+      "uitleg": "belofte; het vertrouwen blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je durft niet meer te plannen?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Plannen is toch niet zo belangrijk?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-10",
+   "soort": "Herhaling",
+   "zin": "Elke keer als ik iets vraag, duurt het weken.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘elke keer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat het elke keer zo gaat?",
+      "uitleg": "‘elke keer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat heb je gevraagd?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel weken?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We hebben veel aanvragen.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik dingen zelf maar oplos, ook als dat eigenlijk niet mag.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het sneller gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan behandel ik jouw verzoeken met voorrang.",
+      "uitleg": "belofte voordat je weet wat hij nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat los je dan zelf op?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je moet je wel aan de procedure houden.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-11",
+   "soort": "Herhaling",
+   "zin": "Alweer is de factuur niet goed.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘alweer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "‘alweer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat staat er verkeerd op?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke factuur?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat ligt aan onze administratie.",
+      "uitleg": "afschuiven, ook al is het je eigen organisatie."
+     }
+    ]
+   },
+   "antwoord": "Dat ik steeds bij de financiële afdeling moet uitleggen dat het aan jullie ligt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het voortaan klopt?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik een nieuwe factuur.",
+      "uitleg": "oplossing voor één keer."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak is het misgegaan?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een foutje kan iedereen maken.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-12",
+   "soort": "Herhaling",
+   "zin": "Je vergeet altijd de vuilnis buiten te zetten.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘altijd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "‘altijd’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Altijd?",
+      "uitleg": "metamodelvraag; technisch juist, maar voelt als verweer."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer moet hij buiten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Jij vergeet ook weleens iets.",
+      "uitleg": "tegenaanval."
+     }
+    ]
+   },
+   "antwoord": "Dat ik het gevoel heb dat ik alles in huis in de gaten moet houden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik zet er een herinnering voor in mijn telefoon.",
+      "uitleg": "oplossing; het vertrouwen blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om het huishouden?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is maar vuilnis.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-13",
+   "soort": "Herhaling",
+   "zin": "We krijgen steeds te weinig lokalen toegewezen.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘steeds’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds zo gaat?",
+      "uitleg": "‘steeds’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel lokalen te weinig?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Voor welke vakken?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er zijn nu eenmaal te weinig lokalen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat mijn docenten in kantines lesgeven en ik dat niet meer kan uitleggen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan geef ik jullie volgende keer voorrang.",
+      "uitleg": "belofte voor één keer."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel lessen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "In de kantine kan ook lesgegeven worden.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-14",
+   "soort": "Herhaling",
+   "zin": "De herkansing wordt altijd op het laatste moment ingeroosterd.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘altijd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "‘altijd’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe laat dan?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke herkansing?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Herkansingen hebben nu eenmaal minder prioriteit.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dat mijn studenten pas een week van tevoren weten wanneer ze moeten leren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan rooster ik de herkansing tegelijk met het tentamen in.",
+      "uitleg": "oplossing voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten herkansen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten kunnen ook zonder datum gaan leren.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-15",
+   "soort": "Herhaling",
+   "zin": "Je stuurt de notulen steeds pas na een week.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘steeds’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds zo gaat?",
+      "uitleg": "‘steeds’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke notulen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer heb je ze nodig?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het gewoon druk.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik actiepunten mis die ik al had moeten doen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik stuur ze voortaan binnen twee dagen.",
+      "uitleg": "belofte; prima, maar het vertrouwen blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke actiepunten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt toch zelf aantekeningen maken?",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-16",
+   "soort": "Herhaling",
+   "zin": "Weer zijn mijn tentamenuitslagen te laat gepubliceerd.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "‘weer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke uitslagen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ligt het aan het systeem?",
+      "uitleg": "vermoeden over de oorzaak."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De examencommissie publiceert, niet wij.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat studenten mij erop aanspreken, alsof ik niet op tijd nakijk.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan meld ik het bij de examencommissie.",
+      "uitleg": "actie voordat je weet wat hij nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten spreken je aan?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten wat geduld hebben.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-17",
+   "soort": "Herhaling",
+   "zin": "Altijd komen de wijzigingen op vrijdagmiddag binnen.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘altijd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "‘altijd’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel wijzigingen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Van welke opleiding?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan doe je ze maandag.",
+      "uitleg": "advies."
+     }
+    ]
+   },
+   "antwoord": "Dat ik op vrijdag nooit op tijd naar huis kan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik een deadline op donderdag in.",
+      "uitleg": "oplossing voordat je weet wat ze nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe laat ben je dan thuis?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vrijdagmiddag is nu eenmaal druk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-18",
+   "soort": "Herhaling",
+   "zin": "Weer is het concept niet met mij afgestemd.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "‘weer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welk concept?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie had het moeten afstemmen?",
+      "uitleg": "zoekt de schuldige."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er was geen tijd om af te stemmen.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik het gevoel heb dat ik er in dit proces niet toe doe.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stem ik voortaan alles eerst met je af.",
+      "uitleg": "belofte; het vertrouwen blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je voelt je gepasseerd?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het concept is maar een concept.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-19",
+   "soort": "Herhaling",
+   "zin": "Je hebt het altijd over je werk.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘altijd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat het steeds over mijn werk gaat?",
+      "uitleg": "‘altijd’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Altijd?",
+      "uitleg": "metamodelvraag; voelt als verweer."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vind je mijn werk saai?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mijn werk is nu eenmaal belangrijk.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat er geen ruimte is voor wat mij bezighoudt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat houdt jou bezig?",
+      "uitleg": "goed bedoeld, maar je slaat het vertrouwen over."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan praat ik vanavond niet over werk.",
+      "uitleg": "oplossing voor één keer."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Jij mag toch ook vertellen?",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-20",
+   "soort": "Herhaling",
+   "zin": "Steeds weer is de helft van mijn groep afwezig door stagedagen.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘steeds weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "‘steeds weer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel studenten?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke stagedagen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Stage heeft nu eenmaal voorrang.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dat ik elke les opnieuw moet uitleggen voor wie er de vorige keer niet was.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stem ik je lessen af op de stagedagen.",
+      "uitleg": "oplossing voordat je weet wat hij nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel tijd kost dat herhalen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Afwezige studenten moeten het zelf inhalen.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-21",
+   "soort": "Herhaling",
+   "zin": "Elke keer dat we iets afspreken, wordt het later toch anders.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘elke keer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit elke keer gebeurt?",
+      "uitleg": "‘elke keer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke afspraak bedoel je?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ligt het aan onze planning?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wij passen ons juist aan jullie wensen aan.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik intern niets meer durf toe te zeggen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat afspraken blijven staan?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bevestig ik elke afspraak voortaan schriftelijk.",
+      "uitleg": "oplossing voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat heb je intern toegezegd?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Flexibiliteit is juist onze kracht.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-22",
+   "soort": "Herhaling",
+   "zin": "Altijd ben ik degene die de open dag regelt.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘altijd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat jij het steeds bent?",
+      "uitleg": "‘altijd’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je het niet meer doen?",
+      "uitleg": "gesloten; springt naar de oplossing."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel open dagen zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Jij kunt het ook het best.",
+      "uitleg": "ompraten met een compliment."
+     }
+    ]
+   },
+   "antwoord": "Dat niemand ziet hoeveel werk het is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan neem ik de volgende open dag over.",
+      "uitleg": "oplossing voor één keer."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel uur kost het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je wordt er toch voor bedankt?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-23",
+   "soort": "Lokzin",
+   "zin": "Ik ben er weer! Mijn verlof is voorbij.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een mededeling (‘weer’ betekent hier ‘terug’)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Welkom terug. Vanaf wanneer kan ik je weer inplannen?",
+      "uitleg": "vraag wat je nodig hebt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "herhalingsvraag bij een mededeling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom was je met verlof?",
+      "uitleg": "privé; niet nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er is veel blijven liggen.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Vanaf maandag, alleen nog niet op vrijdag.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan plan ik je vanaf maandag in, behalve op vrijdag.",
+      "uitleg": "afronden en bevestigen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het goed gaat?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kan vrijdag echt niet?",
+      "uitleg": "onderhandelen over een grens."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan heb je wel een achterstand.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-24",
+   "soort": "Lokzin",
+   "zin": "Altijd zeggen de studenten dat het rooster te vol is.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘de studenten zeggen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "het bewijs van anderen staat voorop; haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "herhalingsvraag; mist dat ze steun zoekt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke studenten?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten klagen altijd.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Ik zie dat ze in de laatste les van de dag nauwelijks meer meedoen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan haal ik een uur uit het rooster.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel lessen hebben ze per dag?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten leren doorzetten.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-25",
+   "soort": "Lokzin",
+   "zin": "Kun je de mentoruren weer op dinsdag zetten?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘kun je’ (‘weer’ betekent hier ‘terug’)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou dinsdag je opleveren?",
+      "uitleg": "een verzoek; vraag waarvoor het is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "herhalingsvraag; er gaat niets steeds mis."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk uur?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dinsdag is al vol.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen de mentoren daarna samen hun studenten bespreken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat geregeld is, wat is er dan anders?",
+      "uitleg": "de vervolgvraag bij een verzoek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik ze op dinsdag.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mentoren zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bespreken kan ook online.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-26",
+   "soort": "Lokzin",
+   "zin": "Ik doe dat soort klussen voortaan nooit meer.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘voortaan nooit meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dat is duidelijk. Hoe ben je daartoe gekomen?",
+      "uitleg": "een besluit; eerst erkennen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "herhalingsvraag; mist het besluit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke klussen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Soms moet het gewoon.",
+      "uitleg": "het besluit niet respecteren."
+     }
+    ]
+   },
+   "antwoord": "Ik heb drie avonden doorgewerkt aan de open dag en niemand heeft er iets over gezegd.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als je er uren voor krijgt, doe je het dan wel?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je mist waardering?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bedankjes zijn toch niet nodig?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-27",
+   "soort": "Lokzin",
+   "zin": "Het rooster moet altijd eerst langs de teamleider.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘moet’ (‘altijd’ hoort bij de regel)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het niet eerst langs de teamleider gaat?",
+      "uitleg": "een regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "herhalingsvraag; er gaat niets mis."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heeft dat bepaald?",
+      "uitleg": "gezag ter discussie."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kost alleen maar tijd.",
+      "uitleg": "bezwaar."
+     }
+    ]
+   },
+   "antwoord": "Dan wordt er iemand ingeroosterd die op dat moment al een andere taak heeft.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik alles eerst naar hem.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak gebeurt dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat merken we dan wel.",
+      "uitleg": "de regel negeren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-28",
+   "soort": "Lokzin",
+   "zin": "Wil je de link weer even sturen? Ik kan hem niet vinden.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een praktische vraag (‘weer’ betekent hier ‘nog een keer’)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Ik stuur hem je nu. Was het die van het roosterportaal?",
+      "uitleg": "gewoon helpen en controleren."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "herhalingsvraag bij een praktische vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom kun je hem niet vinden?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb hem gisteren al gestuurd.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Ja, die bedoel ik.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Verstuurd. Laat maar weten als hij niet werkt.",
+      "uitleg": "afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het lukt?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Verlies je vaker links?",
+      "uitleg": "onnodige vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zet hem nu wel even ergens neer.",
+      "uitleg": "belerend."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-29",
+   "soort": "Lokzin",
+   "zin": "Vroeger was het rooster altijd op tijd.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘vroeger’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘vroeger’ wijst op een verandering; ‘altijd’ hoort bij het verleden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "herhalingsvraag; mist de verandering."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe laat komt het nu?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vroeger was het rooster ook veel simpeler.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Sinds de nieuwe opleidingen erbij zijn, komt het steeds later.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan publiceer ik weer op de oude datum.",
+      "uitleg": "belofte voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel later?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met meer opleidingen kan het nu eenmaal niet sneller.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-HH-30",
+   "soort": "Lokzin",
+   "zin": "Er is steeds iets met de bezetting op woensdag.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets met’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er op woensdag anders moeten zijn?",
+      "uitleg": "het probleem heeft nog geen naam; vraag naar het gewenste resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "herhalingsvraag; je weet nog niet wat er gebeurt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk lokaal?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Woensdag is altijd druk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat we niet meer met drie groepen in twee lokalen zitten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik er een extra lokaal bij.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel groepen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met wat schuiven past het wel.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  }
+ ]
+}

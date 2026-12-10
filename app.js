@@ -1,4 +1,4 @@
-// Invloedrijk Communiceren App, versie 1.2
+// Invloedrijk Communiceren App, versie 1.3
 (function () {
   "use strict";
 
@@ -114,6 +114,7 @@
     let lijst = [...S.content.items.values()];
     if (scope.set) lijst = lijst.filter((i) => i.set === scope.set);
     if (scope.les) lijst = lijst.filter((i) => i.les === scope.les);
+    if (scope.onderdeel) lijst = lijst.filter((i) => i.onderdeel === scope.onderdeel);
     return lijst.filter((i) => !S.flags.has(i.id));
   }
 
@@ -123,8 +124,8 @@
     let nieuw = 0;
     for (const it of items) {
       for (const v of Object.keys(VORMEN)) if (isDue(S.states.get(key(it.id, v)))) due.add(it.id);
-      if (!S.states.has(key(it.id, "tweestappen"))) nieuw++;
     }
+    nieuw = nieuwInIntroductievolgorde(items.filter((it) => !S.states.has(key(it.id, "tweestappen")))).length;
     return { due: due.size, nieuw: Math.min(nieuw, MAX_NIEUW_DAGMIX) };
   }
 
@@ -147,7 +148,9 @@
     due.sort((a, b) => a.t - b.t).forEach((d) => voegToe(d.it, d.v));
 
     const nieuwVorm = opts.vorm || "tweestappen";
-    const nieuw = shuffle(items.filter((it) => !S.states.has(key(it.id, nieuwVorm))));
+    let nieuw = items.filter((it) => !S.states.has(key(it.id, nieuwVorm)));
+    if (opts.dagmix) nieuw = nieuwInIntroductievolgorde(nieuw);
+    nieuw = shuffle(nieuw);
     const maxNieuw = opts.dagmix ? MAX_NIEUW_DAGMIX : SESSIE_GROOTTE;
     nieuw.slice(0, maxNieuw).forEach((it) => voegToe(it, nieuwVorm));
 
@@ -160,6 +163,14 @@
       later.sort((a, b) => a.t - b.t).forEach((d) => voegToe(d.it, d.v));
     }
     return shuffle(rij);
+  }
+
+  // De dagmix introduceert patronen geleidelijk: nieuwe opgaven komen uit de
+  // eerste twee sets (in de volgorde van index.json) die nog onbekende opgaven hebben.
+  function nieuwInIntroductievolgorde(nieuw) {
+    const open = new Set(nieuw.map((it) => it.set));
+    const volgorde = [...S.content.sets.keys()].filter((pad) => open.has(pad)).slice(0, 2);
+    return nieuw.filter((it) => volgorde.includes(it.set));
   }
 
   function plan(oud, goed, zeker) {
@@ -288,8 +299,8 @@
   }
 
   // ---------- weergave ----------
-  function render() {
-    window.scrollTo(0, 0);
+  function render(houdScroll) {
+    if (!houdScroll) window.scrollTo(0, 0);
     const v = S.view;
     if (v === "laden") app.innerHTML = `<div class="laden">Laden…</div>`;
     else if (v === "login") app.innerHTML = viewLogin();
@@ -361,17 +372,32 @@
 
   function viewLes() {
     const les = S.content.index.lessen.find((l) => l.id === S.lesId);
+    const fam = new Map(S.content.index.families.map((f) => [f.code, f.naam]));
     const blokken = les.onderdelen.map((ond) => {
-      const sets = ond.setData.map((set) => {
-        const items = set.items.filter((i) => !S.flags.has(i.id));
-        const vormen = Object.entries(VORMEN).map(([v, naam]) =>
-          `<button class="rij" data-act="oefenSet" data-set="${esc(set.pad)}" data-vorm="${v}">
-            <span>${esc(naam)}</span><span class="pijl">›</span></button>`).join("");
-        return `<div class="kaart">
-          <div class="rijkop"><h3>${esc(set.titel)}</h3><span class="meta">${items.length} opgaven · ${percentage(items)}% beheerst</span></div>
-          <div class="lijst">${vormen}</div></div>`;
+      const alle = ond.setData.flatMap((set) => set.items).filter((i) => !S.flags.has(i.id));
+      const mix = `<div class="kaart dagmix">
+          <div class="rijkop"><h3>Alle patronen door elkaar</h3><span class="meta">${alle.length} opgaven · ${percentage(alle)}% beheerst</span></div>
+          <div class="lijst">${Object.entries(VORMEN).map(([v, naam]) =>
+            `<button class="rij" data-act="oefenOnderdeel" data-ond="${esc(ond.id)}" data-vorm="${v}"><span>${esc(naam)}</span><span class="pijl">›</span></button>`).join("")}</div></div>`;
+      const perFamilie = new Map();
+      for (const set of ond.setData) {
+        const f = set.familie || "";
+        if (!perFamilie.has(f)) perFamilie.set(f, []);
+        perFamilie.get(f).push(set);
+      }
+      const families = [...perFamilie.keys()].sort().map((f) => {
+        const sets = perFamilie.get(f).sort((a, b) => a.titel.localeCompare(b.titel, "nl")).map((set) => {
+          const items = set.items.filter((i) => !S.flags.has(i.id));
+          const open = S.openSet === set.pad;
+          const vormen = open ? `<div class="lijst" style="margin-top:8px">${Object.entries(VORMEN).map(([v, naam]) =>
+            `<button class="rij" data-act="oefenSet" data-set="${esc(set.pad)}" data-vorm="${v}"><span>${esc(naam)}</span><span class="pijl">›</span></button>`).join("")}</div>` : "";
+          return `<div class="kaart setkaart">
+            <button class="rij kaal" data-act="toggleSet" data-set="${esc(set.pad)}">
+              <span>${esc(set.titel)}</span><span class="meta">${items.length} · ${percentage(items)}% ${open ? "▾" : "▸"}</span></button>${vormen}</div>`;
+        }).join("");
+        return `<h3 class="label">${f ? "Familie " + esc(f) + " · " + esc(fam.get(f) || "") : "Overig"}</h3>${sets}`;
       }).join("");
-      return `<h3 class="label">${esc(ond.titel)}</h3>${sets}`;
+      return `<h3 class="label">${esc(ond.titel)}</h3>${mix}${families}`;
     }).join("");
     return `<header class="kop"><button class="terug" data-act="home">‹ Start</button></header>
       <h1>${esc(les.titel)}</h1>${blokken}`;
@@ -567,7 +593,7 @@
           : `<p class="meta">Installeren: open het menu van Chrome (⋮) en kies <em>App installeren</em> of <em>Toevoegen aan startscherm</em>.</p>`}
       <p class="meta">Ingelogd als ${esc(S.user.email || "")}</p>
       <button data-act="uitloggen">Uitloggen</button>
-      <p class="meta versie">Versie 1.2</p>`;
+      <p class="meta versie">Versie 1.3</p>`;
   }
 
   const svgBalk = `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`;
@@ -593,6 +619,13 @@
         S.view = "sessie";
         startSessie("Dagmix", bouwRij({ dagmix: true, aanvullen: true }), "home");
         if (!S.sessie) { S.view = "home"; render(); }
+        break;
+      case "toggleSet":
+        S.openSet = S.openSet === el.dataset.set ? null : el.dataset.set; render(true); break;
+      case "oefenOnderdeel":
+        S.view = "sessie";
+        startSessie(VORMEN[el.dataset.vorm], bouwRij({ scope: { onderdeel: el.dataset.ond }, vorm: el.dataset.vorm, aanvullen: true }), "les");
+        if (!S.sessie) { S.view = "les"; render(); }
         break;
       case "oefenSet":
         S.view = "sessie";

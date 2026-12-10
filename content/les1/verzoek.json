@@ -1,0 +1,1688 @@
+{
+ "set": "verzoek",
+ "titel": "Verzoek",
+ "familie": "A",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-VZ-01",
+   "soort": "Verzoek",
+   "zin": "Kun je mijn lessen op dinsdag allemaal achter elkaar zetten?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het je opleveren als alles achter elkaar staat?",
+      "uitleg": "neemt het verzoek serieus en vraagt waarvoor het is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je last van de tussenuren?",
+      "uitleg": "vermoeden; ze bevestigt of ontkent alleen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vanaf welk uur zou je willen beginnen?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat lukt niet, dan klopt de lokaalbezetting niet.",
+      "uitleg": "afwijzen op een regel, zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik woensdag en donderdag thuis aan mijn module werken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat geregeld is, wat is er dan anders voor je?",
+      "uitleg": "één trede hoger op de waarvoor-ladder."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je dinsdag zo compact mogelijk.",
+      "uitleg": "oplossing op het niveau van het verzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat je om thuiswerkdagen?",
+      "uitleg": "samenvatting op hetzelfde niveau; je klimt niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Thuiswerken is eigenlijk niet de bedoeling op lesdagen.",
+      "uitleg": "oordeel; ze voelt zich niet gehoord."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-02",
+   "soort": "Verzoek",
+   "zin": "Mag ik voortaan het conceptrooster een week eerder zien?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Mag ik …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het je opleveren als je het een week eerder ziet?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je meer invloed op de planning?",
+      "uitleg": "vermoeden over het belang."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke week zou je dan willen?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het concept verandert dan nog te vaak, dat heeft geen zin.",
+      "uitleg": "afwijzen voordat je weet wat hij wil."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik de inzet van mijn team nog bijsturen voordat het definitief is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als je kunt bijsturen, wat is er dan anders voor jou?",
+      "uitleg": "vraagt door naar het belang achter het bijsturen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke bijsturingen deed je vorig jaar?",
+      "uitleg": "details; je blijft op hetzelfde niveau."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan stuur ik het concept voortaan als eerste naar jou.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bijsturen kan toch ook nog na publicatie?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-03",
+   "soort": "Verzoek",
+   "zin": "Kun je mijn blok overnemen in de vakantieweek?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het je opleveren als ik dat overneem?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ga je op vakantie?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke taken horen er bij dat blok?",
+      "uitleg": "nodig, maar pas later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb zelf ook al genoeg op mijn bord.",
+      "uitleg": "eigen bezwaar vóór zijn belang."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik eindelijk een week echt weg zonder mijn mail.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat lukt, wat is er dan anders voor je?",
+      "uitleg": "een trede hoger, met zijn woorden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dus je wilt een week zonder mail?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan maken we samen een overdrachtslijst.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen leest weleens mail op vakantie.",
+      "uitleg": "zijn wens wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-04",
+   "soort": "Verzoek",
+   "zin": "Mag ik mijn tentamen op een ander moment maken?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Mag ik …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een ander moment je opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je een overlap met een ander tentamen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk moment zou je willen?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar is een vaste procedure voor via de examencommissie.",
+      "uitleg": "doorverwijzen zonder te luisteren."
+     }
+    ]
+   },
+   "antwoord": "Dan heb ik na mijn stage meer tijd om me voor te bereiden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er dan anders voor je, als je die tijd hebt?",
+      "uitleg": "een trede hoger op de waarvoor-ladder."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel tijd heb je nodig?",
+      "uitleg": "maat in plaats van belang."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is je stage dan zo zwaar?",
+      "uitleg": "vermoeden dat als oordeel kan klinken."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen combineert stage en tentamens.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-05",
+   "soort": "Verzoek",
+   "zin": "Kun je de training bij ons op locatie geven?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een training op locatie jullie opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is reizen lastig voor jullie mensen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel ruimte hebben jullie daar?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Op locatie is duurder, dat raad ik af.",
+      "uitleg": "advies voordat je het belang kent."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen ook de mensen van de avonddienst meedoen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als die er ook bij zijn, wat is er dan anders?",
+      "uitleg": "klimt naar het belang van de opdrachtgever."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik twee sessies, overdag en ’s avonds.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mensen werken er in de avonddienst?",
+      "uitleg": "maat in plaats van belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De avonddienst kan toch ook een keer overdag komen?",
+      "uitleg": "zijn oplossing wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-06",
+   "soort": "Verzoek",
+   "zin": "Kun je dit weekend de boodschappen doen?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het je opleveren als ik dat doe?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ben je moe?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je een lijstje?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het vorige week toch ook gedaan.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dan heb ik zaterdagochtend tijd voor mezelf.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er dan anders, als je die ochtend voor jezelf hebt?",
+      "uitleg": "een trede hoger, met haar woorden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan doe ik de boodschappen voortaan op zaterdag.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat ga je dan doen?",
+      "uitleg": "inhoud in plaats van belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan toch ook op zondag?",
+      "uitleg": "alternatief dat haar wens wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-07",
+   "soort": "Verzoek",
+   "zin": "Ik wil dat mijn werkgroepen in hetzelfde lokaal staan.",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Ik wil …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou hetzelfde lokaal je opleveren?",
+      "uitleg": "vraagt waarvoor de wens is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je spullen die je niet wilt verslepen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk lokaal heb je in gedachten?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan ik niet garanderen met de huidige bezetting.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik de opstelling met groepjes laten staan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als die opstelling blijft staan, wat is er dan anders?",
+      "uitleg": "klimt naar het belang achter de opstelling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dus het gaat om de opstelling, klopt dat?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan vraag ik facilitair om een vaste opstelling.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Groepjes maken kost toch maar vijf minuten?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-08",
+   "soort": "Verzoek",
+   "zin": "Kun je een overzicht maken van alle lesuren per docent?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je met dat overzicht kunnen doen?",
+      "uitleg": "het doel bepaalt wat er in het overzicht moet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is dit voor de formatiegesprekken?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je het in Excel of als pdf?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat staat allemaal al in Xedule.",
+      "uitleg": "afwimpelen."
+     }
+    ]
+   },
+   "antwoord": "Ik wil zien wie er structureel te veel uren draait.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er anders zijn als je dat ziet?",
+      "uitleg": "klimt naar zijn belang."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik de docenten met overuren bovenaan.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel uur is voor jou te veel?",
+      "uitleg": "maat; nuttig, maar pas later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat weet je toch al uit de gesprekken?",
+      "uitleg": "zijn vraag wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-09",
+   "soort": "Verzoek",
+   "zin": "Mag ik volgende week je auto lenen?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Mag ik …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou dat je opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is jouw auto kapot?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dagen?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Liever niet, ik heb hem zelf nodig.",
+      "uitleg": "afwijzen voordat je weet wat er speelt."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik mijn moeder helpen verhuizen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "vraagt naar zijn belang, zonder het in te vullen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel spullen heeft ze?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Een bus huren is misschien handiger.",
+      "uitleg": "advies; je stopt op het middel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Kunnen je broers niet helpen?",
+      "uitleg": "afschuiven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-10",
+   "soort": "Verzoek",
+   "zin": "Kun je mij toegang geven tot de roosterplanning?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je met die toegang kunnen?",
+      "uitleg": "het doel bepaalt welke toegang past."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je zelf wijzigingen doen?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Leesrechten of schrijfrechten?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat mag niet zomaar, daar is een procedure voor.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Ik wil zelf kunnen zien welke lokalen vrij zijn.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er anders zijn als je dat zelf ziet?",
+      "uitleg": "klimt naar zijn belang."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan geef ik je leesrechten.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak zoek je een lokaal?",
+      "uitleg": "maat in plaats van belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt het mij toch gewoon vragen?",
+      "uitleg": "zijn wens wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-11",
+   "soort": "Verzoek",
+   "zin": "Ik wil volgend blok op maandag en vrijdag lesgeven.",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Ik wil …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zouden maandag en vrijdag je opleveren?",
+      "uitleg": "vraagt waarvoor de wens is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Woon je ver weg?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke uren op die dagen?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zijn juist de dagen die vaak uitvallen door feestdagen.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik dinsdag tot en met donderdag bij mijn andere werkgever werken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat zo geregeld is, wat is er dan anders voor je?",
+      "uitleg": "een trede hoger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dus je hebt een tweede baan?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan leg ik die dagen vast in je beschikbaarheid.",
+      "uitleg": "oplossing; het belang blijft onbekend."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je aanstelling hier gaat voor.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-12",
+   "soort": "Verzoek",
+   "zin": "Kun je ook een terugkomdag aanbieden?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een terugkomdag jullie opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vrees je dat het anders wegzakt?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel weken na de training?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is meestal niet nodig.",
+      "uitleg": "afwijzen op eigen deskundigheid."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen de deelnemers hun eigen praktijkvoorbeelden inbrengen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat lukt, wat is er dan anders voor jullie?",
+      "uitleg": "klimt naar het belang van de opdrachtgever."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik hem zes weken later.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor voorbeelden verwacht je?",
+      "uitleg": "inhoud in plaats van belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Praktijkvoorbeelden komen in de training zelf al aan bod.",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-13",
+   "soort": "Verzoek",
+   "zin": "Kunnen we een hond nemen?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kunnen we …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een hond jou opleveren?",
+      "uitleg": "vraagt waarvoor de wens is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Voel je je alleen als ik weg ben?",
+      "uitleg": "vermoeden over een gevoel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk ras zou je willen?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is veel te veel werk.",
+      "uitleg": "afwijzen voordat je het belang kent."
+     }
+    ]
+   },
+   "antwoord": "Dan heb ik een reden om elke dag naar buiten te gaan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er dan anders, als je elke dag buiten bent?",
+      "uitleg": "een trede hoger, met haar woorden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dus het gaat om beweging?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan kunnen we ook samen gaan wandelen.",
+      "uitleg": "alternatief voordat het belang bekend is."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt toch ook zonder hond wandelen?",
+      "uitleg": "haar wens wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-14",
+   "soort": "Verzoek",
+   "zin": "Mag ik in de toetsweek twee extra surveillanten?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Mag ik …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zouden twee extra surveillanten opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Was het vorige keer onrustig?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Voor welke zalen?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het budget voor surveillance is op.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen we de studenten met extra tijd in een aparte ruimte zetten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat geregeld is, wat is er dan anders?",
+      "uitleg": "klimt naar het belang."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel studenten hebben extra tijd?",
+      "uitleg": "maat in plaats van belang."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan reserveer ik een aparte ruimte.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die kunnen toch achterin dezelfde zaal zitten?",
+      "uitleg": "zijn oplossing wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-15",
+   "soort": "Verzoek",
+   "zin": "Kun je in het overleg mijn voorstel steunen?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou mijn steun je opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Verwacht je weerstand van de teamleider?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer is dat overleg?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik wil er liever niet tussen komen.",
+      "uitleg": "afhouden zonder te luisteren."
+     }
+    ]
+   },
+   "antwoord": "Dan voelt het niet alsof ik er alleen voor sta.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als je er niet alleen voor staat, wat is er dan anders?",
+      "uitleg": "een trede hoger, met zijn woorden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zeg ik in het overleg dat ik achter je sta.",
+      "uitleg": "toezegging voordat je het belang kent."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Sta je er vaak alleen voor?",
+      "uitleg": "vermoeden over een patroon."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een goed voorstel overtuigt toch vanzelf?",
+      "uitleg": "zijn zorg wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-16",
+   "soort": "Verzoek",
+   "zin": "Kun je mijn practicum naar het eerste uur verplaatsen?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het eerste uur je opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is het lab dan rustiger?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Elke week, of alleen dit blok?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het eerste uur is al vol.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan heb ik daarna tijd om de opstelling af te breken voor de volgende groep.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als je die tijd hebt, wat is er dan anders?",
+      "uitleg": "klimt naar het belang."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang duurt het afbreken?",
+      "uitleg": "maat in plaats van belang."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan plan ik na je practicum een vrij uur in het lab.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan de volgende groep toch zelf doen?",
+      "uitleg": "afschuiven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-17",
+   "soort": "Verzoek",
+   "zin": "Kun je me helpen met mijn sollicitatiebrief?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou mijn hulp je opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Twijfel je aan je schrijfstijl?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Voor welke functie?",
+      "uitleg": "inhoud vóór doel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik ben daar eigenlijk niet zo goed in.",
+      "uitleg": "afhouden."
+     }
+    ]
+   },
+   "antwoord": "Dan weet ik of mijn ervaring overtuigend overkomt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er dan anders, als je dat weet?",
+      "uitleg": "een trede hoger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Stuur hem maar, ik zet er opmerkingen bij.",
+      "uitleg": "oplossing; het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke ervaring wil je benadrukken?",
+      "uitleg": "inhoud; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je ervaring spreekt toch voor zich?",
+      "uitleg": "geruststellen zonder te luisteren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-18",
+   "soort": "Verzoek",
+   "zin": "Ik wil de training in het Engels.",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Ik wil …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een Engelstalige training jullie opleveren?",
+      "uitleg": "vraagt waarvoor de wens is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hebben jullie internationale collega’s?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ook het materiaal in het Engels?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "In het Engels gaan nuances verloren; ik raad Nederlands aan.",
+      "uitleg": "advies voordat je het belang kent."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen ook de twee nieuwe collega’s uit Spanje meedoen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als zij meedoen, wat is er dan anders?",
+      "uitleg": "klimt naar het belang van de opdrachtgever."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik alle materialen tweetalig.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe goed is hun Engels?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zij kunnen toch een aparte sessie krijgen?",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-19",
+   "soort": "Verzoek",
+   "zin": "Kun je de roosters voortaan op vrijdag publiceren?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou publicatie op vrijdag jullie opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Krijgen jullie veel vragen op maandag?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe laat op vrijdag?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Op vrijdag is er niemand om vragen te beantwoorden.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen studenten in het weekend hun bijbaan plannen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat lukt, wat is er dan anders voor jullie?",
+      "uitleg": "klimt naar het eigen belang van de vrager."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel studenten hebben een bijbaan?",
+      "uitleg": "maat in plaats van belang."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan publiceer ik voortaan op vrijdagochtend.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De studie gaat voor de bijbaan.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-20",
+   "soort": "Verzoek",
+   "zin": "Mag ik een eigen sleutel van het lokaal?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Mag ik …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een eigen sleutel je opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Sta je vaak voor een dichte deur?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Van welk lokaal?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Sleutels geven we niet uit.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik ’s ochtends al naar binnen om de opstelling klaar te zetten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat klaarstaat, wat is er dan anders?",
+      "uitleg": "klimt naar het belang."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe vroeg ben je er meestal?",
+      "uitleg": "maat in plaats van belang."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan vraag ik de conciërge om eerder open te doen.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat klaarzetten kan toch in de eerste vijf minuten?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-21",
+   "soort": "Verzoek",
+   "zin": "Kun je de teamvergadering op woensdagmiddag inplannen?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Kun je …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou woensdagmiddag jullie opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is dat de enige middag dat iedereen kan?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Elke week of om de week?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Woensdagmiddag is al vol met herkansingen.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kan iedereen er zijn, ook de parttimers.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als iedereen er is, wat is er dan anders?",
+      "uitleg": "klimt naar het belang."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel parttimers zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan blokkeer ik woensdagmiddag voor het hele team.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Parttimers kunnen de notulen toch lezen?",
+      "uitleg": "zijn wens wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-22",
+   "soort": "Verzoek",
+   "zin": "Mag ik volgende maand een weekend met mijn vrienden weg?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘Mag ik …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou dat weekend je opleveren?",
+      "uitleg": "vraagt waarvoor het verzoek is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je behoefte aan tijd voor jezelf?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk weekend?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat komt nu niet goed uit.",
+      "uitleg": "afwijzen voordat je weet wat er speelt."
+     }
+    ]
+   },
+   "antwoord": "Dan zie ik mijn studievrienden weer; dat is al een jaar geleden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je om ze weer te zien?",
+      "uitleg": "een trede hoger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waar gaan jullie heen?",
+      "uitleg": "inhoud in plaats van belang."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je mist ze?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt ze toch ook een avond zien?",
+      "uitleg": "alternatief dat zijn wens wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-23",
+   "soort": "Lokzin",
+   "zin": "Mag ik voor de derde keer vragen of mijn lokaal klopt?",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘voor de derde keer’ (‘Mag ik’ is hier geen gewoon verzoek)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat je het opnieuw moet vragen?",
+      "uitleg": "‘voor de derde keer’ wijst op gedeukt vertrouwen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou een kloppend lokaal je opleveren?",
+      "uitleg": "verzoekvraag; mist de herhaling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk lokaal staat er nu?",
+      "uitleg": "feitelijk; nodig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het de vorige keer toch aangepast?",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet weet of ik erop kan rekenen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het nu goed gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Sorry, dat had niet mogen gebeuren.",
+      "uitleg": "erkennen is goed, maar zonder vervolg sluit je af."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan pas ik het nu meteen aan.",
+      "uitleg": "oplossing voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bij zoveel roosters gaat er weleens iets mis.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-24",
+   "soort": "Lokzin",
+   "zin": "Kun je me het lokaalnummer van de toets sturen?",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een feitelijke vraag",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Welke toets bedoel je?",
+      "uitleg": "vraag wat je nodig hebt om te antwoorden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het lokaalnummer je opleveren?",
+      "uitleg": "belangvraag bij een feitelijke vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom heb je dat nodig?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat staat in Xedule.",
+      "uitleg": "afwimpelen."
+     }
+    ]
+   },
+   "antwoord": "Statistiek 2, aanstaande vrijdag.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Ik zoek het op en stuur het je binnen een kwartier.",
+      "uitleg": "afronden met een toezegging."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je met dat nummer doen?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het voor jou of voor je studenten?",
+      "uitleg": "onnodige vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Had je dat niet eerder kunnen vragen?",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-25",
+   "soort": "Lokzin",
+   "zin": "Kun je zorgen dat ik niet weer tot zes uur les heb?",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet weer’ (een verzoek in negatieve vorm)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt wat er wél moet komen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou dat je opleveren?",
+      "uitleg": "verzoekvraag; het alternatief blijft onbekend."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak gebeurt dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Late lessen zijn soms onvermijdelijk.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik uiterlijk om vier uur klaar ben.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als je om vier uur klaar bent?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik vier uur als grens in je voorkeuren.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de tijd?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Collega’s met kinderen gaan voor.",
+      "uitleg": "regel; zij voelt zich niet gehoord."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-26",
+   "soort": "Lokzin",
+   "zin": "Mag ik namens het team vragen om minder roosterwijzigingen?",
+   "patroon": "Namens anderen",
+   "signaal": "Namens anderen: ‘namens het team’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor het team het belangrijkste?",
+      "uitleg": "eerst het belang van de groep waarvoor hij spreekt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zouden minder wijzigingen jullie opleveren?",
+      "uitleg": "verzoekvraag; mist het namens-spreken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen waren het dit blok?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De meeste wijzigingen komen van jullie eigen teamleider.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat ze hun week kunnen plannen zonder verrassingen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En voor jou zelf?",
+      "uitleg": "de vervolgvraag bij namens anderen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bundel ik wijzigingen voortaan per week.",
+      "uitleg": "oplossing voordat je zijn eigen belang kent."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie in het team heeft er het meeste last van?",
+      "uitleg": "blijft bij de anderen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het team moet ook flexibel zijn.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-27",
+   "soort": "Lokzin",
+   "zin": "Kun je het rooster zes weken voor de start publiceren?",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘zes weken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in die zes weken gebeuren?",
+      "uitleg": "de maat verwijst naar een afhankelijkheid."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou dat je opleveren?",
+      "uitleg": "verzoekvraag; mist de precieze maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom precies zes?",
+      "uitleg": "waarom-vraag; lokt verantwoording uit."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vier weken is de afspraak.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen de docenten hun gastsprekers op tijd uitnodigen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat dat op tijd lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel gastsprekers zijn het?",
+      "uitleg": "maat in plaats van belang."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dan publiceer ik voortaan zes weken vooraf.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Gastsprekers kunnen ook kort van tevoren.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-28",
+   "soort": "Lokzin",
+   "zin": "Mag ik er nog even over nadenken?",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nog even over nadenken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Natuurlijk. Wat wil je nog afwegen?",
+      "uitleg": "geeft ruimte en vraagt naar de bron van de twijfel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou nadenken je opleveren?",
+      "uitleg": "verzoekvraag; past niet bij uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Tot wanneer?",
+      "uitleg": "maat; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb wel vandaag een antwoord nodig.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of het voorstel ook voor de deeltijdgroepen werkt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een variant voor deeltijd.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Twijfel je aan het hele voorstel?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Deeltijd volgt altijd voltijd, dus dat komt goed.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-29",
+   "soort": "Lokzin",
+   "zin": "Ik wil een training timemanagement voor mijn team.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een training’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na die training anders zijn?",
+      "uitleg": "bij een middel vraag je naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Lopen deadlines vaak uit?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel dagdelen had je in gedachten?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Timemanagementtrainingen helpen meestal weinig.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Dat ze minder overwerken in de toetsperiode.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een trainer met ervaring in het onderwijs.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel overwerken ze nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Overwerk in de toetsperiode hoort erbij.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VZ-30",
+   "soort": "Lokzin",
+   "zin": "Kun je dat onlogische rooster van blok 3 nog eens bekijken?",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘onlogisch’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél logisch maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou opnieuw bekijken je opleveren?",
+      "uitleg": "verzoekvraag; mist het oordeel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke week vooral?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het rooster is volgens de regels gemaakt.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dat mijn hoorcollege vóór de werkgroep staat en niet erna.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het rooster voor jou werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan wissel ik die twee om.",
+      "uitleg": "oplossing; het oordeel blijft staan."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de volgorde?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten kunnen de stof ook vooraf lezen.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  }
+ ]
+}

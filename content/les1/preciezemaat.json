@@ -1,0 +1,1688 @@
+{
+ "set": "preciezemaat",
+ "titel": "Precieze maat",
+ "familie": "A",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-PM-01",
+   "soort": "Precieze maat",
+   "zin": "Ik wil het tentamen om half tien laten beginnen.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘om half tien’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er vóór half tien gebeuren?",
+      "uitleg": "een precieze tijd wijst meestal op een afhankelijkheid."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kom je met het openbaar vervoer?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang duurt het tentamen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Alle tentamens beginnen om negen uur.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik eerst de surveillanten instrueren en de opgaven uitdelen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat dat rustig gebeurt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik de start om half tien.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel surveillanten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan toch ook in een kwartier?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-02",
+   "soort": "Precieze maat",
+   "zin": "Ik heb het concept drie weken voor de start nodig.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘drie weken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in die drie weken gebeuren?",
+      "uitleg": "de maat verwijst naar wat er in die tijd moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je de docenten raadplegen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom niet twee weken?",
+      "uitleg": "waarom-vraag; lokt verantwoording uit."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Drie weken lukt niet met de aanlevering.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik de inzetgesprekken met de docenten voeren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat die gesprekken op tijd zijn?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan lever ik het concept drie weken vooraf.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel gesprekken zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die gesprekken kunnen ook na publicatie.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-03",
+   "soort": "Precieze maat",
+   "zin": "Ik wil tussen mijn twee colleges precies een uur pauze.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘precies een uur’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in dat uur gebeuren?",
+      "uitleg": "de maat verwijst naar wat er in die tijd moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je kunnen lunchen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dag?",
+      "uitleg": "uitvoering vóór afhankelijkheid."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een uur is een tussenuur; dat wil iedereen juist kwijt.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik in het lab de tweede opstelling klaarzetten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat die opstelling klaarstaat?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik tussen je colleges een uur vrij.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang duurt het klaarzetten?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan een student-assistent toch doen?",
+      "uitleg": "afschuiven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-04",
+   "soort": "Precieze maat",
+   "zin": "We willen de training binnen zes weken afronden.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘binnen zes weken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er over zes weken gebeurd zijn?",
+      "uitleg": "de termijn wijst op een moment waarop iets moet staan."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is er een deadline vanuit de directie?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel sessies past dat?",
+      "uitleg": "uitvoering vóór afhankelijkheid."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zes weken is te kort om iets te laten beklijven.",
+      "uitleg": "tegenspreken met eigen deskundigheid."
+     }
+    ]
+   },
+   "antwoord": "Dan start de nieuwe afdeling en moeten de mensen er klaar voor zijn.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jullie van af dat ze klaar zijn?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik zes wekelijkse sessies.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mensen gaan naar de nieuwe afdeling?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een start is nooit perfect, dat hoeft ook niet.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-05",
+   "soort": "Precieze maat",
+   "zin": "Kun je zaterdag om vijf uur thuis zijn?",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘om vijf uur’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er om vijf uur gebeuren?",
+      "uitleg": "een precieze tijd wijst op een afspraak erachter."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hebben we iets afgesproken?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vijf uur of half zes?",
+      "uitleg": "onderhandelen over de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik weet niet hoe lang de wedstrijd duurt.",
+      "uitleg": "eigen bezwaar vóór haar belang."
+     }
+    ]
+   },
+   "antwoord": "Dan komen je ouders eten en wil ik niet alles alleen klaarmaken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat het goed gaat?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan ben ik er om vijf uur.",
+      "uitleg": "toezegging; prima, maar het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat gaan we eten?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mijn ouders vinden het niet erg als het later wordt.",
+      "uitleg": "haar zorg wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-06",
+   "soort": "Precieze maat",
+   "zin": "Ik heb de gegevens uiterlijk donderdag twaalf uur nodig.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘donderdag twaalf uur’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er donderdagmiddag mee gebeuren?",
+      "uitleg": "de deadline wijst op wat er daarna moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is er een overleg op donderdag?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Mag het ook donderdag twee uur?",
+      "uitleg": "onderhandelen over de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Donderdag is mijn drukste dag.",
+      "uitleg": "eigen bezwaar vóór haar belang."
+     }
+    ]
+   },
+   "antwoord": "Dan moet ik het overzicht aan de examencommissie presenteren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af bij die presentatie?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik het woensdagavond al.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang is de presentatie?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De examencommissie leest het toch nauwelijks.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-07",
+   "soort": "Precieze maat",
+   "zin": "Ik wil twee dagen tussen de toets en de herkansing.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘twee dagen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in die twee dagen gebeuren?",
+      "uitleg": "de maat verwijst naar wat er in die tijd moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je feedback geven?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Twee werkdagen of kalenderdagen?",
+      "uitleg": "details van de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat past niet in de toetsweek.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik de toetsen nakijken en de studenten laten inzien.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat dat inzien lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik de herkansing op vrijdag.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel toetsen moet je nakijken?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Inzien kan ook na de herkansing.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-08",
+   "soort": "Precieze maat",
+   "zin": "Ik wil maximaal twintig studenten per werkgroep.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘maximaal twintig’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in een werkgroep kunnen wat bij meer studenten niet lukt?",
+      "uitleg": "het getal verwijst naar wat er in de groep moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Zijn de lokalen te klein?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ook voor de tweedejaars?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan hebben we meer docenturen nodig dan er zijn.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Iedere student moet één keer per les zijn werk kunnen presenteren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat dat lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik groepen van twintig.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang duurt een presentatie?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Presenteren kan ook in tweetallen.",
+      "uitleg": "alternatief dat zijn punt wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-09",
+   "soort": "Precieze maat",
+   "zin": "Ik zoek een huis dat ik binnen een maand kan betrekken.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘binnen een maand’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er over een maand geregeld zijn?",
+      "uitleg": "de termijn wijst op een gebeurtenis erachter."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Loopt je huurcontract af?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "In welke buurt?",
+      "uitleg": "inhoud vóór afhankelijkheid."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Binnen een maand vind je echt niets.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dan begin ik aan mijn nieuwe baan in Utrecht.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat het lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je een paar sites voor tijdelijke huur.",
+      "uitleg": "advies voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor baan is het?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt toch eerst een paar maanden pendelen?",
+      "uitleg": "zijn plan wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-10",
+   "soort": "Precieze maat",
+   "zin": "Ik wil het overzicht op A3-formaat.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘A3’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet je met dat overzicht op A3 kunnen?",
+      "uitleg": "de maat verwijst naar het gebruik."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je het ophangen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "In kleur?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "A3 past niet in de printer.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik het in het overleg op tafel leggen en samen aantekeningen maken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af in dat overleg?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan print ik er vijf op A3.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Met hoeveel mensen zit je in het overleg?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan toch ook op het scherm?",
+      "uitleg": "alternatief dat haar wens wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-11",
+   "soort": "Precieze maat",
+   "zin": "Ik wil de inleverdatum een week later zetten.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘een week later’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in die extra week gebeuren?",
+      "uitleg": "de maat verwijst naar wat er in die tijd moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Lopen de studenten achter?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dag in die week?",
+      "uitleg": "uitvoering vóór afhankelijkheid."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan schuift het hele nakijkschema op.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen ze de feedback van de tussentoets nog verwerken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat ze die feedback verwerken?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan verschuif ik de deadline in de studiegids.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten hebben feedback gekregen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die feedback hadden ze eerder moeten verwerken.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-12",
+   "soort": "Precieze maat",
+   "zin": "Ik wil maximaal twaalf deelnemers.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘maximaal twaalf’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in de groep kunnen wat bij meer deelnemers niet lukt?",
+      "uitleg": "het getal verwijst naar wat er in de groep moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je slechte ervaringen met grote groepen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "En minimaal?",
+      "uitleg": "details van de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met twaalf wordt het per persoon duurder.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Iedereen moet zijn eigen casus kunnen inbrengen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat dat lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan beperk ik de inschrijving tot twaalf.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel tijd per casus?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een paar casussen klassikaal bespreken werkt ook.",
+      "uitleg": "alternatief dat haar punt wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-13",
+   "soort": "Precieze maat",
+   "zin": "Laten we de verbouwing in twee weken afronden.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘in twee weken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er over twee weken klaar zijn?",
+      "uitleg": "de termijn wijst op een gebeurtenis erachter."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Komt er bezoek?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie gaat wat doen?",
+      "uitleg": "uitvoering vóór afhankelijkheid."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Twee weken is veel te krap.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen we de kerstboom in de nieuwe kamer zetten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat dat lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan neem ik een week vrij.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe groot moet de boom worden?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Hij kan toch ook in de oude kamer?",
+      "uitleg": "haar wens wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-14",
+   "soort": "Precieze maat",
+   "zin": "Ik wil dat de roosters om acht uur ’s ochtends worden gepubliceerd.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘om acht uur’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na acht uur met het rooster gebeuren?",
+      "uitleg": "een precieze tijd wijst op wat er daarna moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Zijn er klachten over publicatie ’s avonds?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Elke dag of alleen bij een nieuw blok?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik begin pas om negen uur.",
+      "uitleg": "eigen bezwaar vóór zijn belang."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen de secretariaten vragen beantwoorden zodra docenten binnenkomen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat dat lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik de publicatie automatisch op acht uur.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel vragen krijgen ze?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Docenten kunnen toch ook mailen?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-15",
+   "soort": "Precieze maat",
+   "zin": "Ik wil drie weken voor het tentamen de proeftoets geven.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘drie weken voor’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in die drie weken gebeuren?",
+      "uitleg": "de maat verwijst naar wat er in die tijd moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je studenten tijd geven om bij te werken?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dag?",
+      "uitleg": "uitvoering vóór afhankelijkheid."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Drie weken is te vroeg; dan is de stof nog niet behandeld.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik de onderwerpen waar ze slecht op scoren nog een keer behandelen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat die herhaling lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik de proeftoets in week 4.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke onderwerpen zijn dat meestal?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten zelf hun zwakke punten herhalen.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-16",
+   "soort": "Precieze maat",
+   "zin": "Ik wil elke maandag om negen uur een kwartier afstemmen.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘elke maandag om negen uur’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in dat kwartier gebeuren?",
+      "uitleg": "de maat verwijst naar wat er in die tijd moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Voel je je niet op de hoogte?",
+      "uitleg": "vermoeden over een gevoel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Fysiek of online?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Op maandagochtend heb ik al overleg.",
+      "uitleg": "eigen bezwaar vóór haar belang."
+     }
+    ]
+   },
+   "antwoord": "Dan weten we allebei welke wijzigingen die week spelen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat je dat weet?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik een terugkerende afspraak.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen zijn het meestal?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat staat toch ook in de gedeelde map?",
+      "uitleg": "haar wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-17",
+   "soort": "Precieze maat",
+   "zin": "Ik wil de offerte vóór vrijdag.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘vóór vrijdag’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er vrijdag met de offerte gebeuren?",
+      "uitleg": "de deadline wijst op wat er daarna gebeurt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is er een budgetoverleg?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vrijdagochtend of vrijdagmiddag?",
+      "uitleg": "details van de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het deze week erg druk.",
+      "uitleg": "eigen bezwaar vóór zijn belang."
+     }
+    ]
+   },
+   "antwoord": "Dan bespreekt de directie de begroting voor volgend jaar.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af in dat overleg?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik hem donderdag.",
+      "uitleg": "toezegging; je mist wat de offerte moet laten zien."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zitten er in de directie?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De begroting kan toch later worden aangepast?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-18",
+   "soort": "Precieze maat",
+   "zin": "Ik wil maximaal vier contacturen per dag.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘maximaal vier’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er naast die vier uur nog op een dag passen?",
+      "uitleg": "het getal verwijst naar wat er verder moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Word je moe van lange dagen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Elke dag van de week?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan krijg je je uren niet weggezet.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Ik begeleid ook stagiairs en daar heb ik de middagen voor nodig.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat die begeleiding lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je contacturen in de ochtend.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel stagiairs heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Stagebegeleiding kan ook ’s avonds.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-19",
+   "soort": "Precieze maat",
+   "zin": "Ik wil het boek binnen twee weken uit hebben.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘binnen twee weken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er over twee weken gebeuren?",
+      "uitleg": "de termijn wijst op een gebeurtenis erachter."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je een leesclub?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel bladzijden is het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Twee weken is veel te snel voor zo’n dik boek.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dan bespreken we het in mijn intervisiegroep.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af bij die bespreking?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan moet je elke avond een hoofdstuk lezen.",
+      "uitleg": "advies voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zitten er in die groep?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt toch ook een samenvatting lezen?",
+      "uitleg": "alternatief dat zijn plan wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-20",
+   "soort": "Precieze maat",
+   "zin": "Ik wil dat iedere docent minstens één dag zonder lessen heeft.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘minstens één dag’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er op die dag gebeuren?",
+      "uitleg": "de maat verwijst naar wat er op die dag moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hebben docenten last van werkdruk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Een vaste dag of wisselend?",
+      "uitleg": "uitvoering vóór afhankelijkheid."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat lukt niet met de fulltimers.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen ze nakijken en lessen voorbereiden zonder onderbrekingen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat dat lukt?",
+      "uitleg": "de vervolgvraag: zijn eigen belang."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik voor iedereen een lesvrije dag.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel uur nakijkwerk hebben ze?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Nakijken kan ook in de tussenuren.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-21",
+   "soort": "Precieze maat",
+   "zin": "Ik wil om tien uur in bed liggen.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘om tien uur’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er morgen gebeuren?",
+      "uitleg": "een vaste tijd wijst meestal op een afspraak die erachter zit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ben je moe?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ook in het weekend?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan missen we de film.",
+      "uitleg": "eigen bezwaar vóór haar belang."
+     }
+    ]
+   },
+   "antwoord": "Ik moet morgen om zes uur op voor de presentatie in Rotterdam.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af bij die presentatie?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik de wekker ook voor je.",
+      "uitleg": "hulp aanbieden; het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe laat moet je vertrekken?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je presenteert toch altijd goed?",
+      "uitleg": "geruststellen zonder te luisteren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-22",
+   "soort": "Precieze maat",
+   "zin": "Ik wil de cijfers binnen tien werkdagen publiceren.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘binnen tien werkdagen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na die tien werkdagen kunnen gebeuren?",
+      "uitleg": "de termijn wijst op wat er daarna moet lukken."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is dat een eis van de examencommissie?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Mag het ook vijftien zijn?",
+      "uitleg": "onderhandelen over de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Tien werkdagen is krap met zoveel tentamens.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen de studenten zich nog op tijd inschrijven voor de herkansing.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af dat dat lukt?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik je nakijkdagen direct na het tentamen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten herkansen meestal?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Inschrijven kan ook na de deadline met een verzoek.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-23",
+   "soort": "Lokzin",
+   "zin": "De toets duurt twee uur, dus ik heb de zaal van negen tot elf nodig.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: de maat is hier gewoon informatie",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dus van negen tot elf. Heb je er ook iets eerder in nodig?",
+      "uitleg": "samenvatten en vragen wat je nodig hebt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er in die twee uur gebeuren?",
+      "uitleg": "maatvraag bij gewone informatie."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom twee uur?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Twee uur is lang voor een toets.",
+      "uitleg": "ongevraagd oordeel."
+     }
+    ]
+   },
+   "antwoord": "Ja, om kwart voor negen, om de tafels klaar te zetten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan reserveer ik de zaal van kwart voor negen tot elf.",
+      "uitleg": "afronden en bevestigen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat hangt er voor jou van af?",
+      "uitleg": "belangvraag zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zou het ook in anderhalf uur kunnen?",
+      "uitleg": "onderhandelen zonder reden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kwartier vooraf is meestal niet nodig.",
+      "uitleg": "haar inschatting wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-24",
+   "soort": "Lokzin",
+   "zin": "Dit is al de vierde keer dat mijn rooster om negen uur ’s avonds wijzigt.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘al de vierde keer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "de herhaling weegt zwaarder dan het tijdstip."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er om negen uur ’s avonds gebeuren?",
+      "uitleg": "maatvraag; mist de herhaling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke wijzigingen waren het?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wijzigingen komen meestal van de opleiding zelf.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet meer durf te plannen op mijn rooster.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik ga uitzoeken waar die wijzigingen vandaan komen.",
+      "uitleg": "toezegging voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen waren het dit blok?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vier keer valt toch wel mee?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-25",
+   "soort": "Lokzin",
+   "zin": "Zelfs de studenten zeggen dat vier uur achter elkaar te veel is.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘zelfs de studenten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "‘zelfs’ zoekt steun; haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er in die vier uur gebeuren?",
+      "uitleg": "maatvraag; mist de versterker."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke studenten zeggen dat?",
+      "uitleg": "bewijs opvragen; kan als twijfel klinken."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten klagen altijd over lange dagen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Na het tweede uur zakt de aandacht weg en herhaal ik alles.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan splits ik het blok in tweeën.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten zitten erin?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met een pauze ertussen gaat het vast wel.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-26",
+   "soort": "Lokzin",
+   "zin": "Dit jaar moet het eindelijk lukken met de vierdaagse lesweek.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar moet het eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "‘eindelijk’ wijst op eerdere pogingen; vraag naar de maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er in die vier dagen gebeuren?",
+      "uitleg": "maatvraag; mist de lading."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dag wordt vrij?",
+      "uitleg": "uitvoering vóór maatstaf."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is al drie keer mislukt.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat docenten één dag hebben voor ontwikkeling zonder dat er iets uitvalt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een proefrooster met vier lesdagen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten willen dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ontwikkeling kan ook naast het lesgeven.",
+      "uitleg": "zijn doel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-27",
+   "soort": "Lokzin",
+   "zin": "Ik wil een overleg van een uur met alle mentoren.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een overleg’ (het uur is bijzaak)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na dat overleg anders zijn?",
+      "uitleg": "bij een middel vraag je naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er in dat uur gebeuren?",
+      "uitleg": "maatvraag; dicht bij, maar gaat over de inhoud, niet het resultaat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mentoren hebben daar geen tijd voor.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat alle mentoren hetzelfde vertellen over de nieuwe toetsregels.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik een uitnodiging voor volgende week.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat zijn de nieuwe regels?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mentoren kunnen de regels toch zelf lezen?",
+      "uitleg": "zijn voorstel wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-28",
+   "soort": "Lokzin",
+   "zin": "Het rooster moet vóór 1 juni klaar zijn.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘moet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het later wordt?",
+      "uitleg": "‘moet’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na 1 juni gebeuren?",
+      "uitleg": "maatvraag; dicht bij, maar mist de regel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heeft die datum bepaald?",
+      "uitleg": "gezag ter discussie."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "1 juni is niet haalbaar.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen de docenten hun vakantie niet op tijd aanvragen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan werk ik in het weekend door.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vakantie aanvragen kan ook later.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-29",
+   "soort": "Lokzin",
+   "zin": "Ik laat het je over twee weken weten.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘ik laat het je weten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je in die twee weken nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er in die twee weken gebeuren?",
+      "uitleg": "maatvraag; dicht bij, maar mist de twijfel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kan het niet eerder?",
+      "uitleg": "druk zetten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Over twee weken is de inschrijving gesloten.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of mijn team de extra uren aankan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een overzicht van de uren per docent.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel extra uren zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan je team vast wel aan.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-PM-30",
+   "soort": "Lokzin",
+   "zin": "Mijn team wil de vergaderingen terug naar één uur.",
+   "patroon": "Namens anderen",
+   "signaal": "Namens anderen: ‘mijn team wil’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor het team het belangrijkste?",
+      "uitleg": "eerst het belang van de groep waarvoor ze spreekt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er in dat uur gebeuren?",
+      "uitleg": "maatvraag; mist het namens-spreken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang duren ze nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met minder tijd komen we er niet doorheen.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat ze op tijd weg kunnen voor de kinderopvang.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En voor jou zelf?",
+      "uitleg": "de vervolgvraag bij namens anderen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik een harde eindtijd.",
+      "uitleg": "oplossing voordat haar eigen belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mensen moeten naar de opvang?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan moeten ze opvang regelen tot later.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  }
+ ]
+}

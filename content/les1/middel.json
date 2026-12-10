@@ -1,0 +1,1688 @@
+{
+ "set": "middel",
+ "titel": "Middel",
+ "familie": "A",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-MI-01",
+   "soort": "Middel",
+   "zin": "We hebben een nieuwe planningstool nodig.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een nieuwe planningstool’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een nieuwe tool anders zijn dan nu?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke tool had je in gedachten?",
+      "uitleg": "je praat verder over het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Loopt het huidige systeem vaak vast?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een nieuwe tool kost een jaar invoering, dat raad ik af.",
+      "uitleg": "advies voordat je het doel kent."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet meer drie lijstjes naast elkaar hoef bij te houden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een middel: maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik alles alvast in één Excelbestand.",
+      "uitleg": "oplossing voordat het resultaat helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke drie lijstjes zijn dat?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met wat discipline lukt het ook met het huidige systeem.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-02",
+   "soort": "Middel",
+   "zin": "Ik wil een eigen werkplek op de afdeling.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een eigen werkplek’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een eigen werkplek anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke plek zou je willen?",
+      "uitleg": "je praat verder over het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het in de flexruimte te druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We werken hier flexibel, dat is beleid.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dat ik mijn spullen niet elke dag hoef op te ruimen en weer te zoeken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het voor jou goed geregeld is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik een afsluitbaar kastje voor je aan.",
+      "uitleg": "oplossing; misschien goed, maar te vroeg."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat moet je zoal opruimen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat moet iedereen.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-03",
+   "soort": "Middel",
+   "zin": "Laten we een overleg plannen over de toetsweek.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een overleg’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na dat overleg anders zijn?",
+      "uitleg": "het resultaat bepaalt wie erbij moet en wat er op tafel komt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie moeten erbij zijn?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Gaat het om de herkansingen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We hebben al zoveel overleggen.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat we weten wie welke zalen regelt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan merk je dat het gelukt is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik meteen een uitnodiging.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de taakverdeling?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kun je ook gewoon mailen.",
+      "uitleg": "zijn voorstel wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-04",
+   "soort": "Middel",
+   "zin": "We zoeken een workshop over feedback geven.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een workshop’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na die workshop anders zijn in jullie team?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang mag de workshop duren?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wordt er nu te weinig feedback gegeven?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een losse workshop beklijft meestal niet.",
+      "uitleg": "oordeel voordat je het doel kent."
+     }
+    ]
+   },
+   "antwoord": "Dat leidinggevenden ook lastige punten durven te benoemen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat dat gelukt is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bouw ik er rollenspellen met lastige gesprekken in.",
+      "uitleg": "ontwerpen voordat de maatstaf bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke lastige punten blijven nu liggen?",
+      "uitleg": "goede inhoudsvraag, maar je klimt niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is een kwestie van karakter, dat leer je niet in een workshop.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-05",
+   "soort": "Middel",
+   "zin": "Ik wil een dashboard met de bezetting van alle lokalen.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een dashboard’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet je met zo’n dashboard kunnen zien of doen?",
+      "uitleg": "het doel bepaalt wat het dashboard moet tonen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "In welk programma?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Krijg je klachten over volle lokalen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De gegevens zijn daar niet goed genoeg voor.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat ik bij de directie kan onderbouwen dat we een lokaal tekortkomen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat die onderbouwing gelukt is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een grafiek met de piekuren.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel lokalen kom je tekort?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De directie wil toch geen extra lokalen.",
+      "uitleg": "zijn doel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-06",
+   "soort": "Middel",
+   "zin": "Ik wil een vaatwasser.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een vaatwasser’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een vaatwasser anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welk merk?",
+      "uitleg": "je praat verder over het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je de afwas zat?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die past niet in onze keuken.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat we ’s avonds niet meer ruziën over wie afwast.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het beter is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maken we een afwasschema.",
+      "uitleg": "alternatief voordat de maatstaf bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de ruzie?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We ruziën toch helemaal niet zo vaak?",
+      "uitleg": "haar ervaring ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-07",
+   "soort": "Middel",
+   "zin": "Ik wil een assistent voor de practica.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een assistent’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een assistent anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Een student-assistent of een collega?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zijn de groepen te groot?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar is geen budget voor.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat ik tijdens het practicum alle groepjes kan begeleiden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan merk je dat het gelukt is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan splitsen we de groep in tweeën.",
+      "uitleg": "alternatief voordat de maatstaf bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel groepjes zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten kunnen elkaar toch ook helpen?",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-08",
+   "soort": "Middel",
+   "zin": "Ik denk aan een handleiding voor het roosterverzoek.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een handleiding’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na die handleiding anders gaan?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe uitgebreid?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vullen docenten het formulier verkeerd in?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Niemand leest handleidingen.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet elke week dezelfde vragen beantwoord.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het gelukt is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een lijst met veelgestelde vragen.",
+      "uitleg": "oplossing; misschien goed, maar te vroeg."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke vragen krijg je het vaakst?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vragen beantwoorden hoort bij je werk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-09",
+   "soort": "Middel",
+   "zin": "Ik denk erover een personal trainer te nemen.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een personal trainer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een personal trainer anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat kost zoiets?",
+      "uitleg": "je praat verder over het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Lukt het alleen niet meer?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zonde van je geld, je kunt ook gewoon gaan hardlopen.",
+      "uitleg": "advies en oordeel."
+     }
+    ]
+   },
+   "antwoord": "Dat ik eindelijk volhoud en niet na drie weken stop.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het gelukt is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een trainer bij jou in de buurt.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom stop je meestal?",
+      "uitleg": "waarom-vraag; lokt verantwoording uit."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Volhouden is gewoon een kwestie van willen.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-10",
+   "soort": "Middel",
+   "zin": "Ik wil een heidag met het team.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een heidag’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na die heidag anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waar zou je heen willen?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is er spanning in het team?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een heidag kost een hele lesdag.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat we het eens zijn over hoe we de nieuwe curriculumweken invullen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat jullie het eens zijn?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik de heidag in de eerste week van blok 3.",
+      "uitleg": "uitvoering voordat de maatstaf bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waar zijn jullie het nu oneens over?",
+      "uitleg": "inhoud; nuttig, maar je klimt niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kun je toch ook in een teamvergadering bespreken?",
+      "uitleg": "zijn voorstel wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-11",
+   "soort": "Middel",
+   "zin": "Ik wil een digibord in lokaal 1.12.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een digibord’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een digibord anders zijn in je les?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is een groot scherm ook goed?",
+      "uitleg": "alternatief voordat het doel bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je interactieve oefeningen doen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die lokalen worden volgend jaar verbouwd.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat ik formules kan uitschrijven en tegelijk de slides kan tonen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het voor je werkt?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je in een lokaal waar al een digibord hangt.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je wilt schrijven en projecteren tegelijk?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een whiteboard naast de beamer werkt ook.",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-12",
+   "soort": "Middel",
+   "zin": "We willen een coachingstraject voor onze nieuwe teamleider.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een coachingstraject’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na dat traject anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel sessies dacht je?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Loopt het niet goed met haar?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Coaching werkt alleen als ze het zelf wil.",
+      "uitleg": "voorwaarde stellen voordat je het doel kent."
+     }
+    ]
+   },
+   "antwoord": "Dat ze zelfstandig lastige gesprekken met haar team voert.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zouden jullie merken dat dat lukt?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan richt ik het traject op gespreksvaardigheden.",
+      "uitleg": "ontwerpen voordat de maatstaf bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke gesprekken zijn lastig?",
+      "uitleg": "inhoud; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat leert ze vanzelf in de praktijk.",
+      "uitleg": "de vraag wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-13",
+   "soort": "Middel",
+   "zin": "Ik wil een extra werkcollege in week 5.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een extra werkcollege’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na dat extra werkcollege anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe laat?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Lopen studenten achter?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Week 5 zit al helemaal vol.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat studenten de opdracht van week 6 zelfstandig kunnen maken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat dat lukt?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een uur op donderdag.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat vinden ze lastig aan die opdracht?",
+      "uitleg": "inhoud; je klimt niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ze kunnen toch vragen stellen tijdens het spreekuur?",
+      "uitleg": "alternatief dat zijn wens wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-14",
+   "soort": "Middel",
+   "zin": "Laten we een kalender in de keuken hangen.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een kalender’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met die kalender anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Een papieren of een digitale?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vind je dat ik afspraken vergeet?",
+      "uitleg": "vermoeden dat als verwijt kan klinken."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We hebben toch allebei een agenda op onze telefoon?",
+      "uitleg": "haar voorstel wegzetten."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet meer verrast word door jouw avonddiensten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik mijn diensten voortaan in de gedeelde agenda.",
+      "uitleg": "oplossing voordat de maatstaf bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om mijn avonddiensten?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik zeg het toch altijd van tevoren?",
+      "uitleg": "verdedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-15",
+   "soort": "Middel",
+   "zin": "We hebben een nieuw formulier nodig voor lokaalaanvragen.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een nieuw formulier’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een nieuw formulier anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke velden wil je erin?",
+      "uitleg": "je praat verder over het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Komen er veel onvolledige aanvragen binnen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Formulieren aanpassen gaat via ICT en duurt maanden.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat ik in één keer zie hoeveel studenten er komen en welke apparatuur nodig is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het gelukt is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan voeg ik die twee velden toe.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak ontbreekt dat nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kun je toch gewoon even navragen?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-16",
+   "soort": "Middel",
+   "zin": "Ik wil een externe trainer voor ons team.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een externe trainer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een externe trainer anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je al iemand op het oog?",
+      "uitleg": "je praat verder over het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Lukt het intern niet?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik kan die training ook zelf wel geven.",
+      "uitleg": "eigen belang vóór het zijne."
+     }
+    ]
+   },
+   "antwoord": "Dat het team een buitenstaander serieuzer neemt dan mij.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het team het serieus neemt?",
+      "uitleg": "maakt zijn eigenlijke doel toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een trainer met gezag.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Nemen ze jou niet serieus?",
+      "uitleg": "vermoeden over een gevoelig punt."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat ligt dan aan het team.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-17",
+   "soort": "Middel",
+   "zin": "Ik wil een nieuwe laptop.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een nieuwe laptop’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een nieuwe laptop anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Mac of Windows?",
+      "uitleg": "je praat verder over het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is je oude te traag?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je laptop is pas drie jaar oud.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat ik foto’s kan bewerken zonder dat alles vastloopt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het goed genoeg is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan raad ik je deze met 32 GB aan.",
+      "uitleg": "advies voordat de maatstaf bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor foto’s bewerk je?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bewerken kan ook op je telefoon.",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-18",
+   "soort": "Middel",
+   "zin": "Ik wil een tutor voor de eerstejaars.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een tutor’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met een tutor anders zijn voor de eerstejaars?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Een ouderejaars of een docent?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vallen er veel uit?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mentoren doen dat al.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat ze in de eerste weken sneller hun weg vinden in het rooster en de systemen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat dat gelukt is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik in week 1 een rondleiding.",
+      "uitleg": "oplossing voordat de maatstaf bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waar lopen ze het meest op vast?",
+      "uitleg": "inhoud; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ze moeten het ook zelf leren uitzoeken.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-19",
+   "soort": "Middel",
+   "zin": "Ik wil een intervisiegroep starten.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een intervisiegroep’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na een paar bijeenkomsten anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Met hoeveel mensen?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Voel je je alleen in je functie?",
+      "uitleg": "vermoeden over een gevoel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Intervisie verzandt vaak in klagen.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Dat ik mijn aanpak kan toetsen bij collega’s met hetzelfde soort werk.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het je helpt?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik drie collega’s met een vergelijkbare functie.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke aanpak wil je toetsen?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt toch ook mij om advies vragen?",
+      "uitleg": "jezelf als alternatief aanbieden."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-20",
+   "soort": "Middel",
+   "zin": "We hebben een vaste vervangerspool nodig.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een vervangerspool’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met zo’n pool anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel mensen?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Valt er veel uit door ziekte?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar is geen formatie voor.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat lessen niet meer last minute uitvallen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het gelukt is?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een lijst met docenten die willen invallen.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak valt er nu iets uit?",
+      "uitleg": "maat; nuttig als nulmeting, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Uitval hoort erbij in het onderwijs.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-21",
+   "soort": "Middel",
+   "zin": "Ik wil een gedeelde map voor alle roosterverzoeken.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een gedeelde map’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met die map anders zijn?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "In Teams of op de schijf?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Raak je verzoeken kwijt?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mail werkt toch prima?",
+      "uitleg": "haar voorstel wegzetten."
+     }
+    ]
+   },
+   "antwoord": "Dat ik kan zien wat jij al hebt afgehandeld als je er niet bent.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik vandaag een map in Teams.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de overdracht?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt mij toch altijd bellen?",
+      "uitleg": "haar wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-22",
+   "soort": "Middel",
+   "zin": "Ik wil een cursus Excel.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘een cursus’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet je na die cursus kunnen?",
+      "uitleg": "vraagt naar het resultaat achter het middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Online of klassikaal?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Loop je vast met de cijferlijsten?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Excel leer je het best door het te doen.",
+      "uitleg": "advies."
+     }
+    ]
+   },
+   "antwoord": "Dat ik zelf de cijfers van mijn groepen kan analyseren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat dat lukt?",
+      "uitleg": "maakt het resultaat toetsbaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je een link naar een goede cursus.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke analyses wil je maken?",
+      "uitleg": "inhoud; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan de examencommissie toch voor je doen?",
+      "uitleg": "afschuiven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-23",
+   "soort": "Lokzin",
+   "zin": "Is er morgen een beamer in lokaal 2.03?",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een feitelijke vraag over een middel",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Welk uur heb je hem nodig?",
+      "uitleg": "vraag wat je nodig hebt om te antwoorden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er met een beamer anders zijn?",
+      "uitleg": "middelvraag bij een feitelijke vraag; buiten proportie."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom heb je een beamer nodig?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Kijk even in het lokaal.",
+      "uitleg": "afwimpelen."
+     }
+    ]
+   },
+   "antwoord": "Het eerste en tweede uur.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Ik check het en laat het je vanmiddag weten.",
+      "uitleg": "afronden met een toezegging."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waaraan merk je dat het gelukt is?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat ga je laten zien?",
+      "uitleg": "onnodige vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat had je bij de aanvraag moeten aangeven.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-24",
+   "soort": "Lokzin",
+   "zin": "Een overleg op locatie werkt beter dan via Teams.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘beter dan’ (‘een overleg’ is hier niet het punt)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er op locatie wat via Teams niet werkt?",
+      "uitleg": "de vergelijking bevat het criterium."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na dat overleg anders zijn?",
+      "uitleg": "middelvraag; mist de voorkeur."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je slechte ervaringen met Teams?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Teams scheelt iedereen reistijd.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   },
+   "antwoord": "Dat je ziet wie het ergens niet mee eens is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plannen we het overleg op locatie.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om lichaamstaal?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mensen zeggen het toch wel als ze het oneens zijn?",
+      "uitleg": "zijn ervaring ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-25",
+   "soort": "Lokzin",
+   "zin": "Sinds de nieuwe tool zie ik mijn rooster pas op het laatste moment.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘sinds’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘sinds’ wijst op een verandering die iets heeft weggenomen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er met de tool anders?",
+      "uitleg": "middelvraag; mist de verandering."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke tool bedoel je?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De tool is juist sneller.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Vroeger kreeg ik een mail, nu moet ik zelf inloggen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je meldingen aan.",
+      "uitleg": "oplossing; misschien goed, maar te vroeg."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak log je in?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Inloggen kost toch maar een minuut?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-26",
+   "soort": "Lokzin",
+   "zin": "Die training van vorig jaar had geen nut.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘geen nut’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een training voor jou wél bruikbaar maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moest er na die training anders zijn?",
+      "uitleg": "middelvraag; dicht bij, maar mist het oordeel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke training was dat?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De evaluaties waren anders positief.",
+      "uitleg": "tegenspreken met bewijs."
+     }
+    ]
+   },
+   "antwoord": "Dat ik het de week erna in mijn eigen les kan gebruiken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat een training werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een praktijkgerichte training.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het was te theoretisch?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je moet het ook zelf toepassen.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-27",
+   "soort": "Lokzin",
+   "zin": "Er moet een tweede beamer in de collegezaal, anders kan het niet.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘er moet’, ‘anders kan het niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het met één beamer moet?",
+      "uitleg": "‘moet’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er met een tweede beamer anders zijn?",
+      "uitleg": "middelvraag; mist de regel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heeft dat bepaald?",
+      "uitleg": "gezag ter discussie; wekt weerstand."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zit niet in het budget.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen de mensen achterin de formules niet lezen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik de groep in een kleinere zaal.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel rijen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ze kunnen de slides toch op hun laptop openen?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-28",
+   "soort": "Lokzin",
+   "zin": "Het team wil een eigen koffieruimte.",
+   "patroon": "Namens anderen",
+   "signaal": "Namens anderen: ‘het team wil’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor het team het belangrijkste?",
+      "uitleg": "eerst het belang van de groep waarvoor hij spreekt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er met die ruimte anders zijn?",
+      "uitleg": "middelvraag; mist het namens-spreken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heeft dat bedacht?",
+      "uitleg": "zoekt de schuldige."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er is al een kantine.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat ze even kunnen bijpraten zonder studenten om zich heen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En voor jou zelf?",
+      "uitleg": "de vervolgvraag bij namens anderen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik facilitair naar een vrije ruimte.",
+      "uitleg": "oplossing voordat zijn eigen belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak willen ze bijpraten?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan toch ook in de teamkamer?",
+      "uitleg": "alternatief dat de vraag wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-29",
+   "soort": "Lokzin",
+   "zin": "Ik kom terug op die nieuwe tool.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘ik kom erop terug’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er met de tool anders zijn?",
+      "uitleg": "middelvraag; mist het uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer hoor ik het?",
+      "uitleg": "planning; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Als je wacht, mis je de korting.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of het team er tijd voor heeft in de toetsperiode.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stellen we de invoering uit tot na de toetsweek.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel tijd kost de invoering?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zo veel tijd kost het echt niet.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-MI-30",
+   "soort": "Lokzin",
+   "zin": "Ik zoek iets met teambuilding.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets met’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "het gevoelde probleem heeft nog geen naam; vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke activiteit had je in gedachten?",
+      "uitleg": "inhoud vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is er onrust in het team?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Teambuilding is vaak geld weggooien.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Dat het nieuwe team elkaar beter leert kennen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik een escaperoom voor.",
+      "uitleg": "oplossing voordat de maatstaf bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe groot is het team?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat gaat vanzelf als ze samenwerken.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1688 @@
+{
+ "set": "vageaanduiding",
+ "titel": "Vage aanduiding",
+ "familie": "E",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-VG-01",
+   "soort": "Vage aanduiding",
+   "zin": "Ik wil iets met teamontwikkeling doen.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets met’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn in je team?",
+      "uitleg": "het probleem heeft nog geen naam; vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Bedoel je een training?",
+      "uitleg": "vermoeden; vult het middel in."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat versta je onder teamontwikkeling?",
+      "uitleg": "preciseren; nuttig, maar je blijft bij het woord."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar is dit jaar geen budget voor.",
+      "uitleg": "afwijzen voordat het doel bekend is."
+     }
+    ]
+   },
+   "antwoord": "Dat mensen elkaar om hulp vragen in plaats van alles alleen te doen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik een teamdag.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie doet alles alleen?",
+      "uitleg": "personen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Om hulp vragen leer je niet op een teamdag.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-02",
+   "soort": "Vage aanduiding",
+   "zin": "Er moet zoiets als een overzicht komen van alle toetsen.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘zoiets als’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er anders zijn als dat overzicht er is?",
+      "uitleg": "het probleem heeft nog geen naam; vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "In Excel?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Mis je toetsen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat staat toch in het toetsprogramma?",
+      "uitleg": "afdoen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik zie wanneer mijn studenten al drie toetsen in één week hebben.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een overzicht per week.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak gebeurt dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten zelf plannen.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-03",
+   "soort": "Vage aanduiding",
+   "zin": "We zoeken een soort coaching voor ons managementteam.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘een soort’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn in het managementteam?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Individueel of als team?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Lopen er conflicten?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Coaching werkt alleen bij gemotiveerde mensen.",
+      "uitleg": "voorwaarde stellen voordat je het doel kent."
+     }
+    ]
+   },
+   "antwoord": "Dat ze besluiten nemen en die ook samen uitdragen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik een teamcoachingstraject voor.",
+      "uitleg": "verkopen voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke besluiten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is een kwestie van leiderschap.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-04",
+   "soort": "Vage aanduiding",
+   "zin": "Ik wil iets anders met mijn leven.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets anders’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten zijn?",
+      "uitleg": "vraag naar het gewenste resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je een andere baan?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat bedoel je met iets anders?",
+      "uitleg": "preciseren; kan als druk voelen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je hebt toch een goed leven?",
+      "uitleg": "haar gevoel wegzetten."
+     }
+    ]
+   },
+   "antwoord": "Dat ik ’s avonds het gevoel heb dat ik iets heb gemaakt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe zou je merken dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan moet je een cursus houtbewerking doen.",
+      "uitleg": "advies voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat heb je vandaag gemaakt?",
+      "uitleg": "je blijft bij het nu."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat gevoel heeft niemand elke dag.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-05",
+   "soort": "Vage aanduiding",
+   "zin": "Er is iets met de bezetting van de practicumlokalen.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets met’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er anders moeten zijn?",
+      "uitleg": "het probleem heeft nog geen naam; vraag naar het gewenste resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welk lokaal?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zijn ze dubbel geboekt?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De bezetting klopt volgens het systeem.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat er niet meer twee groepen tegelijk voor dezelfde opstelling staan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan controleer ik de boekingen.",
+      "uitleg": "actie voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak gebeurt dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan delen ze de opstelling maar.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-06",
+   "soort": "Vage aanduiding",
+   "zin": "Ik zoek een soort systeem voor de verdeling van de open dagen.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘een soort’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met zo’n systeem anders zijn?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Een rooster of een loting?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is er gedoe over?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vrijwilligers zoeken werkt ook prima.",
+      "uitleg": "haar vraag wegzetten."
+     }
+    ]
+   },
+   "antwoord": "Dat iedereen ver vooruit weet wanneer hij aan de beurt is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een toerbeurtrooster.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel open dagen zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mensen vergeten het toch.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-07",
+   "soort": "Vage aanduiding",
+   "zin": "Ik wil iets doen aan de motivatie van mijn tweedejaars.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets doen aan’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn bij die groep?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Zijn ze ongemotiveerd?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat bedoel je met motivatie?",
+      "uitleg": "preciseren; je blijft bij het woord."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Motivatie is hun eigen verantwoordelijkheid.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   },
+   "antwoord": "Dat ze voorbereid naar de werkgroep komen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik de voorbereiding verplicht.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel komen er nu voorbereid?",
+      "uitleg": "maat; nuttig als nulmeting, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Tweedejaars zijn altijd zo.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-08",
+   "soort": "Vage aanduiding",
+   "zin": "Ik moet iets met mijn conditie.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets met’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er anders moeten zijn?",
+      "uitleg": "vraag naar het gewenste resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ga je sporten?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je snel buiten adem?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je ziet er toch prima uit?",
+      "uitleg": "zijn wens wegzetten."
+     }
+    ]
+   },
+   "antwoord": "Dat ik met mijn neefjes kan voetballen zonder na tien minuten op te geven.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een schema voor je.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe oud zijn je neefjes?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Tien minuten is toch prima?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-09",
+   "soort": "Vage aanduiding",
+   "zin": "We willen iets met feedbackcultuur.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets met’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn in jullie organisatie?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Een training of een traject?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wordt er nu te weinig feedback gegeven?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een cultuur verander je niet met een training.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat medewerkers elkaar aanspreken zonder dat het meteen persoonlijk wordt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een training feedback geven.",
+      "uitleg": "verkopen voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer wordt het persoonlijk?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zit in mensen of niet.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-10",
+   "soort": "Vage aanduiding",
+   "zin": "Er moet een soort regel komen voor last-minutewijzigingen.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘een soort regel’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met zo’n regel anders zijn?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat voor regel?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Krijg je te veel wijzigingen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Regels werken averechts.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet meer op vrijdagmiddag voor maandag hoef te schuiven.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik een deadline op woensdag in.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen krijg je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Last-minutewerk hoort bij roosteren.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-11",
+   "soort": "Vage aanduiding",
+   "zin": "Ik voel dat er iets niet klopt in mijn groep.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je anders willen zien in je groep?",
+      "uitleg": "het gevoel heeft nog geen naam; vraag naar het gewenste resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wordt er gepest?",
+      "uitleg": "vermoeden met zware lading."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat klopt er niet?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat verbeeld je je misschien.",
+      "uitleg": "zijn waarneming ontkennen."
+     }
+    ]
+   },
+   "antwoord": "Dat de stille studenten weer meedoen in de discussie.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan moet je met kleinere groepjes werken.",
+      "uitleg": "advies voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel stille studenten zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Stille studenten zijn er altijd.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-12",
+   "soort": "Vage aanduiding",
+   "zin": "Ik wil iets aan de tuin doen.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets aan’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je een nieuwe schutting?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk deel van de tuin?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De tuin is toch prima?",
+      "uitleg": "haar wens wegzetten."
+     }
+    ]
+   },
+   "antwoord": "Dat we ’s zomers in de schaduw kunnen zitten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kopen we een parasol.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel zon heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Binnen is het ook koel.",
+      "uitleg": "haar wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-13",
+   "soort": "Vage aanduiding",
+   "zin": "We hebben zoiets als een kwartiermaker nodig.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘zoiets als’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Voor hoeveel uur?",
+      "uitleg": "maat vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Aan wie dacht je?",
+      "uitleg": "personen vóór doel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar is geen formatie voor.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat de nieuwe minor in september draait, met een rooster, docenten en lokalen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan schrijf ik een vacature.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten heb je nodig?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan de opleidingsmanager toch doen?",
+      "uitleg": "afschuiven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-14",
+   "soort": "Vage aanduiding",
+   "zin": "Er is gedoe rond de toetsweek.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘gedoe rond’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er anders moeten zijn?",
+      "uitleg": "het probleem heeft nog geen naam; vraag naar het gewenste resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat voor gedoe?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Met wie?",
+      "uitleg": "personen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Gedoe is er altijd in de toetsweek.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat surveillanten weten in welke zaal ze staan zonder dat ik iedereen hoef te bellen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een zaalindeling per surveillant.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel surveillanten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bellen is toch zo gebeurd?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-15",
+   "soort": "Vage aanduiding",
+   "zin": "We zoeken een soort opfriscursus voor de senioren.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘een soort’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn bij de senioren?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang mag het duren?",
+      "uitleg": "maat vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zijn ze vastgeroest?",
+      "uitleg": "vermoeden met een oordeel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Senioren willen meestal geen cursus.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ze de nieuwe collega’s goed kunnen inwerken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een cursus over inwerken.",
+      "uitleg": "verkopen voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel nieuwe collega’s zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Inwerken gaat toch vanzelf?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-16",
+   "soort": "Vage aanduiding",
+   "zin": "Ik wil iets meer ruimte in mijn week.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets meer ruimte’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er met die ruimte anders zijn?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel uur?",
+      "uitleg": "maat vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je het te druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen heeft het druk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat ik op donderdag een blok heb om mijn lessen voor te bereiden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan haal ik je donderdagmiddag leeg.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel voorbereiding heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Voorbereiden kan ook thuis.",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-17",
+   "soort": "Vage aanduiding",
+   "zin": "Er moet iets gebeuren met de communicatie naar studenten.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets gebeuren met’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat voor communicatie?",
+      "uitleg": "je blijft bij het onderwerp."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Klagen ze?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten lezen toch niets.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Dat studenten roosterwijzigingen zien voordat ze voor een lege zaal staan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik pushberichten.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak gebeurt dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten zelf het rooster checken.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-18",
+   "soort": "Vage aanduiding",
+   "zin": "Ik wil iets creatiefs gaan doen.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets creatiefs’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten zijn?",
+      "uitleg": "vraag naar het gewenste resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Schilderen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat bedoel je met creatief?",
+      "uitleg": "preciseren; je blijft bij het woord."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar heb je toch geen tijd voor?",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik ergens mee bezig ben waarbij ik mijn werk vergeet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een cursus voor je.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat doe je nu in je vrije tijd?",
+      "uitleg": "je blijft bij het nu."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan ook met een serie kijken.",
+      "uitleg": "zijn wens verkleinen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-19",
+   "soort": "Vage aanduiding",
+   "zin": "Ik zoek iets om het verzuim in mijn team te verlagen.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets om’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn in je team?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe hoog is het verzuim?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is er een duidelijke oorzaak?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is een taak van HR.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat mensen zich eerder bij mij melden als het niet goed gaat.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik maandelijkse gesprekken voor.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer melden ze zich nu?",
+      "uitleg": "je blijft bij het nu."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat moeten ze zelf doen.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-20",
+   "soort": "Vage aanduiding",
+   "zin": "Er is iets met mijn rooster op donderdag.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets met’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er op donderdag anders moeten zijn?",
+      "uitleg": "vraag naar het gewenste resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welk uur?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Staat er iets dubbel?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het rooster klopt volgens het systeem.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet in een halfuur van Enschede naar Deventer hoef.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je donderdag op één locatie.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang is de reis?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met de trein gaat het net.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-21",
+   "soort": "Vage aanduiding",
+   "zin": "We willen zoiets als een kick-off voor het nieuwe jaar.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘zoiets als’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Met hoeveel mensen?",
+      "uitleg": "maat vóór doel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Een feestelijke of een inhoudelijke?",
+      "uitleg": "vorm vóór doel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Kick-offs worden snel vergeten.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat iedereen weet wat de drie doelen voor dit jaar zijn.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een programma rond die doelen.",
+      "uitleg": "ontwerpen voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat zijn die doelen?",
+      "uitleg": "inhoud; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De doelen staan toch in het jaarplan?",
+      "uitleg": "afdoen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-22",
+   "soort": "Vage aanduiding",
+   "zin": "Ik wil iets meer rust in huis.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘iets meer rust’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er anders moeten zijn?",
+      "uitleg": "vraag naar het gewenste resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Bedoel je minder bezoek?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat bedoel je met rust?",
+      "uitleg": "preciseren; je blijft bij het woord."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is toch rustig?",
+      "uitleg": "haar ervaring ontkennen."
+     }
+    ]
+   },
+   "antwoord": "Dat de tafel niet vol ligt met jouw werkspullen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan ruim ik mijn spullen op.",
+      "uitleg": "oplossing voor één keer."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke spullen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die spullen heb ik nodig.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-23",
+   "soort": "Lokzin",
+   "zin": "Is er iets veranderd aan mijn rooster?",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een feitelijke vraag (‘iets’ is hier gewoon een vraagwoord)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Ja, je werkgroep op dinsdag is naar 2.03 verhuisd. Verder niets.",
+      "uitleg": "gewoon antwoorden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag bij een vage aanduiding; hier wil hij een feit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom vraag je dat?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Kijk even in de app.",
+      "uitleg": "afwimpelen."
+     }
+    ]
+   },
+   "antwoord": "O, fijn dat ik het weet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Ik stuur je het nieuwe overzicht nog even.",
+      "uitleg": "afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vind je 2.03 een goed lokaal?",
+      "uitleg": "onnodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wijzigingen staan altijd in de app.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-24",
+   "soort": "Lokzin",
+   "zin": "Ik doe het een of andere keer wel.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘een of andere keer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag bij een vage aanduiding; mist het uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer dan?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het moet echt deze week.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of het wel zin heeft zolang het nieuwe systeem er nog niet is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan wachten we op het nieuwe systeem.",
+      "uitleg": "meegaan zonder de voorwaarden te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer komt dat systeem?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat systeem komt er misschien nooit.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-25",
+   "soort": "Lokzin",
+   "zin": "Het is een soort chaos op het roosterbureau.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘chaos’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél overzichtelijk maken?",
+      "uitleg": "het oordeel verbergt een maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag bij een vage aanduiding; dicht bij, maar mist het oordeel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor chaos?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wij werken heel gestructureerd.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als ik één persoon heb bij wie ik met mijn vragen terechtkan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan word ik je vaste aanspreekpunt.",
+      "uitleg": "toezegging voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mensen heb je gesproken?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen op het bureau kan helpen.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-26",
+   "soort": "Lokzin",
+   "zin": "Ik stop met dat soort klussen.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik stop’ (‘dat soort’ is hier niet vaag bedoeld)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Helder. Hoe ben je daartoe gekomen?",
+      "uitleg": "een besluit; eerst erkennen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag bij een vage aanduiding; mist het besluit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke klussen bedoel je?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iemand moet ze doen.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Ik doe alle klusjes die niemand wil, en mijn eigen werk blijft liggen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als ik er iemand naast zet, doe je het dan nog?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel klusjes zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat hoort erbij als je goed bent.",
+      "uitleg": "ompraten met een compliment."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-27",
+   "soort": "Lokzin",
+   "zin": "Echt iedereen heeft wel iets aan te merken op het rooster.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘echt iedereen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "‘iedereen’ zoekt steun; haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag bij een vage aanduiding; mist de versterker."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat merken ze op?",
+      "uitleg": "je blijft bij de anderen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Klagen is een sport.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Ik moet bij elke wijziging drie collega’s tegelijk tevreden houden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan neem ik die afstemming over.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke collega’s?",
+      "uitleg": "personen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt niet iedereen tevreden houden.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-28",
+   "soort": "Lokzin",
+   "zin": "Ik heb zo’n twee uur nodig voor de toets; iets meer mag ook.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een benadering met een getal",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan reserveer ik de zaal voor tweeënhalf uur. Is dat genoeg?",
+      "uitleg": "doen en controleren."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag bij een vage aanduiding; de maat is al gegeven."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom twee uur?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Precieze tijden zijn makkelijker.",
+      "uitleg": "belerend."
+     }
+    ]
+   },
+   "antwoord": "Ja, dat is prima.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan staat het zo genoteerd.",
+      "uitleg": "afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Weet je het zeker?",
+      "uitleg": "onnodige twijfel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Volgende keer graag een precieze tijd.",
+      "uitleg": "belerend."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-29",
+   "soort": "Lokzin",
+   "zin": "Dat soort wijzigingen mag niet meer na woensdag.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet mogen: ‘mag niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als ze toch na woensdag komen?",
+      "uitleg": "een regel; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag bij een vage aanduiding; mist de regel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heeft dat besloten?",
+      "uitleg": "gezag ter discussie."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat gaat niet altijd lukken.",
+      "uitleg": "bezwaar."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik het rooster voor de volgende week niet meer controleren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten en mogen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan weiger ik voortaan wijzigingen na woensdag.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen komen er na woensdag?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Controleren kan ook in het weekend.",
+      "uitleg": "haar grens negeren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VG-30",
+   "soort": "Lokzin",
+   "zin": "Ik zeg het maar gewoon: er is iets wat me dwarszit.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik zeg het maar gewoon’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "de aankondiger vraagt eerst ruimte."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er na afloop anders zijn?",
+      "uitleg": "vraag bij een vage aanduiding; te vroeg, ze moet het eerst kunnen zeggen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb ik iets verkeerd gedaan?",
+      "uitleg": "jezelf centraal zetten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Laten we het eerst over het rooster hebben.",
+      "uitleg": "haar wegzetten."
+     }
+    ]
+   },
+   "antwoord": "Ik hoor steeds pas na mijn collega’s wat er besloten is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je voortaan in de cc.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke besluiten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je hoort het toch uiteindelijk wel?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -113,3 +113,5 @@ label { display: block; margin-bottom: 12px; color: var(--zacht); font-size: 14p
 #toast.zichtbaar { opacity: 1; transform: translate(-50%, 0); }
 .installeer { margin-top: 24px; }
 .installeer button { width: 100%; margin-top: 4px; }
+.setkaart { padding: 6px 8px; margin-bottom: 8px; }
+.rij.kaal { border: none; background: transparent; }

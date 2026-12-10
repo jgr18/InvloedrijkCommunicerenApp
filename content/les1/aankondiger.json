@@ -1,0 +1,1688 @@
+{
+ "set": "aankondiger",
+ "titel": "Aankondiger",
+ "familie": "C",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-AK-01",
+   "soort": "Aankondiger",
+   "zin": "Eerlijk gezegd ben ik niet blij met hoe het rooster tot stand komt.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘eerlijk gezegd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "geeft ruimte voor wat moeite kost om te zeggen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er mis met het rooster?",
+      "uitleg": "gaat naar de inhoud zonder eerst ruimte te geven."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Gaat het om de inspraak?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We volgen gewoon de procedure.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Ik word nooit gevraagd wat voor mijn vak werkt; ik krijg alleen het resultaat.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je voortaan het concept ter inzage.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om inspraak?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen kan zijn wensen toch doorgeven?",
+      "uitleg": "zijn ervaring wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-02",
+   "soort": "Aankondiger",
+   "zin": "Ik zeg het maar gewoon: ik heb er geen vertrouwen in dat dit lukt.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik zeg het maar gewoon’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Goed dat je het benoemt. Waar zit je twijfel?",
+      "uitleg": "geeft ruimte en vraagt waar het wringt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag; lokt verdediging uit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je slechte ervaringen met zulke projecten?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is goed doorgerekend; het komt echt goed.",
+      "uitleg": "geruststellen zonder te luisteren."
+     }
+    ]
+   },
+   "antwoord": "We hebben het drie keer eerder geprobeerd, en steeds liep het vast op de aanlevering.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een strakke deadline voor de aanlevering.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer was dat?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Deze keer is het echt anders.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-03",
+   "soort": "Aankondiger",
+   "zin": "Om eerlijk te zijn voel ik me een beetje overvallen door deze taak.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘om eerlijk te zijn’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "geeft ruimte voor wat moeite kost om te zeggen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat bedoel je met overvallen?",
+      "uitleg": "preciseren zonder eerst ruimte te geven."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je het te druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is toch maar een kleine taak?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Ik hoorde het via de mail, terwijl niemand het met me had besproken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bespreek ik het nu alsnog met je.",
+      "uitleg": "goed gebaar, maar je weet nog niet wat ze nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie stuurde die mail?",
+      "uitleg": "personen zoeken."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zo gaat dat hier nu eenmaal.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-04",
+   "soort": "Aankondiger",
+   "zin": "Eerlijk gezegd twijfel ik of jouw aanpak bij ons past.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘eerlijk gezegd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar zit de twijfel?",
+      "uitleg": "geeft ruimte en vraagt waar het wringt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat past er niet?",
+      "uitleg": "dicht bij, maar zonder erkenning klinkt het als verweer."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je met andere trainers gesproken?",
+      "uitleg": "vermoeden over de concurrentie."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mijn aanpak werkt in elke organisatie.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Onze mensen zijn technici; ik ben bang dat het te zweverig wordt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik het programma concreter.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat bedoel je met zweverig?",
+      "uitleg": "preciseren; nuttig, maar je klimt niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Technici hebben juist veel aan communicatietraining.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-05",
+   "soort": "Aankondiger",
+   "zin": "Ik zeg het maar gewoon: ik voel me niet gehoord.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik zeg het maar gewoon’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar merk je dat?",
+      "uitleg": "geeft ruimte en vraagt waar het wringt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer dan?",
+      "uitleg": "klinkt als bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Gaat het om gisteren?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik luister toch altijd naar je?",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als ik iets vertel, pak je meteen je telefoon.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan leg ik mijn telefoon weg als je praat.",
+      "uitleg": "oplossing; prima, maar het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak gebeurt dat?",
+      "uitleg": "maat; klinkt als verdediging."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik kan toch tegelijk luisteren?",
+      "uitleg": "haar ervaring ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-06",
+   "soort": "Aankondiger",
+   "zin": "Om eerlijk te zijn begrijp ik niet waarom mijn vak naar de avond is verplaatst.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘om eerlijk te zijn’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het voor je?",
+      "uitleg": "geeft ruimte voordat je uitlegt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je dat ik het uitleg?",
+      "uitleg": "springt naar uitleg."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kun je ’s avonds niet?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is besloten door de opleiding.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Niemand heeft het me verteld; ik zag het toevallig in het systeem.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je de reden per mail.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer zag je het?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wijzigingen staan altijd in het systeem.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-07",
+   "soort": "Aankondiger",
+   "zin": "Eerlijk gezegd snap ik niet waarom dit bij mij terechtkomt.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘eerlijk gezegd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Goed dat je het zegt. Waar wringt het?",
+      "uitleg": "geeft ruimte voor de kritiek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat komt er bij jou terecht?",
+      "uitleg": "inhoud zonder ruimte."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je het te druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is besloten door de directie.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Ik heb al drie taken overgenomen zonder dat er iets af ging.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kijk ik wat ik van je kan overnemen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke taken zijn dat?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zo is het besluit nu eenmaal.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-08",
+   "soort": "Aankondiger",
+   "zin": "Ik wil niet zeuren, maar de werkverdeling is scheef.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik wil niet zeuren, maar’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Je zeurt niet; fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "neemt de verontschuldiging weg en geeft ruimte."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat bedoel je met scheef?",
+      "uitleg": "preciseren zonder ruimte."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Doe jij meer dan de anderen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen heeft het druk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Ik krijg alle spoedwijzigingen omdat ik als enige op vrijdag werk.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan verdelen we de vrijdagen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel spoedwijzigingen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vrijdag is meestal toch rustig?",
+      "uitleg": "haar ervaring ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-09",
+   "soort": "Aankondiger",
+   "zin": "Eerlijk gezegd vond ik het niet leuk dat je niet op mijn verjaardag kwam.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘eerlijk gezegd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Wat zat je het meest dwars?",
+      "uitleg": "geeft ruimte en vraagt waar het wringt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Was het een groot feest?",
+      "uitleg": "gaat langs het punt heen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je boos?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik had je toch een appje gestuurd?",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Ik hoorde pas achteraf dat je niet kwam, en daardoor voelde ik me niet belangrijk.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Sorry, volgend jaar kom ik zeker.",
+      "uitleg": "belofte; je weet nog niet wat hij nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om het appje?",
+      "uitleg": "mist de kern."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je hebt toch genoeg andere vrienden?",
+      "uitleg": "zijn gevoel wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-10",
+   "soort": "Aankondiger",
+   "zin": "Ik zeg het maar gewoon: de toetsweek is slecht georganiseerd.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik zeg het maar gewoon’ (met een oordeel erachter)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "eerst ruimte voor de kritiek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "goede vraag bij een oordeel, maar zonder de ruimte die de aankondiger vraagt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat is er slecht aan?",
+      "uitleg": "gaat de discussie aan."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We hebben het met veel moeite georganiseerd.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Ik moest zelf surveillanten zoeken omdat er niemand was ingeroosterd.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan rooster ik volgende keer de surveillanten in.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel surveillanten had je nodig?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat was een uitzondering.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-11",
+   "soort": "Aankondiger",
+   "zin": "Om eerlijk te zijn hadden we meer verwacht van de eerste sessie.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘om eerlijk te zijn’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "geeft ruimte voor de kritiek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat hadden jullie verwacht?",
+      "uitleg": "goede vraag, maar zonder erkenning klinkt het als verweer."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waren de deelnemers ontevreden?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De eerste sessie is altijd een kennismaking.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Er was veel theorie, en mijn mensen wilden meteen oefenen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jullie anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik de volgende sessie praktischer.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel theorie was het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zonder theorie oefen je in het luchtledige.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-12",
+   "soort": "Aankondiger",
+   "zin": "Ik moet even iets kwijt over de vakantieplannen.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik moet even iets kwijt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Vertel, waar wringt het?",
+      "uitleg": "geeft ruimte voor wat moeite kost."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je niet meer naar Italië?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het te duur?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is al geboekt.",
+      "uitleg": "afsluiten."
+     }
+    ]
+   },
+   "antwoord": "Ik heb het gevoel dat jij alles hebt besloten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan mag jij de volgende vakantie kiezen.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat had je anders gewild?",
+      "uitleg": "dicht bij, maar gaat naar de bestemming, niet naar het proces."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je had toch ook ideeën kunnen geven?",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-13",
+   "soort": "Aankondiger",
+   "zin": "Niet om moeilijk te doen, maar het concept klopt niet voor mijn team.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘niet om moeilijk te doen, maar’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Je doet niet moeilijk; fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "neemt de verontschuldiging weg en geeft ruimte."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat klopt er niet?",
+      "uitleg": "inhoud zonder ruimte."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Mis je docenten in het overzicht?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het concept is gebaseerd op jouw aanlevering.",
+      "uitleg": "verdedigen met een verwijt."
+     }
+    ]
+   },
+   "antwoord": "Twee docenten staan ingeroosterd op dagen dat ze op stagebezoek zijn.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag: wat moet er structureel veranderen?"
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan pas ik die twee aan.",
+      "uitleg": "oplossing voor dit geval; het patroon blijft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke docenten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat had in de aanlevering moeten staan.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-14",
+   "soort": "Aankondiger",
+   "zin": "Eerlijk gezegd voel ik me niet gesteund door de teamleider.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘eerlijk gezegd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar merk je dat?",
+      "uitleg": "geeft ruimte voor wat moeite kost."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat heeft hij gedaan?",
+      "uitleg": "zoekt een schuldige."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je het hem al gezegd?",
+      "uitleg": "advies in vraagvorm."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar kan ik niets aan doen; ik maak alleen het rooster.",
+      "uitleg": "afhouden."
+     }
+    ]
+   },
+   "antwoord": "Bij het conflict met de studentengroep stond ik er alleen voor.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Zal ik het met hem bespreken?",
+      "uitleg": "overnemen voordat je weet wat ze wil."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke studentengroep?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Hij heeft het ook heel druk.",
+      "uitleg": "de kant van de ander kiezen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-15",
+   "soort": "Aankondiger",
+   "zin": "Ik zeg het maar even: jouw mails zijn soms erg kortaf.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik zeg het maar even’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar merk je dat?",
+      "uitleg": "geeft ruimte voor de kritiek op jou."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke mail bedoel je?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je boos op me?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb gewoon weinig tijd.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Gisteren kreeg ik alleen ‘nee’ terug op mijn verzoek, zonder uitleg.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan schrijf ik er voortaan altijd een reden bij.",
+      "uitleg": "toezegging; prima, maar je weet nog niet wat hij nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk verzoek was dat?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Nee is toch duidelijk?",
+      "uitleg": "verdedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-16",
+   "soort": "Aankondiger",
+   "zin": "Om eerlijk te zijn vond ik de offerte aan de hoge kant.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘om eerlijk te zijn’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "geeft ruimte voor het bezwaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel had je verwacht?",
+      "uitleg": "onderhandelen over de prijs."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je andere offertes?",
+      "uitleg": "vermoeden over de concurrentie."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Kwaliteit heeft zijn prijs.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Ik moet het bij de directie verantwoorden en weet niet hoe ik de meerwaarde uitleg.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan geef ik tien procent korting.",
+      "uitleg": "korting voordat je weet wat hij nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zit er in de directie?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De meerwaarde spreekt toch voor zich?",
+      "uitleg": "zijn probleem ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-17",
+   "soort": "Aankondiger",
+   "zin": "Ik wil niet zeuren, maar ik voel me een beetje vergeten bij de planning.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik wil niet zeuren, maar’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Je zeurt niet; fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "neemt de verontschuldiging weg en geeft ruimte."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke planning?",
+      "uitleg": "details."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je geen rooster gekregen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen is meegenomen in de planning.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Iedereen kreeg zijn voorkeuren, behalve ik.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan pas ik je rooster alsnog aan.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke voorkeuren had je?",
+      "uitleg": "inhoud; nuttig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Niet iedereen kan zijn voorkeuren krijgen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-18",
+   "soort": "Aankondiger",
+   "zin": "Eerlijk gezegd heb ik het moeilijk met hoe het tussen ons gaat.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘eerlijk gezegd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het voor jou?",
+      "uitleg": "geeft ruimte voor wat moeite kost."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat heb ik gedaan?",
+      "uitleg": "verdedigende vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Gaat het om vorige week?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er is toch niets aan de hand?",
+      "uitleg": "ontkennen."
+     }
+    ]
+   },
+   "antwoord": "We spreken alleen nog af als jij iets nodig hebt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bel ik je vaker.",
+      "uitleg": "oplossing; je weet nog niet wat hij nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer was dat dan?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is niet waar.",
+      "uitleg": "ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-19",
+   "soort": "Aankondiger",
+   "zin": "Om eerlijk te zijn heb ik geen zin in dat gesprek met de opleidingsmanager.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘om eerlijk te zijn’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "geeft ruimte voor wat moeite kost."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zie je op tegen zijn reactie?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het moet nu eenmaal.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "De vorige keer werd ik terechtgewezen terwijl het hele team erbij was.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Zal ik met je meegaan?",
+      "uitleg": "aanbod voordat je weet wat ze nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat zei hij toen?",
+      "uitleg": "details van een pijnlijk moment."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat moet je niet zo persoonlijk opvatten.",
+      "uitleg": "haar gevoel wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-20",
+   "soort": "Aankondiger",
+   "zin": "Ik zeg het maar eerlijk: ik ben niet blij met de nieuwe werkplekken.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik zeg het maar eerlijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "geeft ruimte voor de kritiek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er mis mee?",
+      "uitleg": "inhoud zonder ruimte."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het te druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar gaan wij niet over.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Ik kan geen vertrouwelijke telefoongesprekken meer voeren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan reserveer ik een belhok voor je.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak bel je vertrouwelijk?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt toch naar de gang lopen?",
+      "uitleg": "zijn probleem wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-21",
+   "soort": "Aankondiger",
+   "zin": "Ik moet eerlijk zijn: ik zie op tegen het weekend bij je ouders.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik moet eerlijk zijn’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "geeft ruimte voor wat moeite kost."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er mis met mijn ouders?",
+      "uitleg": "verdedigende vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het te lang?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mijn ouders zijn juist zo blij met je.",
+      "uitleg": "geruststellen zonder te luisteren."
+     }
+    ]
+   },
+   "antwoord": "Ik heb het gevoel dat ik daar altijd moet presteren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan gaan we maar één dag.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je voelt je beoordeeld?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat verbeeld je je.",
+      "uitleg": "haar gevoel ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-22",
+   "soort": "Aankondiger",
+   "zin": "Niet om lastig te zijn, maar ik vind de communicatie over roosterwijzigingen onduidelijk.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘niet om lastig te zijn, maar’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Je bent niet lastig; fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "neemt de verontschuldiging weg en geeft ruimte."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er onduidelijk?",
+      "uitleg": "inhoud zonder ruimte."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Lees je de mails niet?",
+      "uitleg": "verwijt in vraagvorm."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Alle wijzigingen staan in de app.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Ik weet nooit of een wijziging definitief is of nog een voorstel.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik voortaan ‘definitief’ in de onderwerpregel.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen krijg je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bij twijfel kun je toch bellen?",
+      "uitleg": "de last bij hem leggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-23",
+   "soort": "Lokzin",
+   "zin": "Eerlijk gezegd weet ik het lokaalnummer niet meer; welk was het ook alweer?",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een feitelijke vraag (‘eerlijk gezegd’ is hier een stopwoord)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Het was B2.14. Zal ik het je ook even mailen?",
+      "uitleg": "gewoon antwoorden en helpen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "aankondigervraag bij een feitelijke vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom weet je het niet meer?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat staat in je rooster.",
+      "uitleg": "afwimpelen."
+     }
+    ]
+   },
+   "antwoord": "Ja graag, dan heb ik het bij de hand.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Ik stuur het je nu.",
+      "uitleg": "afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vergeet je vaker lokalen?",
+      "uitleg": "onnodige vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt het ook gewoon opzoeken.",
+      "uitleg": "afwimpelen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-24",
+   "soort": "Lokzin",
+   "zin": "Eerlijk is eerlijk: het nieuwe rooster is beter dan het oude.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘beter dan’ (‘eerlijk is eerlijk’ kondigt hier een compliment aan)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er in het nieuwe rooster wat in het oude niet werkte?",
+      "uitleg": "de vergelijking bevat het criterium."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "aankondigervraag; er wringt niets."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je bent tevreden?",
+      "uitleg": "gesloten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is mijn verdienste.",
+      "uitleg": "jezelf centraal zetten."
+     }
+    ]
+   },
+   "antwoord": "Ik heb mijn lessen nu op drie dagen in plaats van vijf.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan houd ik dat volgend jaar zo.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dagen zijn het?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat was toeval.",
+      "uitleg": "je eigen werk wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-25",
+   "soort": "Lokzin",
+   "zin": "Ik vind het eerlijk als iedereen één avond lesgeeft.",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: een voorstel (‘eerlijk’ is hier een maatstaf, geen aankondiger)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het opleveren als iedereen één avond lesgeeft?",
+      "uitleg": "een voorstel; vraag waarvoor het is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "aankondigervraag; dicht bij, maar het is een voorstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel avonden zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Avonden zijn vrijwillig.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dan staan niet steeds dezelfde drie collega’s op de avond.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat geregeld is, wat is er dan anders?",
+      "uitleg": "de vervolgvraag bij een verzoek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een avondrooster voor iedereen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke drie collega’s?",
+      "uitleg": "personen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die collega’s kiezen er zelf voor.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-26",
+   "soort": "Lokzin",
+   "zin": "Eerlijk waar, iedereen in mijn team is boos over de toetsweek.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘eerlijk waar’, ‘iedereen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "‘iedereen’ zoekt steun; haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "aankondigervraag; dicht bij, maar mist de versterker."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zijn er boos?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er is altijd wel iemand boos.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Ik kreeg vanochtend drie boze mails die over mijn hoofd gingen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik het team een uitleg.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat stond er in die mails?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mails moet je niet persoonlijk opvatten.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-27",
+   "soort": "Lokzin",
+   "zin": "Eerlijk gezegd wil ik er nog even over nadenken.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nog even over nadenken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Wat wil je nog afwegen?",
+      "uitleg": "de kern is uitstel; vraag naar de bron van de twijfel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "aankondigervraag; dicht bij, maar mist het uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang heb je nodig?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het vandaag nodig.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of ik dit red naast mijn promotie.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik de taak kleiner.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe ver ben je met je promotie?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat red je vast wel.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-28",
+   "soort": "Lokzin",
+   "zin": "Om eerlijk te zijn heb ik de mail nog niet gelezen; wat stond erin?",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een praktische vraag",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Kort gezegd: je practicum verhuist naar lokaal 2.03. Zal ik je de mail nog eens sturen?",
+      "uitleg": "gewoon antwoorden en helpen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "aankondigervraag bij een praktische vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom heb je hem niet gelezen?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je moet je mail wel bijhouden.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Nee hoor, zo is het genoeg. Vanaf wanneer?",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Vanaf volgende week maandag.",
+      "uitleg": "gewoon antwoorden en afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Krijg je te veel mail?",
+      "uitleg": "onnodige vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat stond allemaal in de mail.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-29",
+   "soort": "Lokzin",
+   "zin": "Het eerlijkste is als we loten wie de open dag draait.",
+   "patroon": "Middel",
+   "signaal": "Middel: ‘loten’ (‘eerlijk’ is hier een maatstaf)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er met loten anders zijn dan nu?",
+      "uitleg": "het voorstel is een middel; vraag naar het resultaat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "aankondigervraag; dicht bij, maar het is een voorstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer loten we?",
+      "uitleg": "uitvoering vóór resultaat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Loten is kinderachtig.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Dat niemand meer het gevoel heeft dat hij wordt gepasseerd.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een middel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een lotingsysteem.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie voelt zich gepasseerd?",
+      "uitleg": "personen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen wordt weleens gepasseerd.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-AK-30",
+   "soort": "Lokzin",
+   "zin": "Een eerlijke verdeling van de zware groepen: daar wacht ik al jaren op.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘daar wacht ik al jaren op’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een goed geregelde verdeling voor je betekenen?",
+      "uitleg": "‘al jaren’ wijst op eerdere pogingen; vraag naar de maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "aankondigervraag; mist de lading van ‘al jaren’."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat is er nu niet eerlijk aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er wordt al jaren aan gewerkt.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat de zware groepen om de beurt bij iemand anders komen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een roulatieschema.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke groepen zijn zwaar?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zware groepen horen bij het vak.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  }
+ ]
+}

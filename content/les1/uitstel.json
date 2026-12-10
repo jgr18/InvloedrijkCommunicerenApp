@@ -1,0 +1,1688 @@
+{
+ "set": "uitstel",
+ "titel": "Uitstel",
+ "familie": "E",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-UI-01",
+   "soort": "Uitstel",
+   "zin": "Ik moet er nog even over nadenken.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nog even over nadenken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Natuurlijk. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer kan ik je bellen?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het de prijs?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Deze aanbieding geldt alleen deze week.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of mijn team het in deze drukke periode kan opbrengen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan schuiven we de start op naar na de zomer.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe druk is het nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er is altijd wel een drukke periode.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-02",
+   "soort": "Uitstel",
+   "zin": "Ik kom erop terug.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘ik kom erop terug’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Waar twijfel je nog over?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je het er niet mee eens?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het eigenlijk vandaag nodig.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of de opleidingsmanager hiermee akkoord gaat.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik het voorstel zelf naar de opleidingsmanager.",
+      "uitleg": "over hem heen stappen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer zie je hem?",
+      "uitleg": "planning."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die gaat vast wel akkoord.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-03",
+   "soort": "Uitstel",
+   "zin": "Laten we het volgende week bekijken.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘volgende week’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Is goed. Wat wil je in de tussentijd nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke dag?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je het druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Volgende week is het rooster al gepubliceerd.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of ik mijn practicumgroep kan splitsen zonder dat de begeleiding in de knel komt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan splits ik de groep alvast.",
+      "uitleg": "beslissen voor hem."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel begeleiders heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De begeleiding komt altijd wel goed.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-04",
+   "soort": "Uitstel",
+   "zin": "Ik moet het verhuisplan nog even laten bezinken.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nog even laten bezinken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Natuurlijk. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang heb je nodig?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je eigenlijk niet verhuizen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Als we wachten, is het huis weg.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of ik mijn vriendinnen nog genoeg zie als we zo ver weg wonen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoeken we iets dichterbij.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak zie je ze nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je maakt daar vast nieuwe vriendinnen.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-05",
+   "soort": "Uitstel",
+   "zin": "We besluiten pas na de zomer.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘pas na de zomer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Is goed. Wat willen jullie tot dan nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom zo laat?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is er wel budget voor dit jaar?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Na de zomer zit mijn agenda vol.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of de reorganisatie doorgaat; anders verandert de doelgroep.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat jullie kunnen besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik twee varianten van het voorstel.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer weten jullie dat?",
+      "uitleg": "planning."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Reorganisaties gaan meestal toch door.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-06",
+   "soort": "Uitstel",
+   "zin": "Ik laat het je nog weten.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘ik laat het je weten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je twijfels over mij?",
+      "uitleg": "jezelf centraal zetten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik moet het wel snel weten.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of ik die extra taak kan combineren met mijn mentoruren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan haal ik een mentoruur weg.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mentoruren heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Combineren lukt anderen ook.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-07",
+   "soort": "Uitstel",
+   "zin": "Laten we het besluit uitstellen tot de volgende vergadering.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘uitstellen tot’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Is goed. Wat wil je tot dan nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je eerst het team horen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan lopen we een maand vertraging op.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of we dit jaar niet te veel tegelijk veranderen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik voor om het in twee stappen te doen.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat verandert er nog meer?",
+      "uitleg": "inhoud; nuttig, maar je hoort de voorwaarde niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Verandering hoort bij het onderwijs.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-08",
+   "soort": "Uitstel",
+   "zin": "Ik weet nog niet of ik meega op vakantie.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘ik weet nog niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer weet je het?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het te duur?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We moeten wel deze week boeken.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of ik twee weken vrij kan krijgen in de drukste periode op mijn werk.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan gaan we maar één week.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer is het druk?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je werk overleeft het wel zonder jou.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-09",
+   "soort": "Uitstel",
+   "zin": "Ik moet er nog een nachtje over slapen.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘een nachtje over slapen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Natuurlijk. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Tot morgen dan?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Twijfel je aan het voorstel?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is toch een simpele keuze?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Of ik het kan uitleggen aan de docenten die erop achteruitgaan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan schrijf ik de uitleg voor je.",
+      "uitleg": "overnemen voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke docenten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iemand gaat er altijd op achteruit.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-10",
+   "soort": "Uitstel",
+   "zin": "Stuur het maar op, dan kijk ik ernaar.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘dan kijk ik ernaar’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Doe ik. Wat wil je straks vooral afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron, zonder te drammen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer kijk je ernaar?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je nu geen tijd?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik loop het liever nu even met je door.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of het past bij wat we vorig jaar met een andere aanbieder hebben gedaan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik er een vergelijking met vorig jaar bij.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke aanbieder was dat?",
+      "uitleg": "nieuwsgierigheid naar de concurrent."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wij zijn beter dan die andere aanbieder.",
+      "uitleg": "jezelf verkopen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-11",
+   "soort": "Uitstel",
+   "zin": "Ik denk er nog over na of ik de minor wil geven.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘ik denk er nog over na’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Tot wanneer kan ik wachten?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Twijfel je aan de inhoud?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Als jij het niet doet, gaat de minor niet door.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of het naast mijn promotie haalbaar is in het tweede semester.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik de minor in het eerste semester.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe ver ben je met je promotie?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een promotie kan wel een paar maanden wachten.",
+      "uitleg": "haar prioriteit wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-12",
+   "soort": "Uitstel",
+   "zin": "Laten we het er later over hebben.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘later’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Is goed. Wat wil je eerst nog voor jezelf afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer dan?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je boos?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik wil het nu bespreken.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of ik die nieuwe auto wel wil, nu de verbouwing nog niet af is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan wachten we tot na de verbouwing.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe ver is de verbouwing?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De auto en de verbouwing hebben niets met elkaar te maken.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-13",
+   "soort": "Uitstel",
+   "zin": "Ik moet het eerst met de directeur bespreken.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘eerst … bespreken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Natuurlijk. Wat wil je zelf nog afwegen voordat je met hem praat?",
+      "uitleg": "uitstel kan bij de beslisser liggen; vraag ook naar zijn eigen twijfel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer zie je hem?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Twijfel je zelf ook?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De directeur heeft dit al goedgekeurd.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of het past bij de afspraken over de formatie voor volgend jaar.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat jullie kunnen besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een notitie voor de directeur.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke afspraken zijn dat?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De formatie is toch flexibel?",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-14",
+   "soort": "Uitstel",
+   "zin": "We hebben nog meer offertes opgevraagd; we laten het weten.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘we laten het weten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Wat wegen jullie vooral af tussen de offertes?",
+      "uitleg": "uitstel verbergt een afweging; vraag naar de criteria."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Bij wie hebben jullie nog meer aangevraagd?",
+      "uitleg": "nieuwsgierigheid naar de concurrent."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer besluiten jullie?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wij zijn de enige met deze aanpak.",
+      "uitleg": "jezelf verkopen."
+     }
+    ]
+   },
+   "antwoord": "Vooral wie het best aansluit bij onze eigen casussen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat jullie kunnen besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik een voorbeeld met jullie casussen.",
+      "uitleg": "oplossing; misschien goed, maar te vroeg."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke casussen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bij anderen krijg je standaardwerk.",
+      "uitleg": "de concurrent afkraken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-15",
+   "soort": "Uitstel",
+   "zin": "Ik weet het nog niet; ik wil eerst de nieuwe studiegids zien.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘eerst … zien’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Begrijpelijk. Wat wil je in de studiegids nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer komt die uit?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Denk je dat je vak verandert?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De studiegids verandert toch nauwelijks.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Of mijn vak nog in hetzelfde blok staat.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik het alvast voor je na.",
+      "uitleg": "hulp; prima, maar de voorwaarde blijft vaag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "In welk blok staat het nu?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Blokken veranderen nooit.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-16",
+   "soort": "Uitstel",
+   "zin": "Samen een bedrijf beginnen? Misschien volgend jaar.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘misschien volgend jaar’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet nu?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Twijfel je aan mij als partner?",
+      "uitleg": "jezelf centraal zetten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Volgend jaar is de kans weg.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of ik genoeg buffer heb om een jaar zonder vast inkomen te zitten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan beginnen we eerst parttime.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel buffer heb je?",
+      "uitleg": "privédetails."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Geld komt vanzelf als het bedrijf loopt.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-17",
+   "soort": "Uitstel",
+   "zin": "Ik kom er na de toetsweek op terug.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘ik kom erop terug’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Is goed. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke dag na de toetsweek?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je het nu te druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Na de toetsweek is het te laat.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of de nieuwe werkwijze echt minder werk is of alleen anders.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een vergelijking van de uren.",
+      "uitleg": "oplossing; misschien goed, maar de voorwaarde blijft vaag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel werk is het nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is echt minder werk, geloof me.",
+      "uitleg": "overtuigen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-18",
+   "soort": "Uitstel",
+   "zin": "We wachten even af hoe de pilot loopt.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘we wachten even af’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Is goed. Wat willen jullie op basis van de pilot afwegen?",
+      "uitleg": "uitstel verbergt een afweging; vraag naar de criteria."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer is de pilot klaar?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hebben jullie twijfels over de aanpak?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Na de pilot heb ik geen ruimte meer.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of mensen het geleerde na drie maanden nog toepassen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat jullie kunnen besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan meet ik na drie maanden.",
+      "uitleg": "oplossing voordat de voorwaarden helder zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mensen doen mee?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kun je nu al zien.",
+      "uitleg": "de afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-19",
+   "soort": "Uitstel",
+   "zin": "Ik wil er nog even met mijn collega’s over praten.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nog even … over praten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Natuurlijk. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je bang dat zij het niet eens zijn?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het gaat toch om jouw rooster?",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of mijn ruil met hen hun eigen planning niet in de war schopt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bekijk ik hun roosters alvast.",
+      "uitleg": "hulp voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Met welke collega’s?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die passen zich wel aan.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-20",
+   "soort": "Uitstel",
+   "zin": "Daar wil ik nu niet over beslissen.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nu niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Is goed. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer dan wel?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je moe?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We moeten het toch een keer beslissen.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of we het kunnen opbrengen als ik minder ga werken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een begroting.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel minder wil je werken?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat komt wel goed.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-21",
+   "soort": "Uitstel",
+   "zin": "Ik kan nu nog geen ja zeggen.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nu nog geen ja’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer wel?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je ertegen?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb nu wel een ja nodig.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of mijn team bereid is om in de toetsweek extra te surveilleren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik het je team zelf.",
+      "uitleg": "over hem heen stappen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel extra surveillances zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Surveilleren hoort bij de taak.",
+      "uitleg": "regel als druk."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-22",
+   "soort": "Uitstel",
+   "zin": "Interessant voorstel. We nemen het mee naar ons overleg.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘we nemen het mee’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dank je. Wat gaan jullie vooral afwegen?",
+      "uitleg": "uitstel verbergt een afweging; vraag naar de criteria."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wanneer is dat overleg?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zitten daarbij?",
+      "uitleg": "nuttig om de beslissers te kennen, maar je hoort de twijfel niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Kan ik bij dat overleg aansluiten?",
+      "uitleg": "jezelf opdringen."
+     }
+    ]
+   },
+   "antwoord": "Of het budget dit jaar of volgend jaar wordt vrijgemaakt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat jullie kunnen besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan splits ik het voorstel over twee jaren.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe groot is het budget?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Volgend jaar is het duurder.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-23",
+   "soort": "Lokzin",
+   "zin": "Ik kom zo bij je terug; ik zit nog even in een gesprek.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een praktische mededeling",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima, ik wacht op je.",
+      "uitleg": "gewoon wachten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstelvraag bij een praktische mededeling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang duurt dat nog?",
+      "uitleg": "ongeduld."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is wel dringend.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Ik ben er nu. Wat had je nodig?",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Alleen een bevestiging dat lokaal 2.03 dinsdag goed is.",
+      "uitleg": "kort en concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe was je gesprek?",
+      "uitleg": "vriendelijk, maar niet waarvoor je kwam."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je liet me wel lang wachten.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-24",
+   "soort": "Lokzin",
+   "zin": "Daar denk ik niet meer over na: ik doe het niet.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik doe het niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Helder. Hoe ben je daartoe gekomen?",
+      "uitleg": "een besluit; eerst erkennen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstelvraag; er valt niets meer af te wegen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Weet je het zeker?",
+      "uitleg": "twijfel zaaien."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Denk er nog eens over na.",
+      "uitleg": "ompraten."
+     }
+    ]
+   },
+   "antwoord": "Ik heb het twee keer gedaan en beide keren liep het uit op ruzie met de opleiding.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als ik het contact met de opleiding overneem, doe je het dan wel?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor ruzie?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ruzie hoort er soms bij.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-25",
+   "soort": "Lokzin",
+   "zin": "Kun je de beslissing over mijn rooster uitstellen tot na mijn vakantie?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘kun je’ (het uitstel is hier het verzoek zelf)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het je opleveren als we het na je vakantie beslissen?",
+      "uitleg": "een verzoek; vraag waarvoor het is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstelvraag; dicht bij, maar hij vraagt jou om iets."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer ben je terug?",
+      "uitleg": "planning vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan niet; het rooster moet nu af.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik eerst met mijn nieuwe teamleider over mijn taken praten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat geregeld is, wat is er dan anders?",
+      "uitleg": "de vervolgvraag bij een verzoek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan wacht ik tot je terug bent.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie is je nieuwe teamleider?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je teamleider verandert toch niets aan het rooster.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-26",
+   "soort": "Lokzin",
+   "zin": "Steeds weer wordt het besluit uitgesteld.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘steeds weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "het gaat om het patroon, niet om de twijfel van de spreker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstelvraag; zij stelt niets uit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk besluit?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Besluiten kosten nu eenmaal tijd.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat ik mijn planning niet kan afmaken en steeds alles opnieuw moet doen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik de teamleider om een datum.",
+      "uitleg": "actie voordat je weet wat ze nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak is het uitgesteld?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Opnieuw plannen is toch zo gebeurd?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-27",
+   "soort": "Lokzin",
+   "zin": "Ik wil het uiterlijk over twee weken weten.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘uiterlijk over twee weken’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er over twee weken gebeuren?",
+      "uitleg": "de termijn wijst op een afhankelijkheid."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstelvraag; zij stelt niets uit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kan het niet eerder?",
+      "uitleg": "onderhandelen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Twee weken is te kort.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan begint de inschrijving voor de minoren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zorg ik dat je het binnen twee weken hebt.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel minoren zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De inschrijving loopt toch een maand?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-28",
+   "soort": "Lokzin",
+   "zin": "Ik moet het eerst aan de examencommissie voorleggen; dat is de regel.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘ik moet’, ‘dat is de regel’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het zonder de examencommissie gaat?",
+      "uitleg": "geen twijfel maar een regel; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstelvraag; mist dat het om een regel gaat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer vergaderen ze?",
+      "uitleg": "planning."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is toch maar een formaliteit?",
+      "uitleg": "de regel negeren."
+     }
+    ]
+   },
+   "antwoord": "Dan kan het besluit later ongeldig worden verklaard.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan wacht ik op de examencommissie.",
+      "uitleg": "meegaan zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak gebeurt dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat risico is klein.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-29",
+   "soort": "Lokzin",
+   "zin": "Ik wil niet weer overhaast beslissen.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "een wens in negatieve vorm; vraag naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstelvraag; dicht bij, maar mist wat hij wil vermijden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer was dat?",
+      "uitleg": "je blijft bij het verleden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dit keer is het anders.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat ik alle gevolgen voor de docenten op een rij heb voordat ik ja zeg.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als je dat hebt?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een overzicht van de gevolgen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt nooit alle gevolgen overzien.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-UI-30",
+   "soort": "Lokzin",
+   "zin": "Later dit jaar moet het eindelijk gebeuren: de nieuwe roostertool.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘moet het eindelijk gebeuren’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "de lading wijst op lang wachten; maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstelvraag; ‘later’ is hier geen twijfel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer precies?",
+      "uitleg": "planning."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zeggen ze al jaren.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat alle opleidingen in één systeem roosteren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bereid ik de overstap alvast voor.",
+      "uitleg": "actie voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel opleidingen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Eén systeem voor iedereen is een illusie.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  }
+ ]
+}

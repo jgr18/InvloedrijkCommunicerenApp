@@ -1,0 +1,1688 @@
+{
+ "set": "versterker",
+ "titel": "Versterker of bewijs",
+ "familie": "C",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-VS-01",
+   "soort": "Versterker of bewijs",
+   "zin": "Iedereen klaagt over het nieuwe rooster.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘iedereen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "‘iedereen’ zoekt steun; haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie klagen er precies?",
+      "uitleg": "technisch juist, maar kan als twijfel aan zijn punt klinken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben jij ook ontevreden?",
+      "uitleg": "gesloten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bij een nieuw rooster klaagt iedereen altijd.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Ik sta drie dagen tot zes uur en zie mijn kinderen nauwelijks.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kijk ik of je eerder klaar kunt zijn.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel dagen tot zes uur?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Andere collega’s hebben dat ook.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-02",
+   "soort": "Versterker of bewijs",
+   "zin": "Zelfs de directeur vindt dat de toetsweek anders moet.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘zelfs de directeur’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "‘zelfs’ leent gezag; haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zei de directeur precies?",
+      "uitleg": "je blijft bij het bewijs."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je dat ik het aanpas?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De directeur gaat niet over de toetsweek.",
+      "uitleg": "het bewijs aanvallen."
+     }
+    ]
+   },
+   "antwoord": "Mijn docenten kijken in die week veertig uur na en zijn daarna op.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan spreid ik de toetsen over twee weken.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Nakijken hoort bij het vak.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-03",
+   "soort": "Versterker of bewijs",
+   "zin": "Echt niemand snapt dat nieuwe formulier.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘echt niemand’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal de versterker terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie heb je het gevraagd?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat snappen ze niet?",
+      "uitleg": "je blijft bij de anderen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er staat toch een uitleg bij?",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Ik krijg elke dag drie mails met vragen erover.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een uitlegfilmpje.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke vragen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat went wel.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-04",
+   "soort": "Versterker of bewijs",
+   "zin": "Onze medewerkers zeggen ook dat ze meer begeleiding nodig hebben.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘zeggen ook’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het bewijs terug naar de eigen waarneming."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel medewerkers zeggen dat?",
+      "uitleg": "bewijs tellen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor begeleiding?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Medewerkers vragen altijd om meer.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Ik zie dat nieuwe collega’s na een halfjaar vertrekken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bied ik een coachingstraject aan.",
+      "uitleg": "verkopen voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel zijn er vertrokken?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Verloop hoort erbij.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-05",
+   "soort": "Versterker of bewijs",
+   "zin": "Iedereen vindt dat je te hard werkt.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘iedereen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar haar eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie zegt dat?",
+      "uitleg": "bewijs opvragen; klinkt als verdediging."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vind je dat ik te weinig thuis ben?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat valt echt wel mee.",
+      "uitleg": "ontkennen."
+     }
+    ]
+   },
+   "antwoord": "Je zit ’s avonds nog achter je laptop en we praten bijna niet meer.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stop ik om acht uur met werken.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak zit ik achter mijn laptop?",
+      "uitleg": "maat; klinkt als verdediging."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is maar tijdelijk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-06",
+   "soort": "Versterker of bewijs",
+   "zin": "De studenten zeggen ook dat dit lokaal te klein is.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘de studenten zeggen ook’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het bewijs terug naar de eigen waarneming."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel studenten zeggen dat?",
+      "uitleg": "bewijs tellen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk lokaal wil je?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het lokaal past volgens de capaciteit.",
+      "uitleg": "tegenspreken met regels."
+     }
+    ]
+   },
+   "antwoord": "Ik kan niet tussen de tafels door lopen om mee te kijken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een groter lokaal.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten zitten erin?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan zet je de tafels anders.",
+      "uitleg": "advies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-07",
+   "soort": "Versterker of bewijs",
+   "zin": "Het hele team is echt op.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘het hele team’, ‘echt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen waarneming."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie zijn er het meest moe?",
+      "uitleg": "je blijft bij de anderen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is er veel ziekteverzuim?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is ook bijna vakantie.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Ik zie dat mensen afspraken vergeten en kortaf reageren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik minder overleggen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel afspraken worden vergeten?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat hoort bij deze tijd van het jaar.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-08",
+   "soort": "Versterker of bewijs",
+   "zin": "Zelfs de conciërge weet niet meer welk lokaal vrij is.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘zelfs de conciërge’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je het hem gevraagd?",
+      "uitleg": "bewijs controleren."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk lokaal zoek je?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De conciërge hoeft dat ook niet te weten.",
+      "uitleg": "het bewijs aanvallen."
+     }
+    ]
+   },
+   "antwoord": "Ik moet elke ochtend drie lokalen controleren voordat ik iemand kan helpen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan geef ik je een dagoverzicht van vrije lokalen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel tijd kost dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Controleren hoort bij je taak.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-09",
+   "soort": "Versterker of bewijs",
+   "zin": "Echt iedereen gaat tegenwoordig op een cursus mindfulness.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘echt iedereen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je ook een cursus doen?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie bedoel je?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is een hype.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Ik merk dat ik steeds sneller geïrriteerd ben.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een cursus voor je op.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer ben je dan geïrriteerd?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat heeft iedereen weleens.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-10",
+   "soort": "Versterker of bewijs",
+   "zin": "Alle docenten willen de herkansingen in de laatste week.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘alle docenten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je ze allemaal gesproken?",
+      "uitleg": "bewijs controleren; klinkt als twijfel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke laatste week?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan niet voor iedereen.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Bij de herkansing in week 2 heb ik de helft van mijn studenten niet gezien.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan verplaats ik jouw herkansing.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten herkansen er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten zelf opletten.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-11",
+   "soort": "Versterker of bewijs",
+   "zin": "Echt alle leidinggevenden worstelen met verzuimgesprekken.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘echt alle’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen waarneming."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel leidinggevenden zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je een training verzuimgesprekken?",
+      "uitleg": "verkopen voordat je het belang kent."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is een taak van HR.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Ik zie dat gesprekken worden uitgesteld tot het te laat is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een training met een gespreksmodel.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat bedoel je met te laat?",
+      "uitleg": "preciseren; nuttig, maar je klimt niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Uitstellen is menselijk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-12",
+   "soort": "Versterker of bewijs",
+   "zin": "De opleidingsmanager zegt ook dat het rooster te laat is.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘zegt ook’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het bewijs terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zei hij precies?",
+      "uitleg": "je blijft bij het bewijs."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel te laat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De opleidingsmanager levert zelf ook te laat aan.",
+      "uitleg": "tegenaanval."
+     }
+    ]
+   },
+   "antwoord": "Ik krijg van mijn docenten verwijten die ik niet kan beantwoorden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je een tijdlijn waarmee je het kunt uitleggen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke verwijten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Docenten verwijten altijd wel iets.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-13",
+   "soort": "Versterker of bewijs",
+   "zin": "Zelfs mijn moeder vindt dat we een grotere auto nodig hebben.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘zelfs mijn moeder’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar haar eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zei je moeder precies?",
+      "uitleg": "je blijft bij het bewijs."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke auto?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je moeder hoeft er niet in te rijden.",
+      "uitleg": "het bewijs aanvallen."
+     }
+    ]
+   },
+   "antwoord": "Met de kinderwagen en de boodschappen past het gewoon niet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan gaan we zaterdag kijken.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak doe je boodschappen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met een beetje puzzelen past het wel.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-14",
+   "soort": "Versterker of bewijs",
+   "zin": "Iedereen weet dat de maandagochtend niet werkt.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘iedereen weet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie zegt dat?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat werkt er niet?",
+      "uitleg": "dicht bij, maar blijft algemeen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Op maandag moet er nu eenmaal iets staan.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Op maandagochtend is de helft van mijn groep er niet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan verplaats ik je les naar de middag.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten ontbreken?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Aanwezigheid is de verantwoordelijkheid van studenten.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-15",
+   "soort": "Versterker of bewijs",
+   "zin": "Echt elke opleiding heeft last van de nieuwe tool.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘echt elke’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke opleidingen?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je terug naar de oude tool?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De tool is net ingevoerd.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Ik ben twee keer zo lang bezig met een wijziging.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan meld ik het bij applicatiebeheer.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen doe je per dag?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat wordt sneller als je eraan gewend bent.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-16",
+   "soort": "Versterker of bewijs",
+   "zin": "Zelfs onze klanten merken dat het team niet goed samenwerkt.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘zelfs onze klanten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen waarneming."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke klanten?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zijn er klachten binnengekomen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Klanten zien alleen de buitenkant.",
+      "uitleg": "het bewijs aanvallen."
+     }
+    ]
+   },
+   "antwoord": "Afspraken die ik maak, worden door collega’s niet nagekomen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik een sessie over afspraken nakomen voor.",
+      "uitleg": "verkopen voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak gebeurt dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat moet je dan bij je collega’s aankaarten.",
+      "uitleg": "advies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-17",
+   "soort": "Versterker of bewijs",
+   "zin": "Iedereen zegt dat ik een nieuwe baan moet zoeken.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘iedereen zegt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar zijn eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wie zegt dat?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor baan zou je willen?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan moet je dat doen.",
+      "uitleg": "advies."
+     }
+    ]
+   },
+   "antwoord": "Ik zie zondagavond al op tegen maandag.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan help ik je met je cv.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang heb je dat al?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat heeft iedereen weleens.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-18",
+   "soort": "Versterker of bewijs",
+   "zin": "Ook de examencommissie vindt dat de toetsen te dicht op elkaar zitten.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘ook de examencommissie’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het bewijs terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zei de commissie precies?",
+      "uitleg": "je blijft bij het bewijs."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke toetsen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De examencommissie gaat niet over het rooster.",
+      "uitleg": "het bewijs aanvallen."
+     }
+    ]
+   },
+   "antwoord": "Bij de tweede toets van de dag zie ik slechtere resultaten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik er een dag tussen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel slechter?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten zich beter voorbereiden.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-19",
+   "soort": "Versterker of bewijs",
+   "zin": "Echt alle mentoren hebben het te druk.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘echt alle’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen waarneming."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel mentoren zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je minder mentoruren?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mentoraat is belangrijk; dat moet gewoon.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Studenten melden zich bij mij omdat hun mentor niet reageert.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik meer mentoruren vrij.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten melden zich?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten wat geduld hebben.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-20",
+   "soort": "Versterker of bewijs",
+   "zin": "Iedereen vindt de nieuwe roosterapp onduidelijk.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘iedereen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel mensen hebben geklaagd?",
+      "uitleg": "bewijs tellen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat is er onduidelijk?",
+      "uitleg": "je blijft bij de anderen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De app is getest met studenten.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Ik word gebeld door docenten die hun eigen les niet kunnen vinden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een handleiding.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel telefoontjes zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Docenten moeten zich er wat meer in verdiepen.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-21",
+   "soort": "Versterker of bewijs",
+   "zin": "De buren zeggen ook dat onze hond te veel blaft.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘de buren zeggen ook’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het bewijs terug naar haar eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke buren?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Moeten we naar een trainer?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De buren zeuren altijd.",
+      "uitleg": "het bewijs aanvallen."
+     }
+    ]
+   },
+   "antwoord": "Ik durf hem niet meer alleen te laten als ik naar mijn werk ga.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een hondenuitlaatservice.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang blaft hij?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Honden blaffen nu eenmaal.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-22",
+   "soort": "Versterker of bewijs",
+   "zin": "Zelfs de stagebedrijven vragen of de lessen anders kunnen.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘zelfs de stagebedrijven’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welke stagebedrijven?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe anders?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Stagebedrijven bepalen het rooster niet.",
+      "uitleg": "het bewijs aanvallen."
+     }
+    ]
+   },
+   "antwoord": "Mijn studenten moeten halverwege een stagedag naar school komen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik lesvrije stagedagen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten kunnen toch een halve dag op stage?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-23",
+   "soort": "Lokzin",
+   "zin": "Echt bedankt voor je hulp met het rooster.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een bedankje (‘echt’ is hier gewoon gemeend)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Graag gedaan. Werkt het nu zoals je wilde?",
+      "uitleg": "een korte controle is genoeg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "versterkervraag bij een bedankje."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom bedank je me?",
+      "uitleg": "ongemakkelijke vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar ben ik voor.",
+      "uitleg": "afstandelijk afsluiten zonder controle."
+     }
+    ]
+   },
+   "antwoord": "Ja, alles klopt nu.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn. Laat het me weten als er nog iets is.",
+      "uitleg": "afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat vond je het fijnst aan mijn hulp?",
+      "uitleg": "naar complimenten vissen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan kun je het de volgende keer zelf.",
+      "uitleg": "afstandelijk."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-24",
+   "soort": "Lokzin",
+   "zin": "Echt weer hetzelfde probleem met de lokalen.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘weer hetzelfde’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "‘weer’ wijst op gedeukt vertrouwen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "versterkervraag; mist de herhaling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk lokaal?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is facilitair, niet ik.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet meer geloof dat het opgelost wordt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik regel het vandaag.",
+      "uitleg": "belofte voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dat begrijp ik.",
+      "uitleg": "erkennen, maar zonder vervolg."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er zijn nu eenmaal te weinig lokalen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-25",
+   "soort": "Lokzin",
+   "zin": "Mijn team vindt echt dat de vergaderingen korter moeten.",
+   "patroon": "Namens anderen",
+   "signaal": "Namens anderen: ‘mijn team vindt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor het team het belangrijkste?",
+      "uitleg": "eerst het belang van de groep waarvoor hij spreekt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "versterkervraag; komt aan bod, maar pas in de tweede stap."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe kort?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Korter kan niet met deze agenda.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat ze vóór vijf uur thuis kunnen zijn.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En voor jou zelf?",
+      "uitleg": "de vervolgvraag bij namens anderen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik de agenda korter.",
+      "uitleg": "oplossing voordat zijn eigen belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mensen willen dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vijf uur is toch geen kantoorbaan?",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-26",
+   "soort": "Lokzin",
+   "zin": "Ik zeg het maar gewoon: dit rooster is voor mij niet werkbaar.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘ik zeg het maar gewoon’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "ruimte geven voor wat moeite kost om te zeggen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "versterkervraag; mist de aankondiger."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat bedoel je met niet werkbaar?",
+      "uitleg": "preciseren zonder eerst ruimte te geven."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is wel volgens de regels gemaakt.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Ik heb drie dagen met tussenuren en kan niets afmaken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan haal ik de tussenuren weg.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel tussenuren?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Tussenuren zijn handig om na te kijken.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-27",
+   "soort": "Lokzin",
+   "zin": "Dat overleg is echt zinloos.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘zinloos’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "versterkervraag; ‘echt’ versterkt hier het oordeel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zitten er in dat overleg?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het overleg is door de directie ingesteld.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Als er besluiten worden genomen in plaats van dat alleen informatie wordt gedeeld.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik voor dat er een besluitenlijst komt.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang duurt het overleg?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Informatie delen is ook nuttig.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-28",
+   "soort": "Lokzin",
+   "zin": "Kun je echt even naar mijn rooster kijken?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘kun je’ (‘echt’ maakt het alleen dringender)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het je opleveren als ik ernaar kijk?",
+      "uitleg": "een verzoek; vraag waarvoor het is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "versterkervraag; er is geen bewijs of steun."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb echt geen tijd.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan weet ik of ik mijn stagebezoeken nog kan plannen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat geregeld is, wat is er dan anders?",
+      "uitleg": "de vervolgvraag bij een verzoek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kijk ik vanmiddag.",
+      "uitleg": "toezegging; het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel stagebezoeken?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Stagebezoeken kun je toch altijd plannen?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-29",
+   "soort": "Lokzin",
+   "zin": "De studenten zeggen dat het lokaal vanmiddag op slot zit.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een melding van een praktisch probleem",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Welk lokaal, en hoe laat moeten ze erin?",
+      "uitleg": "vraag wat je nodig hebt om het op te lossen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "versterkervraag bij een praktische melding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke studenten?",
+      "uitleg": "niet nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan moeten ze de conciërge bellen.",
+      "uitleg": "afwimpelen."
+     }
+    ]
+   },
+   "antwoord": "Lokaal 1.08, om half twee.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Ik regel dat de conciërge het opent en laat het je weten.",
+      "uitleg": "afronden met een toezegging."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat betekent dat voor jou?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het vaker op slot?",
+      "uitleg": "nuttig voor later, maar nu niet nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat hadden ze eerder kunnen melden.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VS-30",
+   "soort": "Lokzin",
+   "zin": "Echt, dit jaar moet de toetsplanning eindelijk op orde zijn.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar moet’, ‘eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘op orde’ voor je betekenen?",
+      "uitleg": "de lading wijst op eerdere pogingen; vraag naar de maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "versterkervraag; mist de lading van ‘eindelijk’."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat is er nu niet op orde?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zeg je elk jaar.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Dat elke toets drie maanden vooraf een zaal en surveillanten heeft.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik nu al de planning voor blok 3.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel toetsen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Drie maanden vooraf is niet realistisch.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  }
+ ]
+}

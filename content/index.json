@@ -1,5 +1,27 @@
 {
- "versie": "1.0",
+ "versie": "1.3",
+ "families": [
+  {
+   "code": "A",
+   "naam": "De oplossing staat al klaar"
+  },
+  {
+   "code": "B",
+   "naam": "Wat de ander níet wil"
+  },
+  {
+   "code": "C",
+   "naam": "Lading in de woorden"
+  },
+  {
+   "code": "D",
+   "naam": "Oordeel, regel en wie het zegt"
+  },
+  {
+   "code": "E",
+   "naam": "Vaag of uitgesteld"
+  }
+ ],
  "lessen": [
   {
    "id": "les1",
@@ -9,7 +31,23 @@
      "id": "belangpatronen",
      "titel": "Belangpatronen",
      "sets": [
-      "les1/verkleiner.json"
+      "les1/verkleiner.json",
+      "les1/verzoek.json",
+      "les1/middel.json",
+      "les1/voorkeur.json",
+      "les1/preciezemaat.json",
+      "les1/vermijding.json",
+      "les1/besluit.json",
+      "les1/verandering.json",
+      "les1/versterker.json",
+      "les1/aankondiger.json",
+      "les1/herhaling.json",
+      "les1/langgekoesterd.json",
+      "les1/oordeel.json",
+      "les1/moeten.json",
+      "les1/namensanderen.json",
+      "les1/vageaanduiding.json",
+      "les1/uitstel.json"
      ]
     }
    ]

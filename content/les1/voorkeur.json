@@ -1,0 +1,1688 @@
+{
+ "set": "voorkeur",
+ "titel": "Voorkeur boven iets anders",
+ "familie": "A",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-VO-01",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik geef liever les in de ochtend dan in de middag.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er voor jou in de ochtend wat in de middag niet werkt?",
+      "uitleg": "de vergelijking bevat het criterium; vraag ernaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ben je ’s middags moe?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vanaf hoe laat dan?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De ochtenden zijn het eerst vol.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "’s Ochtends zijn de studenten nog geconcentreerd.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik je hoorcolleges in de ochtend.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om concentratie?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met een goede werkvorm lukt het ’s middags ook.",
+      "uitleg": "advies dat zijn ervaring wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-02",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik wil liever één groot overleg dan drie kleine.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er bij één groot overleg wat bij drie kleine niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kost het je te veel tijd?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang moet dat grote overleg duren?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Grote overleggen zijn juist minder effectief.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Dan hoor ik alle teams tegelijk en hoef ik niet steeds hetzelfde uit te leggen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik één overleg van twee uur.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak moet je nu hetzelfde uitleggen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Herhalen hoort erbij als leidinggevende.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-03",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "We willen liever een maatwerktraining dan een open inschrijving.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er bij maatwerk wat bij een open inschrijving niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hebben jullie slechte ervaringen met open trainingen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel deelnemers?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Maatwerk is wel twee keer zo duur.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen we onze eigen casussen gebruiken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jullie belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik vooraf drie casussen op.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor casussen zijn dat?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Algemene casussen zijn vaak net zo leerzaam.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-04",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik ga liever naar de bergen dan naar het strand.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat heb je in de bergen wat je aan het strand niet hebt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vind je het strand te warm?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke bergen?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het strand is veel goedkoper.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   },
+   "antwoord": "In de bergen ben ik de hele dag in beweging.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan boeken we iets in Oostenrijk.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je wilt actief op vakantie?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Aan het strand kun je ook wandelen.",
+      "uitleg": "haar voorkeur wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-05",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik wil liever toetsen op papier dan digitaal.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er op papier wat digitaal niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je problemen gehad met het toetsprogramma?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Voor welke vakken?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De opleiding stapt juist over op digitaal.",
+      "uitleg": "beleid als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Op papier kunnen studenten tekeningen en berekeningen kwijt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik een uitzondering aan voor jouw vak.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat voor tekeningen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan in het programma ook met een tekentool.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-06",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "In plaats van mail wil ik verzoeken via een formulier.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘in plaats van’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er bij een formulier wat bij mail niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Krijg je te veel mail?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk formulier?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Docenten zijn aan mail gewend.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Bij een formulier staat alle informatie er in één keer in.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een formulier met verplichte velden.",
+      "uitleg": "oplossing op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat ontbreekt er nu vaak?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt ontbrekende informatie toch even navragen?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-07",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik werk liever voor een kleine organisatie dan voor een grote.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat vind je bij een kleine organisatie wat je bij een grote mist?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Had je een slechte ervaring bij je vorige werkgever?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe klein dan?",
+      "uitleg": "maat vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Grote organisaties betalen beter.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   },
+   "antwoord": "Bij een kleine organisatie zie je wat je werk oplevert.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je vacatures bij kleine bureaus.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om zichtbaarheid?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bij een grote organisatie kun je ook resultaat zien.",
+      "uitleg": "zijn voorkeur wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-08",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik heb liever een vaste roosterdag dan steeds wisselende dagen.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er bij een vaste dag wat bij wisselende dagen niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je meer voorspelbaarheid?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dag?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met al die deeltijders lukt een vaste dag niet.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen de docenten hun onderzoekstijd plannen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag: zijn eigen belang achter dat van de docenten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik woensdag vrij van onderwijs.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten doen onderzoek?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Onderzoekstijd kan ook in de vakanties.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-09",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "We hebben liever een vrouwelijke trainer.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een vrouwelijke trainer jullie bieden wat een mannelijke niet biedt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is de groep vooral vrouwelijk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je al iemand in gedachten?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Voor de inhoud maakt dat toch niet uit.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "De groep bestaat uit vrouwen die terugkeren na lang verlof en zich snel gepasseerd voelen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jullie belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik mijn collega Sandra voor.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel vrouwen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een goede trainer pakt dat ook als man goed op.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-10",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik wil liever één lange dag dan twee halve.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er bij één lange dag wat bij twee halve niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Woon je ver weg?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang is lang?",
+      "uitleg": "maat vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een lange dag is zwaar voor studenten.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan reis ik maar één keer en heb ik een dag over voor mijn promotie.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik al je uren op donderdag.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de reistijd?",
+      "uitleg": "samenvatting die het tweede punt mist."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je promotie is je eigen zaak.",
+      "uitleg": "afwijzend oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-11",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik eet liever thuis dan in een restaurant.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat heb je thuis wat je in een restaurant mist?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is het je te duur?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat wil je dan koken?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We gaan bijna nooit uit eten.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Thuis kunnen we rustig praten zonder lawaai om ons heen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kook ik zaterdag iets lekkers.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je houdt niet van drukte?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er zijn ook rustige restaurants.",
+      "uitleg": "haar voorkeur wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-12",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik wil de roosterwijzigingen liever bundelen dan los doorvoeren.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er bij bundelen wat bij los doorvoeren niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Krijg je klachten over te veel meldingen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Per week of per twee weken?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Docenten willen wijzigingen juist direct zien.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik controleren of de wijzigingen elkaar niet bijten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bundelen we vanaf nu per week.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak bijten ze elkaar nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat controleert het systeem toch zelf?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-13",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik werk liever met kleine groepen dan met hoorcolleges.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat lukt er in kleine groepen wat in een hoorcollege niet lukt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vind je hoorcolleges saai?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe klein moeten de groepen zijn?",
+      "uitleg": "maat vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Hoorcolleges zijn efficiënter.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   },
+   "antwoord": "In kleine groepen zie ik wie het niet begrijpt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan splits ik je hoorcollege in vier werkgroepen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om overzicht?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten zelf aangeven als ze het niet snappen.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-14",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik heb liever dat jij het met de docent bespreekt in plaats van ik.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … in plaats van’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er als ik het bespreek wat bij jou niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Zie je op tegen dat gesprek?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer moet het gesprek plaatsvinden?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is jouw verantwoordelijkheid als teamleider.",
+      "uitleg": "afwijzen op rolverdeling."
+     }
+    ]
+   },
+   "antwoord": "Jij kunt uitleggen waarom het rooster zo in elkaar zit.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik volgende week een gesprek met hem.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de inhoudelijke uitleg?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die uitleg kan ik jou ook geven.",
+      "uitleg": "zijn voorkeur wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-15",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "We doen liever praktijkopdrachten dan rollenspellen.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er bij praktijkopdrachten wat bij rollenspellen niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vinden jullie mensen rollenspellen eng?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel opdrachten?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Rollenspellen zijn juist het meest effectief.",
+      "uitleg": "tegenspreken met eigen deskundigheid."
+     }
+    ]
+   },
+   "antwoord": "Dan oefenen ze met hun echte gesprekspartners in plaats van met collega’s.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jullie belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik opdrachten voor tussen de sessies.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Met welke gesprekspartners?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met collega’s oefenen is veiliger.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-16",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik fiets liever naar mijn werk dan dat ik met de auto ga.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat heb je op de fiets wat je in de auto mist?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Sta je vaak in de file?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe ver is het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met dit weer zou ik toch de auto nemen.",
+      "uitleg": "advies."
+     }
+    ]
+   },
+   "antwoord": "Op de fiets kom ik tot rust na een drukke dag.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan moet je een goede regenbroek kopen.",
+      "uitleg": "advies op het middel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je hebt drukke dagen?",
+      "uitleg": "label op een bijzin."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Rust kun je ook thuis vinden.",
+      "uitleg": "zijn voorkeur wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-17",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik wil de herkansing liever in week 10 dan in week 2 van het volgende blok.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er in week 10 wat in week 2 niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je in week 2 al nieuwe vakken?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dag in week 10?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Week 10 is al overvol met tentamens.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dan hebben studenten de stof nog vers.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een zaal in week 10.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten herkansen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten kunnen de stof toch herhalen?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-18",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik wil liever een tweedehands auto dan een nieuwe.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat heeft een tweedehands auto wat een nieuwe niet heeft?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vind je een nieuwe te duur?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk merk?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met tweedehands koop je andermans problemen.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   },
+   "antwoord": "Dan blijft er geld over voor de verbouwing.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik naar occasions onder de tienduizend.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel kost de verbouwing?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De verbouwing kan toch nog wel even wachten?",
+      "uitleg": "haar prioriteit wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-19",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik bespreek dit liever persoonlijk dan in de groep.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er persoonlijk wat in de groep niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is het gevoelig?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer heb je tijd?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het gaat toch iedereen aan?",
+      "uitleg": "tegenargument."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik ook zeggen wat ik er zelf lastig aan vind.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik morgen een half uur met je.",
+      "uitleg": "toezegging; prima, maar het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat vind je er lastig aan?",
+      "uitleg": "inhoud; je springt over het belang heen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "In de groep is iedereen ook eerlijk.",
+      "uitleg": "zijn voorkeur wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-20",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik wil liever een stabiel rooster dan een perfect rooster.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat levert een stabiel rooster op wat een perfect rooster niet oplevert?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Zijn er veel wijzigingen geweest?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen mag het hebben?",
+      "uitleg": "maat vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een goed rooster is allebei.",
+      "uitleg": "zijn keuze wegredeneren."
+     }
+    ]
+   },
+   "antwoord": "Docenten kunnen hun privéleven rond een stabiel rooster plannen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag: zijn eigen belang achter dat van de docenten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bevries ik het rooster na week 2.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de docenten?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Privé moet zich aanpassen aan het werk.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-21",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik wil liever een korte sessie per week dan één hele dag.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat werkt er bij korte sessies wat bij een hele dag niet werkt?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hebben jullie het te druk voor een hele dag?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Op welke dag?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met korte sessies verlies je tijd aan opstarten.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen mensen tussendoor oefenen en het meteen toepassen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jullie belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik er zes sessies van een uur van.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak kunnen ze oefenen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Toepassen kan ook na een hele dag.",
+      "uitleg": "haar voorkeur wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-22",
+   "soort": "Voorkeur boven iets anders",
+   "zin": "Ik heb liever vrijdagmiddag vrij dan maandagochtend.",
+   "patroon": "Voorkeur boven iets anders",
+   "signaal": "Voorkeur: ‘liever … dan …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat levert vrijdagmiddag je op wat maandagochtend niet oplevert?",
+      "uitleg": "vraagt naar het criterium in de vergelijking."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ga je in het weekend vaak weg?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vanaf hoe laat op vrijdag?",
+      "uitleg": "uitvoering vóór criterium."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vrijdagmiddag vraagt iedereen.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik op vrijdag mijn week afronden en heb ik een echt weekend.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "de vervolgvraag bij een voorkeur."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je laatste les op vrijdag om twaalf uur.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je wilt de week afronden?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een week afronden kan ook op donderdag.",
+      "uitleg": "zijn voorkeur wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-23",
+   "soort": "Lokzin",
+   "zin": "Ik stop liever nu met de werkgroep dan later.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik stop’ (‘liever … dan’ is hier bijzaak)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dat is een duidelijke keuze. Hoe ben je daartoe gekomen?",
+      "uitleg": "eerst erkennen, dan naar de afweging."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er bij nu stoppen wat bij later stoppen niet werkt?",
+      "uitleg": "voorkeurvraag; mist dat het besluit al genomen is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Weet je het zeker?",
+      "uitleg": "gesloten; zaait twijfel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Maak het jaar toch af.",
+      "uitleg": "ompraten."
+     }
+    ]
+   },
+   "antwoord": "Ik merk dat ik er niet meer met plezier naartoe ga.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou er moeten veranderen om je te laten blijven?",
+      "uitleg": "open, maar verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je hebt geen plezier meer?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Plezier is niet altijd het belangrijkste.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-24",
+   "soort": "Lokzin",
+   "zin": "Zet mijn mentoruur liever op dinsdag dan op woensdag; zo staat het in mijn taakbrief.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een afspraak die al vastligt",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Welk uur op dinsdag staat er in je taakbrief?",
+      "uitleg": "feitelijke afspraak; vraag wat je nodig hebt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er op dinsdag wat op woensdag niet werkt?",
+      "uitleg": "voorkeurvraag bij een vaststaande afspraak."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom staat dat in je taakbrief?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat moet je eerst met je teamleider afstemmen.",
+      "uitleg": "doorverwijzen zonder reden."
+     }
+    ]
+   },
+   "antwoord": "Het vierde uur.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan zet ik het op dinsdag het vierde uur en stuur ik je een bevestiging.",
+      "uitleg": "afronden en bevestigen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is daar voor jou belangrijk aan?",
+      "uitleg": "belangvraag zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kan woensdag echt niet meer?",
+      "uitleg": "terugkomen op een afspraak die vastligt."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Taakbrieven kloppen vaak niet.",
+      "uitleg": "twijfel zaaien."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-25",
+   "soort": "Lokzin",
+   "zin": "Ik zeg het steeds: liever geen lessen na vijven.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘ik zeg het steeds’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat je het steeds opnieuw moet zeggen?",
+      "uitleg": "‘steeds’ wijst op gedeukt vertrouwen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er vóór vijven wat erna niet werkt?",
+      "uitleg": "voorkeurvraag; mist de herhaling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak staat er nog iets na vijven?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat heb ik de vorige keer toch aangepast?",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik het gevoel heb dat er niet naar me geluisterd wordt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het nu anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik zet het nu meteen in je voorkeuren.",
+      "uitleg": "oplossing voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dat spijt me.",
+      "uitleg": "erkennen, maar het gesprek stopt."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er zijn nu eenmaal veel docenten met wensen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-26",
+   "soort": "Lokzin",
+   "zin": "Eerlijk gezegd werk ik liever niet met dat team.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘eerlijk gezegd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "ruimte geven voor wat moeite kost om te zeggen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er bij andere teams wat bij dit team niet werkt?",
+      "uitleg": "voorkeurvraag; mist de aankondiger."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Met wie heb je problemen?",
+      "uitleg": "personen zoeken; kan als druk voelen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt niet altijd kiezen met wie je werkt.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Ik word in dat team steeds gepasseerd bij beslissingen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je volgend blok in een ander team.",
+      "uitleg": "oplossing voordat je weet wat hij nodig heeft."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie passeert je?",
+      "uitleg": "personen zoeken."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Misschien moet je je beter laten horen.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-27",
+   "soort": "Lokzin",
+   "zin": "Vroeger was het rooster beter.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘vroeger’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘vroeger’ wijst op een verandering die iets heeft weggenomen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkte er vroeger wat nu niet werkt?",
+      "uitleg": "vergelijkingsvraag; dicht bij, maar gaat niet naar de verandering zelf."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang geleden?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het huidige rooster heeft minder tussenuren.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "We hadden toen vaste lesdagen, nu wisselt het elk blok.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan geef ik je vaste dagen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om voorspelbaarheid?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wisselende dagen zijn eerlijker voor iedereen.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-28",
+   "soort": "Lokzin",
+   "zin": "We moeten het in de ochtend doen in plaats van in de middag.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: ‘we moeten’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het in de middag gaat?",
+      "uitleg": "‘moeten’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er in de ochtend wat in de middag niet werkt?",
+      "uitleg": "voorkeurvraag; dicht bij, maar mist de regel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heeft dat bepaald?",
+      "uitleg": "gezag ter discussie."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De middag is al gepland.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan zijn de gastdocenten uit het werkveld er niet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan verplaats ik het naar de ochtend.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel gastdocenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Gastdocenten kunnen zich toch aanpassen?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-29",
+   "soort": "Lokzin",
+   "zin": "Iedereen heeft liever online les.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘iedereen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "‘iedereen’ zoekt steun; haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er online wat op locatie niet werkt?",
+      "uitleg": "voorkeurvraag; mist de versterker."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie is iedereen?",
+      "uitleg": "technisch juist, maar kan als aanval voelen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is niet wat de enquête laat zien.",
+      "uitleg": "tegenspreken met bewijs."
+     }
+    ]
+   },
+   "antwoord": "Mijn studenten komen steeds minder naar de colleges op locatie.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik jouw colleges online.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel komen er nog?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Opkomst is de verantwoordelijkheid van studenten.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VO-30",
+   "soort": "Lokzin",
+   "zin": "Ik kies liever later, als ik meer weet.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘later’, ‘als ik meer weet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er bij later kiezen wat bij nu kiezen niet werkt?",
+      "uitleg": "voorkeurvraag; mist het uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer dan?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Als je wacht, is het beste blok weg.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of mijn tweede vak volgend jaar doorgaat.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan houd ik twee opties voor je vast.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk vak?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat weet niemand nu, dus kies maar gewoon.",
+      "uitleg": "de twijfel wegzetten."
+     }
+    ]
+   }
+  }
+ ]
+}

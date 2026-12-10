@@ -1,0 +1,1688 @@
+{
+ "set": "oordeel",
+ "titel": "Oordeel zonder maatstaf",
+ "familie": "D",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-OO-01",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Dit rooster is slecht.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘slecht’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "het oordeel verbergt een maatstaf; vraag ernaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er slecht aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Gaat het om de tussenuren?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het voldoet aan alle eisen.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als mijn lessen per vak op dezelfde dag staan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je vakken per dag bij elkaar.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel vakken heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is voor andere docenten weer onhandig.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-02",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die nieuwe procedure is onwerkbaar.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘onwerkbaar’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél werkbaar maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Welk deel is onwerkbaar?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kost het te veel tijd?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De procedure is door de directie vastgesteld.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Als ik wijzigingen in één keer kan doorgeven in plaats van per docent.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een bulkformulier.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen geef je door?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Per docent is juist zorgvuldiger.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-03",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die vorige training had geen enkele waarde.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘geen enkele waarde’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een training voor jullie wél waardevol maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat was er mis mee?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie gaf die training?",
+      "uitleg": "personen zoeken."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bij mij zal dat anders zijn.",
+      "uitleg": "jezelf verkopen."
+     }
+    ]
+   },
+   "antwoord": "Als mensen er de volgende dag mee aan de slag kunnen in hun eigen werk.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zouden jullie merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik het volledig praktijkgericht.",
+      "uitleg": "ontwerpen voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat doen ze nu de volgende dag?",
+      "uitleg": "je blijft bij de huidige situatie."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Toepassen is ook de verantwoordelijkheid van deelnemers.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-04",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die bank is echt lelijk.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘lelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een bank voor jou wél mooi maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat vind je er lelijk aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ligt het aan de kleur?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Hij zit anders heerlijk.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Iets lichters, met hout, zodat de kamer ruimer lijkt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het goed is?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan gaan we zaterdag naar de meubelzaak.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk hout?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Smaken verschillen nu eenmaal.",
+      "uitleg": "afdoen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-05",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Dat overleg is zinloos.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘zinloos’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél zinvol maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom vind je dat?",
+      "uitleg": "waarom-vraag; lokt verdediging uit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Duurt het te lang?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het overleg is verplicht.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Als we er besluiten nemen in plaats van alleen informatie te horen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik een besluitenlijst voor.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang duurt het overleg?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Informatie is ook nuttig.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-06",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die lokaalindeling is onlogisch.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘onlogisch’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél logisch maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er onlogisch aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Moet je te veel lopen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De indeling is op capaciteit gebaseerd.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als mijn practicum naast het lab staat waar de spullen liggen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je practicum naast het lab.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe ver is het nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een beetje lopen is gezond.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-07",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Dit voorstel is niet te doen.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘niet te doen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél haalbaar maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er niet te doen?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je te weinig mensen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Andere teams doen het ook.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   },
+   "antwoord": "Als de invoering een blok later begint, na de accreditatie.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het haalbaar is?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan schuif ik de invoering een blok op.",
+      "uitleg": "toezegging voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer is de accreditatie?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Accreditatie en invoering kunnen best samen.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-08",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die nieuwe app is waardeloos.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘waardeloos’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou de app voor jou wél bruikbaar maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er niet?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Loopt hij vast?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De app is net gelanceerd.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als ik in één scherm alle wijzigingen van vandaag zie.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik die functie aan bij de leverancier.",
+      "uitleg": "actie voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen zijn het per dag?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan de app over een paar versies.",
+      "uitleg": "uitstel als antwoord."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-09",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Dat restaurant was slecht.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘slecht’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat had het voor jou wél goed gemaakt?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat was er slecht?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Was het eten koud?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik vond het juist lekker.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Als we een rustig tafeltje hadden gehad om te praten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat een restaurant goed is voor jou?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kies ik de volgende keer.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het was te druk?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt niet alles hebben.",
+      "uitleg": "afdoen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-10",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Dat toetsprogramma is niet gebruiksvriendelijk.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘niet gebruiksvriendelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél gebruiksvriendelijk maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er niet gebruiksvriendelijk aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je de training gevolgd?",
+      "uitleg": "verwijt in vraagvorm."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten vinden het prima.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Als ik vragen van vorig jaar kan hergebruiken zonder alles opnieuw in te voeren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik een importfunctie aan.",
+      "uitleg": "actie voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel vragen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Opnieuw invoeren is een goed moment om ze te verbeteren.",
+      "uitleg": "zijn probleem wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-11",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Jullie offerte is te vaag.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘te vaag’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou de offerte voor jou wél concreet genoeg maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er vaag aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Mis je de prijs per deelnemer?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is een standaardofferte.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als er per sessie staat wat mensen daarna kunnen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat dat genoeg is voor je directie?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik een nieuwe offerte met leerdoelen.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel sessies zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De leerdoelen staan in het programma.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-12",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die vakantie was een mislukking.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘een mislukking’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een vakantie voor jou wél geslaagd maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat ging er mis?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Was het het weer?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik vond het juist leuk.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Als we niet elke dag een nieuwe plek hadden hoeven zoeken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het geslaagd is?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan boeken we de volgende keer één plek.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel plekken waren het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Rondreizen is juist avontuurlijk.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-13",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "De communicatie vanuit het roosterbureau is slecht.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘slecht’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er slecht aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Mis je mails?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We sturen alles via de nieuwsbrief.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als ik bij een wijziging meteen hoor wat het voor mijn team betekent.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik wijzigingen per team.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Teamleiders moeten zelf de nieuwsbrief lezen.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-14",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Het nieuwe werkgroepformat werkt niet.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘werkt niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél laten werken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er niet?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zijn de groepen te groot?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het format is landelijk ingevoerd.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Als studenten de opdracht vooraf hebben gelezen, zodat we kunnen bespreken in plaats van uitleggen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik de studenten een herinnering.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten lezen het nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten lezen nu eenmaal niet.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-15",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die verdeling van de surveillances is oneerlijk.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘oneerlijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél eerlijk maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er oneerlijk aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb jij er meer dan anderen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen heeft er twee.",
+      "uitleg": "tegenspreken met feiten."
+     }
+    ]
+   },
+   "antwoord": "Als de avondsurveillances eerlijk rouleren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het eerlijk is?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een rooster voor de avonden.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel avonden zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Avonden zijn juist rustig.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-16",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die evaluatieformulieren zeggen niks.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘zeggen niks’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou een evaluatie voor jullie wél zinvol maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat staat erin?",
+      "uitleg": "je blijft bij het huidige formulier."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vullen mensen ze niet in?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is een standaardformulier.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als we zien of mensen het geleerde ook toepassen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan voeg ik na een maand een vervolgmeting toe.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel formulieren komen terug?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Toepassing kun je niet meten.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-17",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Het rooster van blok 2 was een ramp.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘een ramp’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het rooster voor jou wél goed maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat ging er mis?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kwam het door de wijzigingen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er waren dat blok veel zieken.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als ik aan het begin van het blok weet hoe mijn hele blok eruitziet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan publiceer ik blok 3 in één keer.",
+      "uitleg": "toezegging voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen waren er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een rooster ligt nooit helemaal vast.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-18",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Dat feest was saai.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘saai’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat had het voor jou wél leuk gemaakt?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat was er saai?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kende je niemand?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik vond het gezellig.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Als er gedanst was in plaats van alleen gepraat.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat een feest goed is?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan gaan we volgende keer naar een dansavond.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang bleven we?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Praten is toch ook leuk?",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-19",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Dat dashboard is onbruikbaar.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘onbruikbaar’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er onbruikbaar aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Staan er te veel gegevens in?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het dashboard is door ICT ontworpen.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Als ik per docent de inzet tegenover de aanstelling zie.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan voeg ik die kolom toe.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kun je in de oude lijst ook zien.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-20",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die vergaderingen zijn te lang.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘te lang’ (vergeleken met wat?)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél een goed overleg maken?",
+      "uitleg": "‘te lang’ verbergt een maatstaf; vraag ernaar."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang duren ze nu?",
+      "uitleg": "maat; je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe kort wil je ze?",
+      "uitleg": "onderhandelen over de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er moet nu eenmaal veel besproken worden.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Als de punten die mij aangaan aan het begin staan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik jouw punten bovenaan.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke punten gaan jou aan?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt toch na je punten weggaan?",
+      "uitleg": "afdoen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-21",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "Die film was onzin.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘onzin’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat had hem voor jou wél de moeite waard gemaakt?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat was er onzinnig aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vond je het verhaal ongeloofwaardig?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Hij kreeg anders goede recensies.",
+      "uitleg": "tegenspreken met bewijs."
+     }
+    ]
+   },
+   "antwoord": "Als de personages echt iets hadden moeten kiezen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat een film werkt voor jou?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kies jij de volgende.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke personages?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is maar een film.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-22",
+   "soort": "Oordeel zonder maatstaf",
+   "zin": "De herkansingsregeling is onrechtvaardig.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘onrechtvaardig’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou de regeling voor jou wél rechtvaardig maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er onrechtvaardig aan?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Gaat het om de deeltijders?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De regeling is door de examencommissie vastgesteld.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Als studenten met een geldige reden voor afwezigheid niet tot het volgende blok hoeven te wachten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik een extra herkansingsmoment voor.",
+      "uitleg": "oplossing voordat de maatstaf toetsbaar is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten gaat het om?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Regels zijn regels.",
+      "uitleg": "afdoen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-23",
+   "soort": "Lokzin",
+   "zin": "Goed werk, het rooster ziet er prima uit.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een compliment",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dank je! Moet ik nog iets aanpassen?",
+      "uitleg": "bedanken en kort controleren."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "oordeelvraag bij een positief oordeel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat vind je er goed aan?",
+      "uitleg": "naar complimenten vissen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het was ook veel werk.",
+      "uitleg": "jezelf centraal zetten."
+     }
+    ]
+   },
+   "antwoord": "Nee, alles klopt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn, dan publiceer ik het vandaag.",
+      "uitleg": "afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Weet je het zeker?",
+      "uitleg": "onnodige twijfel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Volgende keer mag je het zelf doen.",
+      "uitleg": "afstandelijk."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-24",
+   "soort": "Lokzin",
+   "zin": "Dat kan niet: twee groepen in één lokaal.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet kunnen: ‘dat kan niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het toch zo gaat?",
+      "uitleg": "‘kan niet’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het voor jou wél werkbaar maken?",
+      "uitleg": "oordeelvraag; dicht bij, maar mist de regel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe groot zijn de groepen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het moet nu eenmaal even.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Dan zijn er niet genoeg plaatsen en moeten studenten staan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten en niet kunnen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik een tweede lokaal.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel plaatsen zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een uurtje staan is toch niet erg?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-25",
+   "soort": "Lokzin",
+   "zin": "Het lokaal is te klein: er zijn vijfentwintig plaatsen en ik heb dertig studenten.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: ‘te klein’ is hier een feit met een maat erbij",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan zoek ik een lokaal met minstens dertig plaatsen. Op welke momenten?",
+      "uitleg": "de maatstaf is al gegeven; vraag wat je nodig hebt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "oordeelvraag; de maatstaf staat er al."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom zijn het er dertig?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er komen er toch nooit dertig.",
+      "uitleg": "haar gegevens wegzetten."
+     }
+    ]
+   },
+   "antwoord": "Dinsdag het derde en vierde uur.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Ik zoek er een en laat het je vandaag weten.",
+      "uitleg": "afronden met een toezegging."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zal ik ook de andere dagen bekijken?",
+      "uitleg": "aanbod zonder vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan moeten er maar een paar staan.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-26",
+   "soort": "Lokzin",
+   "zin": "Sinds de nieuwe planner is de lokaalbezetting slechter.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘sinds’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er sinds de nieuwe planner veranderd?",
+      "uitleg": "‘sinds’ wijst op een verandering; die gaat voor het oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "oordeelvraag; mist de verandering."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie is de nieuwe planner?",
+      "uitleg": "personen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De nieuwe planner werkt heel hard.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Vroeger kreeg ik vaste lokalen; nu wisselt het elke week.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik om vaste lokalen voor je.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel lokalen heb je gehad?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wisselen is nu eenmaal efficiënter.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-27",
+   "soort": "Lokzin",
+   "zin": "Dat plan is slecht; we doen het niet.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘we doen het niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Helder. Hoe zijn jullie tot dat besluit gekomen?",
+      "uitleg": "het besluit weegt zwaarder dan het oordeel; eerst erkennen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het plan voor jullie wél goed maken?",
+      "uitleg": "oordeelvraag; voelt als ompraten na een besluit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heeft dat besloten?",
+      "uitleg": "personen zoeken."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het plan is goed doordacht.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Het kost elk team twee extra overleggen per maand, en die tijd is er niet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als het één overleg wordt, doen jullie dan wel mee?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel teams zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die tijd moet je gewoon maken.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-28",
+   "soort": "Lokzin",
+   "zin": "Eerlijk gezegd vind ik het nieuwe beleid niet goed.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘eerlijk gezegd’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar wringt het?",
+      "uitleg": "de aankondiger vraagt eerst ruimte."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het beleid voor jou wél goed maken?",
+      "uitleg": "oordeelvraag; mist de ruimte die de aankondiger vraagt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk deel van het beleid?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het beleid is al besloten.",
+      "uitleg": "afsluiten."
+     }
+    ]
+   },
+   "antwoord": "Ik heb het gevoel dat er niet naar het werkveld is geluisterd.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zorg ik dat het werkveld wordt gehoord.",
+      "uitleg": "belofte die je misschien niet kunt waarmaken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie uit het werkveld?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het werkveld is wel geraadpleegd.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-29",
+   "soort": "Lokzin",
+   "zin": "Een halfuur pauze is te kort; ik wil drie kwartier.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘drie kwartier’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er in die drie kwartier gebeuren?",
+      "uitleg": "de maat is gegeven; vraag naar de afhankelijkheid."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het voor jou wél goed maken?",
+      "uitleg": "oordeelvraag; de maatstaf staat er al."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom drie kwartier?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een halfuur is de norm.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dan kan ik tussen de locaties reizen en nog iets eten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik de pauze drie kwartier.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang is de reistijd?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Eten kan ook onderweg.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-OO-30",
+   "soort": "Lokzin",
+   "zin": "Ik weet nog niet of het voorstel goed is; ik kom erop terug.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘ik kom erop terug’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou het voorstel voor jou wél goed maken?",
+      "uitleg": "oordeelvraag; dicht bij, maar mist het uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer hoor ik het?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het voorstel is echt goed.",
+      "uitleg": "overtuigen."
+     }
+    ]
+   },
+   "antwoord": "Of mijn docenten er niet te veel extra werk door krijgen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan reken ik het extra werk voor je uit.",
+      "uitleg": "oplossing voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een beetje extra werk kan iedereen aan.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  }
+ ]
+}

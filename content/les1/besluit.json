@@ -1,0 +1,1688 @@
+{
+ "set": "besluit",
+ "titel": "Besluit of nee",
+ "familie": "B",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-BS-01",
+   "soort": "Besluit of nee",
+   "zin": "Ik stop na dit blok als mentor.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik stop’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dat is een duidelijke keuze. Hoe ben je daartoe gekomen?",
+      "uitleg": "eerst erkennen, dan naar de afweging."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Komt het door de extra uren?",
+      "uitleg": "vermoeden over de reden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Weet je het zeker?",
+      "uitleg": "gesloten; zaait twijfel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Jammer, je studenten zijn juist zo blij met je.",
+      "uitleg": "ompraten met een compliment."
+     }
+    ]
+   },
+   "antwoord": "Ik merk dat ik de tijd niet heb om het goed te doen naast mijn vakken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als ik je uren verhoog, blijf je dan?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om tijd?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mentoraat hoeft niet perfect.",
+      "uitleg": "zijn afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-02",
+   "soort": "Besluit of nee",
+   "zin": "We gaan het nieuwe rooster dit jaar niet invoeren.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘we gaan het niet doen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Helder. Wat heeft de doorslag gegeven?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet? Het was bijna klaar.",
+      "uitleg": "waarom-vraag met eigen belang erin."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is er weerstand bij de docenten?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan is al het werk voor niets geweest.",
+      "uitleg": "jouw teleurstelling centraal zetten."
+     }
+    ]
+   },
+   "antwoord": "De opleiding krijgt volgend jaar een nieuw curriculum; dan moeten we toch opnieuw beginnen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we nu verdergaan?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kunnen we niet een deel alvast invoeren?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om het nieuwe curriculum?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het curriculum verandert toch elk jaar wel iets.",
+      "uitleg": "zijn afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-03",
+   "soort": "Besluit of nee",
+   "zin": "We gaan niet met jullie in zee.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘we gaan niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dank voor je duidelijkheid. Hoe zijn jullie tot die keuze gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat kan ik doen om jullie nog te overtuigen?",
+      "uitleg": "het besluit niet respecteren."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Was onze prijs te hoog?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan missen jullie wel de beste training in de regio.",
+      "uitleg": "druk en eigenwaan."
+     }
+    ]
+   },
+   "antwoord": "Een andere aanbieder kan het binnen ons bestaande programma geven.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jullie belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als wij het ook binnen jullie programma geven, kijken jullie dan nog eens?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke aanbieder is het?",
+      "uitleg": "nieuwsgierigheid die niet helpt."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kunnen wij ook; dat hadden jullie moeten vragen.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-04",
+   "soort": "Besluit of nee",
+   "zin": "Ik ga niet mee naar de bruiloft van je collega.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik ga niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Oké. Hoe ben je tot die keuze gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag; lokt verdediging uit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vind je mijn collega’s niet leuk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Maar ik heb al gezegd dat we samen komen.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Ik ken er niemand en ik wil dat weekend eindelijk de tuin doen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we dit oplossen?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als ik het eerste uur bij je blijf, ga je dan wel mee?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de tuin?",
+      "uitleg": "samenvatting die de helft mist."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De tuin kan toch ook een ander weekend?",
+      "uitleg": "haar afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-05",
+   "soort": "Besluit of nee",
+   "zin": "Ik doe niet meer mee aan de toetscommissie.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik doe niet meer mee’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dat is duidelijk. Hoe ben je daartoe gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; mist dat het besluit al genomen is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is er iets gebeurd in de commissie?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Maar wie moet het dan doen?",
+      "uitleg": "jouw probleem centraal zetten."
+     }
+    ]
+   },
+   "antwoord": "Mijn adviezen worden toch steeds genegeerd.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou er moeten veranderen om je te laten blijven?",
+      "uitleg": "open, maar verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke adviezen zijn genegeerd?",
+      "uitleg": "inhoud; je opent een discussie over het verleden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zo werkt een commissie nu eenmaal.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-06",
+   "soort": "Besluit of nee",
+   "zin": "Ik stop met hardlopen.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik stop’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Oké. Hoe ben je daartoe gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je een blessure?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Maar je was net zo goed bezig!",
+      "uitleg": "ompraten met enthousiasme."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je moet gewoon even doorbijten.",
+      "uitleg": "advies dat het besluit negeert."
+     }
+    ]
+   },
+   "antwoord": "Mijn knie protesteert na elke training.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ga eens naar een fysiotherapeut.",
+      "uitleg": "advies voordat je weet wat hij wil."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang heb je die klachten al?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een beetje pijn hoort erbij.",
+      "uitleg": "zijn klacht wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-07",
+   "soort": "Besluit of nee",
+   "zin": "We stoppen met de pilot.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘we stoppen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Helder. Wat heeft de doorslag gegeven?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom? We zitten pas halverwege.",
+      "uitleg": "waarom-vraag met tegenargument."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waren de resultaten tegenvallend?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan hebben we die uren voor niets gestoken.",
+      "uitleg": "jouw teleurstelling centraal zetten."
+     }
+    ]
+   },
+   "antwoord": "De docenten ervaren te veel extra werk voor te weinig opbrengst.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we het nu afronden?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kunnen we het niet nog één blok proberen?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel extra werk was het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Docenten klagen bij elke verandering.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-08",
+   "soort": "Besluit of nee",
+   "zin": "Ik neem die extra taak niet aan.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik neem het niet aan’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Duidelijk. Hoe ben je tot dat besluit gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen doen?",
+      "uitleg": "vermijdingsvraag; mist het besluit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je het te druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De teamleider rekent wel op je.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Ik zit al drie maanden boven mijn uren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe dit nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als er iets anders van je bord gaat, wil je dan wel?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel uren zit je erboven?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen zit weleens boven zijn uren.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-09",
+   "soort": "Besluit of nee",
+   "zin": "We stoppen na deze module met het traject.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘we stoppen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dank je voor de duidelijkheid. Hoe zijn jullie daartoe gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waren jullie niet tevreden?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kunnen we niet nog één module afmaken?",
+      "uitleg": "het besluit niet respecteren."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Juist de volgende module brengt alles samen.",
+      "uitleg": "ompraten."
+     }
+    ]
+   },
+   "antwoord": "We moeten bezuinigen, en scholing is als eerste geschrapt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jullie belangrijk in hoe we het traject nu afronden?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik kan de laatste module tegen een lagere prijs geven.",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel moet er bezuinigd worden?",
+      "uitleg": "maat; gaat jou niet aan."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bezuinigen op scholing is kortzichtig.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-10",
+   "soort": "Besluit of nee",
+   "zin": "Ik geef volgend jaar geen les meer aan de deeltijd.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik geef geen les meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Helder. Wat heeft de doorslag gegeven?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; mist dat het besluit al genomen is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zijn de avonden te zwaar?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar hebben we je juist voor aangenomen.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Ik wil mijn avonden vrijhouden voor mijn gezin.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we dit overdragen?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als ik je één avond per week geef, is dat dan te doen?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om je gezin?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Andere collega’s met een gezin doen het ook.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-11",
+   "soort": "Besluit of nee",
+   "zin": "We gaan dit jaar niet op wintersport.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘we gaan niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Oké. Hoe ben je tot die keuze gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Maar we gaan toch altijd?",
+      "uitleg": "tegenwerpen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is het te duur?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De kinderen rekenen erop.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Ik wil dat geld liever gebruiken voor de nieuwe keuken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we het nu doen?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "En als we een kortere wintersport doen?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel kost de keuken?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De keuken kan toch nog wel een jaar wachten?",
+      "uitleg": "haar afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-12",
+   "soort": "Besluit of nee",
+   "zin": "Ik ga niet naar die heidag.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik ga niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Oké. Hoe ben je daartoe gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag; lokt verdediging uit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is er gedoe in het team?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het wordt juist heel leuk.",
+      "uitleg": "ompraten."
+     }
+    ]
+   },
+   "antwoord": "Die dag is de enige mogelijkheid om met mijn stagebedrijf te praten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe dit nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kun je het stagebedrijf niet verzetten?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk stagebedrijf?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De heidag is wel verplicht.",
+      "uitleg": "regel als druk."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-13",
+   "soort": "Besluit of nee",
+   "zin": "We nemen de toetsplanning niet over.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘we nemen het niet over’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Helder. Hoe zijn jullie tot dat besluit gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zouden jullie in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; mist het besluit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hebben jullie er geen tijd voor?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is al besloten door de directie.",
+      "uitleg": "gezag als druk."
+     }
+    ]
+   },
+   "antwoord": "We hebben niemand in het team die die kennis heeft.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we nu verdergaan?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als ik iemand van jullie opleid, nemen jullie het dan wel over?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om kennis?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die kennis kun je toch opdoen?",
+      "uitleg": "zijn afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-14",
+   "soort": "Besluit of nee",
+   "zin": "Ik kom niet meer naar de pubquiz.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik kom niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Oké. Hoe ben je daartoe gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er gebeurd?",
+      "uitleg": "veranderingsvraag; dicht bij, maar zoekt een incident."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je ruzie met iemand?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Maar we hebben je nodig voor de muziekvragen!",
+      "uitleg": "ompraten."
+     }
+    ]
+   },
+   "antwoord": "Het wordt elke keer later en ik moet om zes uur op.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als we om negen uur beginnen, kom je dan wel?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe laat wordt het meestal?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Eén keer laat naar bed kan toch wel?",
+      "uitleg": "zijn afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-15",
+   "soort": "Besluit of nee",
+   "zin": "Ik werk niet meer mee aan die roosterwijziging.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik werk niet meer mee’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dat is duidelijk. Hoe ben je daartoe gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er aan de hand?",
+      "uitleg": "open, maar zonder erkenning."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je boos?",
+      "uitleg": "vermoeden over een gevoel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het rooster is al gepubliceerd.",
+      "uitleg": "het besluit negeren."
+     }
+    ]
+   },
+   "antwoord": "Het is de derde wijziging dit blok, en elke keer moet ik mijn stage-afspraken verzetten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik beloof dat het de laatste keer is.",
+      "uitleg": "belofte om het besluit te kantelen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel afspraken moet je verzetten?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Stage-afspraken zijn toch flexibel?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-16",
+   "soort": "Besluit of nee",
+   "zin": "We kiezen voor een online training in plaats van jouw klassikale aanbod.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘we kiezen voor …’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dank je. Hoe zijn jullie tot die keuze gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat werkt er online wat klassikaal niet werkt?",
+      "uitleg": "voorkeurvraag; mist dat het besluit al genomen is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is online goedkoper?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Online beklijft veel minder.",
+      "uitleg": "ompraten met eigen deskundigheid."
+     }
+    ]
+   },
+   "antwoord": "Onze mensen werken op vier locaties; samenkomen kost te veel reistijd.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jullie belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik kan ook online lesgeven; zullen we dat proberen?",
+      "uitleg": "aanbod voordat je weet wat er nodig is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel locaties zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Reistijd is een investering.",
+      "uitleg": "zijn afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-17",
+   "soort": "Besluit of nee",
+   "zin": "Ik stop met de cursus Spaans.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik stop’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Oké. Hoe ben je tot die keuze gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Maar je was er zo enthousiast over!",
+      "uitleg": "ompraten met haar eigen enthousiasme."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is de docent niet goed?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zonde van het cursusgeld.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Ik heb er na een werkdag geen energie meer voor.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Misschien kun je in het weekend verder?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je bent moe?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je moet jezelf soms ook pushen.",
+      "uitleg": "advies dat haar afweging negeert."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-18",
+   "soort": "Besluit of nee",
+   "zin": "Nee, we gaan de lessen niet naar de avond verplaatsen.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘nee, we gaan niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Helder. Wat heeft daarbij de doorslag gegeven?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom niet? Het lost het lokaalprobleem op.",
+      "uitleg": "waarom-vraag met tegenargument."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zijn de docenten ertegen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan blijft het lokaaltekort bestaan.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Studenten met een bijbaan kunnen dan niet meer.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we het lokaaltekort nu aanpakken?",
+      "uitleg": "de vervolgvraag bij een besluit, gericht op het vervolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "En als het alleen voor de eerstejaars is?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten hebben een bijbaan?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De studie gaat voor een bijbaan.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-19",
+   "soort": "Besluit of nee",
+   "zin": "Ik ga niet meer op dinsdag werken.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik ga niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Duidelijk. Hoe ben je daartoe gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; mist het besluit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat ga je dan doen op dinsdag?",
+      "uitleg": "privé; niet nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Op dinsdag hebben we juist het meeste overleg.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Ik zorg vanaf volgende maand op dinsdag voor mijn vader.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we het werk nu verdelen?",
+      "uitleg": "de vervolgvraag bij een besluit, gericht op het vervolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kun je het overleg niet online bijwonen?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang gaat dat duren?",
+      "uitleg": "privédetails."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mantelzorg kun je toch ook ’s avonds doen?",
+      "uitleg": "haar afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-20",
+   "soort": "Besluit of nee",
+   "zin": "Ik maak geen nieuwe toetsvragen meer voor dit vak.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik maak geen … meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Helder. Hoe ben je tot dat besluit gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Zijn de oude vragen nog goed genoeg?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie moet ze dan maken?",
+      "uitleg": "jouw probleem centraal zetten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Toetsvragen maken hoort bij je taak.",
+      "uitleg": "regel als druk."
+     }
+    ]
+   },
+   "antwoord": "Het vak wordt volgend jaar geschrapt, dus het is zonde van de tijd.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we dit laatste jaar afronden?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kun je er dan nog tien maken voor de herkansing?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het vak verdwijnt?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dit jaar telt nog wel gewoon.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-21",
+   "soort": "Besluit of nee",
+   "zin": "Ik zeg mijn baan op.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik zeg op’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wauw. Hoe ben je tot die beslissing gekomen?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Weet je het zeker? Dat is een grote stap.",
+      "uitleg": "twijfel zaaien."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je ruzie met je baas?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "In deze tijd? Dat zou ik niet doen.",
+      "uitleg": "advies dat het besluit negeert."
+     }
+    ]
+   },
+   "antwoord": "Ik zit er al twee jaar niet op mijn plek en ik wil iets voor mezelf beginnen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je al een ondernemingsplan?",
+      "uitleg": "nuttig, maar gaat al naar de uitvoering."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je wilt ondernemen?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Eerst een nieuwe baan zoeken is verstandiger.",
+      "uitleg": "advies dat het besluit negeert."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-22",
+   "soort": "Besluit of nee",
+   "zin": "Ik ga die cursus niet organiseren.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik ga niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Oké. Wat heeft de doorslag gegeven?",
+      "uitleg": "erkennen en naar de afweging vragen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; mist het besluit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Heb je er geen tijd voor?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het is maar een cursus van een dag.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Er hebben zich maar vier mensen aangemeld.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe we het nu afronden?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als er nog drie bijkomen, gaat het dan door?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie hebben zich aangemeld?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vier is toch genoeg voor een goede groep?",
+      "uitleg": "haar afweging wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-23",
+   "soort": "Lokzin",
+   "zin": "Ik besluit het nog niet; ik wil eerst de cijfers zien.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nog niet’, ‘eerst’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "er is nog geen besluit; vraag naar de bron van de twijfel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe ben je tot dat besluit gekomen?",
+      "uitleg": "besluitvraag; er is nog niets besloten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke cijfers?",
+      "uitleg": "details; nuttig, maar je hoort de twijfel niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zonder besluit lopen we vertraging op.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of de nieuwe opzet de slagingspercentages niet omlaag haalt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je de cijfers vanmiddag.",
+      "uitleg": "toezegging; de voorwaarde blijft vaag."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mag het percentage dalen?",
+      "uitleg": "maat; goede vraag, maar pas later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat valt vast mee.",
+      "uitleg": "geruststellen zonder onderzoek."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-24",
+   "soort": "Lokzin",
+   "zin": "Ik wil geen ruzie meer in de werkgroep.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘geen … meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijding; vraag naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe ben je daartoe gekomen?",
+      "uitleg": "besluitvraag; er is geen besluit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Met wie heb je ruzie?",
+      "uitleg": "personen zoeken."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ruzie hoort erbij.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat we meningsverschillen in het overleg zelf bespreken, niet erna op de gang.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat zo gaat?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik voor dat de voorzitter strenger wordt.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om openheid?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Op de gang praten is toch normaal?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-25",
+   "soort": "Lokzin",
+   "zin": "Ik doe het niet meer zoals vroeger; sinds de reorganisatie ligt het anders.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘sinds’, ‘vroeger’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er sinds de reorganisatie veranderd?",
+      "uitleg": "de verandering verklaart de nieuwe werkwijze."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe ben je tot dat besluit gekomen?",
+      "uitleg": "besluitvraag; mist de verandering."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke reorganisatie?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen moet zich aanpassen.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Vroeger besliste ik zelf over het rooster; nu moet alles via de teamleider.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik of je weer zelf mag beslissen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak moet je nu toestemming vragen?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zo is het nu eenmaal afgesproken.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-26",
+   "soort": "Lokzin",
+   "zin": "Dat kan ik niet aannemen.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Niet kunnen: ‘dat kan ik niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als je het wel aanneemt?",
+      "uitleg": "‘niet kunnen’ beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe ben je daartoe gekomen?",
+      "uitleg": "besluitvraag; dicht bij, maar mist de regel erachter."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom niet?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen doet weleens iets extra’s.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Dan kom ik in de knel met mijn onderzoeksuren, en die liggen vast in mijn promotieafspraken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten en niet kunnen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik iemand anders.",
+      "uitleg": "afronden zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel onderzoeksuren heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een promotie loopt toch altijd uit.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-27",
+   "soort": "Lokzin",
+   "zin": "Ik ben vandaag ziek, ik kom niet.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een afmelding",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Beterschap. Ik regel vervanging; moet ik nog iets weten over je lessen?",
+      "uitleg": "vraag wat je nodig hebt om het te regelen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe ben je daartoe gekomen?",
+      "uitleg": "besluitvraag bij een ziekmelding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat heb je?",
+      "uitleg": "privé; niet nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Kun je je lessen niet online geven?",
+      "uitleg": "druk op iemand die ziek is."
+     }
+    ]
+   },
+   "antwoord": "De studenten moeten vandaag hun opdracht inleveren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan laat ik ze die online inleveren. Rust goed uit.",
+      "uitleg": "afronden met een concrete toezegging."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "belangvraag zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer ben je weer beter?",
+      "uitleg": "druk; niet nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Kun je de opdrachten vanavond nog nakijken?",
+      "uitleg": "grens niet respecteren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-28",
+   "soort": "Lokzin",
+   "zin": "Dat voorstel werkt niet.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘werkt niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél bruikbaar maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe ben je tot dat oordeel gekomen?",
+      "uitleg": "besluitvraag; dicht bij, maar je hoort de redenering, niet de maatstaf."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk deel werkt niet?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je hebt het nog niet eens geprobeerd.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Als de toetsweken van de twee opleidingen niet tegelijk vallen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan schuif ik één toetsweek op.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de toetsweken?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is maar een detail.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-29",
+   "soort": "Lokzin",
+   "zin": "Ik wil stoppen met, nou ja, een soort van mijn rol in de werkgroep.",
+   "patroon": "Vage aanduiding",
+   "signaal": "Vage aanduiding: ‘een soort van’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er na afloop voor jou anders moeten zijn?",
+      "uitleg": "het is nog geen besluit; het gevoelde probleem heeft nog geen naam."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe ben je tot dat besluit gekomen?",
+      "uitleg": "besluitvraag; er is nog niets helder besloten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Stop je helemaal?",
+      "uitleg": "gesloten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je moet wel duidelijk zijn.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Dat ik niet meer degene ben die alles notuleert.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Hoe merk je dat het gelukt is?",
+      "uitleg": "de vervolgvraag bij een vage aanduiding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik voor dat we het notuleren rouleren.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang notuleer je al?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Notuleren is toch maar een klein klusje?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-BS-30",
+   "soort": "Lokzin",
+   "zin": "Ik doe het alleen als ik het uiterlijk vrijdag om twaalf uur heb.",
+   "patroon": "Precieze maat",
+   "signaal": "Precieze maat: ‘vrijdag om twaalf uur’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er vrijdagmiddag mee gebeuren?",
+      "uitleg": "de voorwaarde is een precieze maat; vraag naar de afhankelijkheid."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe ben je tot die voorwaarde gekomen?",
+      "uitleg": "besluitvraag; mist de afhankelijkheid."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Mag het ook vrijdag om drie uur?",
+      "uitleg": "onderhandelen over de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vrijdag twaalf uur is te krap.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan bespreek ik het met de opleidingsmanager.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat hangt er voor jou van af bij dat gesprek?",
+      "uitleg": "de vervolgvraag bij een precieze maat."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan lever ik het donderdag.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang duurt dat gesprek?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De opleidingsmanager leest het toch niet.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  }
+ ]
+}

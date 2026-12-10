@@ -1,0 +1,1688 @@
+{
+ "set": "verandering",
+ "titel": "Verandering",
+ "familie": "B",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-VA-01",
+   "soort": "Verandering",
+   "zin": "Tegenwoordig krijg ik mijn rooster pas een week van tevoren.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘tegenwoordig’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘tegenwoordig’ wijst op iets wat er vroeger wel was."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel eerder wil je het?",
+      "uitleg": "maat; je slaat de verandering over."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ligt het aan de nieuwe planner?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een week is binnen de afspraken.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Vroeger kwam het zes weken vooraf; toen konden we de stageplanning erop afstemmen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je voortaan het concept eerder.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de stageplanning?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zes weken was eigenlijk te vroeg.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-02",
+   "soort": "Verandering",
+   "zin": "Sinds de fusie werken de teams niet meer samen.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘sinds’, ‘niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er sinds de fusie veranderd?",
+      "uitleg": "vraagt naar wat er is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Liggen er spanningen tussen de teams?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke teams?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat trekt vanzelf weer bij.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Vroeger deelden we een docentenkamer; nu zitten we op twee verdiepingen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik een gezamenlijk overleg.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de ruimte?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Samenwerken kan ook digitaal.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-03",
+   "soort": "Verandering",
+   "zin": "Onze mensen komen niet meer naar de intervisie.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘niet meer’ wijst op een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hebben ze het te druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel komen er nog?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan moet je het verplicht maken.",
+      "uitleg": "advies voordat je de oorzaak kent."
+     }
+    ]
+   },
+   "antwoord": "Sinds we online bijeenkomen, haken ze af.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan gaan we weer fysiek bijeenkomen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer zijn jullie online gegaan?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Online is toch veel efficiënter?",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-04",
+   "soort": "Verandering",
+   "zin": "Je kookt niet meer op zondag.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er voor jou veranderd?",
+      "uitleg": "vraagt wat het wegvallen voor haar betekent."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vind je dat ik minder doe?",
+      "uitleg": "vermoeden dat als verdediging klinkt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wil je dat ik weer kook?",
+      "uitleg": "springt naar een oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het nu eenmaal drukker.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Vroeger was zondag ons vaste moment samen in de keuken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kook ik weer elke zondag.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om samen zijn?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We zitten toch genoeg samen?",
+      "uitleg": "haar ervaring ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-05",
+   "soort": "Verandering",
+   "zin": "Ik heb tegenwoordig nooit meer een vast lokaal.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘tegenwoordig’, ‘nooit meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "vraagt naar wat er is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je een vast lokaal?",
+      "uitleg": "gesloten; springt naar de oplossing."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel verschillende lokalen heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vaste lokalen bestaan niet meer.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Sinds de verbouwing is mijn praktijklokaal verdeeld over drie zalen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je zoveel mogelijk in één zaal.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om je praktijklokaal?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Na de verbouwing is alles toch beter?",
+      "uitleg": "zijn ervaring ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-06",
+   "soort": "Verandering",
+   "zin": "Sinds de nieuwe teamleider er is, hoor ik niets meer.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘sinds’, ‘niets meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er sinds zijn komst veranderd?",
+      "uitleg": "vraagt naar wat er is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Kun je niet goed met hem opschieten?",
+      "uitleg": "vermoeden over een gevoelig punt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer is hij begonnen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt hem ook zelf aanspreken.",
+      "uitleg": "advies."
+     }
+    ]
+   },
+   "antwoord": "De vorige teamleider stuurde elke vrijdag een update; dat is gestopt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik hem om die update weer te sturen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de update?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt het ook gewoon in de notulen lezen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-07",
+   "soort": "Verandering",
+   "zin": "Studenten komen tegenwoordig minder naar de colleges.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘tegenwoordig’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘tegenwoordig’ wijst op een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is het rooster minder gunstig?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel minder?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is landelijk; daar kunnen wij niets aan doen.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Sinds de colleges worden opgenomen, kijken ze ze thuis terug.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stoppen we met opnemen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel kijken er terug?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Terugkijken is toch ook leren?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-08",
+   "soort": "Verandering",
+   "zin": "Ik slaap niet meer zo goed sinds de verhuizing.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘niet meer’, ‘sinds’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er sinds de verhuizing anders?",
+      "uitleg": "vraagt naar wat er veranderd is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is het lawaai?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel slaap je nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat went vanzelf.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Mijn slaapkamer ligt nu aan de straatkant.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan moet je oordopjes proberen.",
+      "uitleg": "advies voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de straat?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen slaapt in het begin slecht.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-09",
+   "soort": "Verandering",
+   "zin": "Vroeger kon ik zelf lokalen boeken.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘vroeger’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘vroeger’ wijst op iets wat is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je dat weer kunnen?",
+      "uitleg": "gesloten; springt naar de oplossing."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke lokalen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is beleid geworden.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Nu moet elke boeking via het centrale planningsbureau, en dat duurt drie dagen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik boekrechten voor je aan.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak boek je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Drie dagen is toch prima?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-10",
+   "soort": "Verandering",
+   "zin": "Onze leidinggevenden geven geen feedback meer.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘geen … meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘geen … meer’ wijst op een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Durven ze het niet?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel leidinggevenden zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan hebben ze een training nodig.",
+      "uitleg": "verkopen voordat je de oorzaak kent."
+     }
+    ]
+   },
+   "antwoord": "Sinds een klacht vorig jaar zijn ze bang om iets verkeerds te zeggen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een training over veilig feedback geven.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat was dat voor klacht?",
+      "uitleg": "gevoelige details die je niet nodig hebt."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die angst is overdreven.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-11",
+   "soort": "Verandering",
+   "zin": "Ik word niet meer betrokken bij het roosteroverleg.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "vraagt naar wat er is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Voel je je gepasseerd?",
+      "uitleg": "vermoeden over een gevoel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer is dat overleg?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het overleg is kleiner gemaakt.",
+      "uitleg": "uitleg als verdediging."
+     }
+    ]
+   },
+   "antwoord": "Vroeger zat ik er namens de praktijkdocenten; die rol is weggevallen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan nodig ik je weer uit.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zit er nu namens de praktijkdocenten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt je punten toch via de teamleider inbrengen?",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-12",
+   "soort": "Verandering",
+   "zin": "We gaan tegenwoordig nooit meer uit.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘tegenwoordig’, ‘nooit meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "vraagt naar wat er is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Mis je dat?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waar zou je heen willen?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We hebben het gewoon druk.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Sinds de baby er is, blijven we elk weekend thuis.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan regel ik een oppas voor zaterdag.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de weekenden?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat hoort bij deze fase.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-13",
+   "soort": "Verandering",
+   "zin": "Het rooster sluit niet meer aan op de stageweken.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘niet meer’ wijst op een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Zijn de stageweken verschoven?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke weken overlappen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het rooster volgt de jaarplanning.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "De opleiding heeft de stage dit jaar naar blok 3 verplaatst.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan pas ik blok 3 aan.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten gaan op stage?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat had de opleiding eerder moeten melden.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-14",
+   "soort": "Verandering",
+   "zin": "Ik krijg tegenwoordig geen kopieën meer van de toetsen.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘tegenwoordig’, ‘geen … meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "vraagt naar wat er is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil je ze weer op papier?",
+      "uitleg": "gesloten; springt naar de oplossing."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke toetsen?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Alles is nu digitaal.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Sinds de digitale toetsing kan ik niet meer zien welke vragen studenten moeilijk vonden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik een export van de antwoorden voor je aan.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de analyse?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die analyse kan het toetsbureau toch doen?",
+      "uitleg": "afschuiven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-15",
+   "soort": "Verandering",
+   "zin": "Vroeger hadden we elke maand een teamlunch.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘vroeger’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘vroeger’ wijst op iets wat is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Mis je die?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie organiseerde die?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar is geen budget meer voor.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Sinds Ingrid met pensioen is, neemt niemand het initiatief.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan organiseer ik de volgende.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om initiatief?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Lunchen kan ook ieder voor zich.",
+      "uitleg": "haar punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-16",
+   "soort": "Verandering",
+   "zin": "Ik heb tegenwoordig geen zin meer in mijn werk.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘tegenwoordig’, ‘geen … meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "vraagt naar wat er is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ben je aan iets nieuws toe?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang heb je dat al?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zo is werk nu eenmaal.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Sinds de reorganisatie doe ik alleen nog administratie.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan moet je gaan solliciteren.",
+      "uitleg": "advies voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de administratie?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Administratie hoort er overal bij.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-17",
+   "soort": "Verandering",
+   "zin": "De sfeer in ons team is niet meer wat hij was.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘niet meer wat hij was’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "vraagt naar wat er is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is er een conflict?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe groot is het team?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Teams hebben nu eenmaal ups en downs.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Sinds de nieuwe werkverdeling voelt iedereen zich overbelast.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik een teamsessie over werkverdeling voor.",
+      "uitleg": "verkopen voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om werkdruk?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Overbelasting is een kwestie van prioriteren.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-18",
+   "soort": "Verandering",
+   "zin": "Ik geef sinds dit jaar alleen nog online les.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘sinds dit jaar’, ‘alleen nog’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er sinds dit jaar veranderd?",
+      "uitleg": "vraagt wat er achter de nieuwe situatie zit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Bevalt dat?",
+      "uitleg": "gesloten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel uur is dat online?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Online is de toekomst.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Mijn groep is samengevoegd met die in Deventer, dus alles gaat via Teams.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik een paar fysieke bijeenkomsten.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om contact?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Teams werkt toch prima?",
+      "uitleg": "zijn ervaring ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-19",
+   "soort": "Verandering",
+   "zin": "Ik krijg de mail van de examencommissie niet meer.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘niet meer’ wijst op een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ben je van de verzendlijst gehaald?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke mail?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die staan toch op SharePoint?",
+      "uitleg": "afdoen."
+     }
+    ]
+   },
+   "antwoord": "Sinds de nieuwe secretaris gaan de besluiten alleen nog naar de opleidingsmanagers.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik of je weer op de lijst komt.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak komen die besluiten?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan vraag je het toch gewoon aan de manager?",
+      "uitleg": "afschuiven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-20",
+   "soort": "Verandering",
+   "zin": "Docenten melden zich tegenwoordig vaker ziek op maandag.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘tegenwoordig’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘tegenwoordig’ wijst op een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is er onvrede over het rooster?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel meldingen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is een zaak voor HR.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Sinds het rooster op maandag om acht uur begint, valt het op.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan laat ik maandag later beginnen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om het begintijdstip?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Acht uur is normaal voor een werkdag.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-21",
+   "soort": "Verandering",
+   "zin": "Je belt je moeder niet meer zo vaak.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘niet meer zo vaak’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij dat er veranderd is?",
+      "uitleg": "vraagt wat de verandering voor haar betekent."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vind je dat ik dat moet doen?",
+      "uitleg": "vermoeden dat als verdediging klinkt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak dan?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mijn moeder belt mij ook niet.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Vroeger belde je elke zondag, en dan hoorde ik ook hoe het met haar ging.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bel ik haar zondag weer.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus jij mist dat nieuws?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt haar toch zelf bellen?",
+      "uitleg": "afschuiven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-22",
+   "soort": "Verandering",
+   "zin": "Mijn werkgroepen zijn sinds dit blok veel groter.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘sinds dit blok’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er sinds dit blok veranderd?",
+      "uitleg": "vraagt wat de verandering in zijn werk doet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is dat zwaarder?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten zitten erin?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat komt door bezuinigingen; daar gaan wij niet over.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Er zitten nu dertig studenten in, en ik kom niet meer aan iedereen toe.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan splits ik de groep.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om aandacht per student?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met een goede werkvorm lukt dertig ook.",
+      "uitleg": "advies dat zijn ervaring wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-23",
+   "soort": "Lokzin",
+   "zin": "Ik werk sinds maandag op de locatie in Deventer.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een mededeling",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Moet ik je beschikbaarheid in het systeem aanpassen?",
+      "uitleg": "vraag wat je nodig hebt."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "veranderingsvraag bij een mededeling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom ben je overgestapt?",
+      "uitleg": "waarom-vraag; niet nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat had je eerder kunnen melden.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Ja, vanaf nu ben ik alleen dinsdag en donderdag in Enschede.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan pas ik dat vandaag aan en stuur ik je een bevestiging.",
+      "uitleg": "afronden en bevestigen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Bevalt het daar?",
+      "uitleg": "vriendelijk, maar niet wat nu nodig is."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat maakt het rooster wel lastig.",
+      "uitleg": "klacht in plaats van afronden."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-24",
+   "soort": "Lokzin",
+   "zin": "Ik doe niet meer mee aan het roosteroverleg.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik doe niet meer mee’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dat is duidelijk. Hoe ben je daartoe gekomen?",
+      "uitleg": "een besluit; eerst erkennen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "veranderingsvraag; dicht bij, maar mist dat het besluit al genomen is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Weet je het zeker?",
+      "uitleg": "twijfel zaaien."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Maar jouw inbreng is belangrijk.",
+      "uitleg": "ompraten."
+     }
+    ]
+   },
+   "antwoord": "Ik kan er niets meer inbrengen; alles ligt al vast voordat we bijeenkomen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als we het overleg eerder plannen, kom je dan wel?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om invloed?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zo werkt overleg nu eenmaal.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-25",
+   "soort": "Lokzin",
+   "zin": "Mijn rooster klopt al weken niet; steeds weer is er iets anders.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘steeds weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat het steeds opnieuw gebeurt?",
+      "uitleg": "‘steeds weer’ wijst op gedeukt vertrouwen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "veranderingsvraag; mist de herhaling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat klopt er niet?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het systeem heeft wat opstartproblemen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat ik het rooster niet meer vertrouw en alles dubbel controleer.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Ik controleer jouw rooster deze week persoonlijk.",
+      "uitleg": "toezegging voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel tijd kost dat controleren?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dubbel controleren is toch altijd verstandig?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-26",
+   "soort": "Lokzin",
+   "zin": "Nu moet het er echt van komen: een vaste overlegdag.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘nu moet het er echt van komen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "de lading wijst op eerdere pogingen; vraag naar de maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "veranderingsvraag; mist de lading."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke dag?",
+      "uitleg": "uitvoering vóór maatstaf."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is al vaker geprobeerd.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat alle docenten op dinsdag beschikbaar zijn voor overleg en ontwikkeling.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan blokkeer ik dinsdag in het hele rooster.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Overleg kan ook op andere dagen.",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-27",
+   "soort": "Lokzin",
+   "zin": "Nu even niet, misschien volgend jaar.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘nu even niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "veranderingsvraag; past niet bij uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom volgend jaar?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Volgend jaar is het misschien te laat.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of het nieuwe systeem er dan al draait.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik het op de agenda voor volgend jaar.",
+      "uitleg": "afronden zonder de voorwaarde te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer komt dat systeem?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Op dat systeem wachten heeft geen zin.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-28",
+   "soort": "Lokzin",
+   "zin": "Ik wil niet meer dat mijn toetsen op vrijdag vallen.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet meer dat’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "een wens in negatieve vorm; vraag naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "veranderingsvraag; ‘niet meer’ misleidt hier."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel toetsen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vrijdag is een gewone toetsdag.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat ze op dinsdag of woensdag vallen, zodat ik nog vóór het weekend kan nakijken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat zo is?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik ze op dinsdag.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om nakijktijd?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Nakijken kan ook in het weekend.",
+      "uitleg": "haar grens negeren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-29",
+   "soort": "Lokzin",
+   "zin": "Het rooster is niet meer te volgen.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘niet te volgen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél te volgen maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "veranderingsvraag; dicht bij, maar mist de maatstaf."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk deel?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het staat er toch duidelijk in?",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Als per week op één scherm staat waar ik wanneer ben.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een weekoverzicht voor je.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om overzicht?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Andere docenten kunnen het wel volgen.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VA-30",
+   "soort": "Lokzin",
+   "zin": "Vroeger heette dit lokaal 2.14; nu is het B2.14.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: informatie (‘vroeger’ is hier feitelijk)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dus B2.14 is hetzelfde lokaal als het oude 2.14?",
+      "uitleg": "samenvatten en controleren."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "veranderingsvraag bij informatie die al gegeven is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom is de naam veranderd?",
+      "uitleg": "waarom-vraag; niet nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat stond in de nieuwsbrief.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Ja, alleen de naam is anders.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dank je, dan pas ik de oude naam in mijn lijst aan.",
+      "uitleg": "afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vind je de nieuwe naam onhandig?",
+      "uitleg": "vermoeden zonder aanleiding."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die nieuwe namen zijn onduidelijk.",
+      "uitleg": "klagen in plaats van afronden."
+     }
+    ]
+   }
+  }
+ ]
+}

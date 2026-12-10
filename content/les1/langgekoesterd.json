@@ -1,0 +1,1688 @@
+{
+ "set": "langgekoesterd",
+ "titel": "Lang gekoesterd",
+ "familie": "C",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-LG-01",
+   "soort": "Lang gekoesterd",
+   "zin": "Dit jaar moet het rooster nu echt op tijd zijn.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar moet het’, ‘nu echt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘op tijd’ voor je betekenen?",
+      "uitleg": "de lading wijst op eerdere pogingen; maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat ging er vorig jaar mis?",
+      "uitleg": "nuttig, maar je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer wil je het hebben?",
+      "uitleg": "maat vóór betekenis."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik doe altijd mijn best.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat docenten zes weken voor de start hun rooster hebben en er daarna niets meer verschuift.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan publiceer ik het zes weken vooraf.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel verschuivingen waren er vorig jaar?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Verschuivingen kun je nooit helemaal voorkomen.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-02",
+   "soort": "Lang gekoesterd",
+   "zin": "Eindelijk krijg ik mijn eigen vak.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Gefeliciteerd. Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "‘eindelijk’ wijst op lang wachten; vraag wat het nu moet worden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang wacht je hier al op?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk vak?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zal wel veel werk zijn.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik het in mijn eigen tempo kan opbouwen, zonder dat het halverwege weer wordt afgepakt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zorg ik dat het vak drie jaar bij jou blijft.",
+      "uitleg": "belofte die je misschien niet kunt waarmaken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je bent bang dat het weer wordt afgepakt?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vakken worden nu eenmaal herverdeeld.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-03",
+   "soort": "Lang gekoesterd",
+   "zin": "Dit jaar gaan we nu echt op vakantie.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar’, ‘nu echt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘echt op vakantie’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom is het vorig jaar niet gelukt?",
+      "uitleg": "waarom-vraag over het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waar wil je heen?",
+      "uitleg": "springt naar de uitvoering."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We hebben het steeds zo druk.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Twee weken weg, zonder laptop en zonder dat jij tussendoor gaat werken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan laat ik mijn laptop thuis.",
+      "uitleg": "belofte; het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Twee weken achter elkaar?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een paar mails tussendoor kan toch geen kwaad?",
+      "uitleg": "haar wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-04",
+   "soort": "Lang gekoesterd",
+   "zin": "Nu moet het eindelijk lukken met de cultuurverandering.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘nu moet het eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘gelukt’ voor jullie betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er eerder geprobeerd?",
+      "uitleg": "nuttig, maar je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang zijn jullie daar al mee bezig?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Cultuurverandering duurt jaren.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat mensen elkaar op afspraken aanspreken zonder dat de leidinggevende erbij hoeft.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor jullie op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bouw ik een traject over aanspreken.",
+      "uitleg": "verkopen voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak gebeurt dat nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is te veel gevraagd van medewerkers.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-05",
+   "soort": "Lang gekoesterd",
+   "zin": "Eindelijk heb ik tijd voor mijn onderzoek.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Mooi. Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag wat het nu moet worden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang heb je daarop gewacht?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waar gaat je onderzoek over?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Geniet ervan zolang het duurt.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat die vrije dag niet bij de eerste roosterwijziging weer verdwijnt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik die dag vast in het systeem.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Is dat eerder gebeurd?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Roosterwijzigingen gaan nu eenmaal voor.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-06",
+   "soort": "Lang gekoesterd",
+   "zin": "Dit jaar moet de werkdruk nu echt omlaag.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar moet’, ‘nu echt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘omlaag’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er al geprobeerd?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel uur is te veel?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zegt iedere teamleider elk jaar.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat niemand van mijn team nog structureel ’s avonds werkt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan haal ik de avondlessen uit jullie rooster.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel mensen werken ’s avonds?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Avondwerk hoort bij het onderwijs.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-07",
+   "soort": "Lang gekoesterd",
+   "zin": "Nu ga ik eindelijk de deeltijdopleiding opzetten.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘nu … eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘goed opgezet’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom is het eerder niet gelukt?",
+      "uitleg": "waarom-vraag over het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer start het?",
+      "uitleg": "uitvoering vóór betekenis."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is een enorme klus.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat er na een jaar een vaste groep studenten is die het programma afmaakt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan help ik je met de planning.",
+      "uitleg": "aanbod voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten wil je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Deeltijd heeft altijd veel uitval.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-08",
+   "soort": "Lang gekoesterd",
+   "zin": "Dit jaar ga ik eindelijk die marathon lopen.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar … eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘gelukt’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat ging er de vorige keer mis?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke marathon?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Is dat niet te veel voor je knie?",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik de finish haal zonder te wandelen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een trainingsschema voor je.",
+      "uitleg": "hulp voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak train je nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Wandelen is toch geen schande?",
+      "uitleg": "zijn doel verkleinen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-09",
+   "soort": "Lang gekoesterd",
+   "zin": "Nu moet het archief eindelijk eens op orde.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘nu moet het eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘op orde’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang is het al een rommel?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk archief?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Archiveren is geen prioriteit.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat ik binnen een minuut elk oud rooster kan terugvinden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een mappenstructuur.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak zoek je een oud rooster?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt het toch altijd aan mij vragen?",
+      "uitleg": "haar wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-10",
+   "soort": "Lang gekoesterd",
+   "zin": "Dit jaar willen we nu echt een goede onboarding.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar’, ‘nu echt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘een goede onboarding’ voor jullie betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat ging er tot nu toe mis?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel nieuwe medewerkers zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Onboarding is vooral een taak van HR.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat nieuwe collega’s na drie maanden zelfstandig een klantgesprek kunnen voeren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor jullie op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een programma van drie maanden.",
+      "uitleg": "verkopen voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel gesprekken voeren ze?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat leer je vooral in de praktijk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-11",
+   "soort": "Lang gekoesterd",
+   "zin": "Eindelijk gaan we verbouwen.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘goed gelukt’ voor je betekenen?",
+      "uitleg": "vraag wat het nu moet worden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang wil je dit al?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke aannemer nemen we?",
+      "uitleg": "springt naar de uitvoering."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat wordt wel duur.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat we een keuken hebben waarin we samen kunnen koken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kies ik een groter kookeiland.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om samen koken?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We kunnen nu toch ook samen koken?",
+      "uitleg": "haar wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-12",
+   "soort": "Lang gekoesterd",
+   "zin": "Nu moet de samenwerking met Deventer echt van de grond komen.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘nu moet … echt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘van de grond’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er eerder misgegaan?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Met welke opleiding?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Samenwerken op afstand is altijd lastig.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat we één gezamenlijk rooster hebben voor de gedeelde vakken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een gezamenlijk rooster.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel vakken zijn gedeeld?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Twee roosters werken toch ook?",
+      "uitleg": "zijn doel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-13",
+   "soort": "Lang gekoesterd",
+   "zin": "Dit jaar wil ik nu echt mijn nakijkwerk op tijd af hebben.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar’, ‘nu echt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘op tijd’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom lukte het vorig jaar niet?",
+      "uitleg": "waarom-vraag over het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel nakijkwerk heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zeggen alle docenten.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat studenten binnen tien werkdagen hun cijfer hebben, ook in de toetsweek.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik nakijkdagen na de toetsweek.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel toetsen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Tien werkdagen is altijd krap.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-14",
+   "soort": "Lang gekoesterd",
+   "zin": "Eindelijk komt er een nieuwe roostertool.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag wat het nu moet worden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang wil je dit al?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke tool wordt het?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Nieuwe tools geven altijd gedoe.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat we niet meer met vijf Excelbestanden werken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan vraag ik of je in de testgroep mag.",
+      "uitleg": "aanbod voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke bestanden zijn dat?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Excel werkt toch prima?",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-15",
+   "soort": "Lang gekoesterd",
+   "zin": "Nu moet het echt anders met de klantgesprekken.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘nu moet het echt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘anders’ voor jullie betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat ging er mis?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel gesprekken voeren jullie?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zegt iedere klant.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat klanten na een gesprek weten wat er gaat gebeuren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor jullie op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan train ik jullie in afspraken samenvatten.",
+      "uitleg": "verkopen voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat weten ze nu niet?",
+      "uitleg": "je blijft bij het probleem."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Klanten luisteren vaak niet goed.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-16",
+   "soort": "Lang gekoesterd",
+   "zin": "Dit jaar moet het eindelijk lukken met de excursie naar Brussel.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar moet het eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘gelukt’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom ging het de vorige keer niet door?",
+      "uitleg": "waarom-vraag over het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer wil je gaan?",
+      "uitleg": "uitvoering vóór betekenis."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Excursies zijn veel gedoe.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat alle studenten mee kunnen zonder dat ze lessen missen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plan ik de excursie in een lesvrije week.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een paar gemiste lessen is toch niet erg?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-17",
+   "soort": "Lang gekoesterd",
+   "zin": "Eindelijk krijgen we een vaste roostermaker voor ons team.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag wat het nu moet worden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang heb je daarom gevraagd?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie wordt het?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zal wel tegenvallen.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik één aanspreekpunt heb dat onze opleiding echt kent.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik me volgende week aan je voor.",
+      "uitleg": "actie voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel aanspreekpunten heb je nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen op het bureau kan je helpen.",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-18",
+   "soort": "Lang gekoesterd",
+   "zin": "Nu ga ik eindelijk mijn rijbewijs halen.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘nu … eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘gelukt’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom heb je het nooit gedaan?",
+      "uitleg": "waarom-vraag over het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Bij welke rijschool?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is wel duur.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik zelf naar mijn moeder kan rijden, zonder van anderen afhankelijk te zijn.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan help ik je met oefenen.",
+      "uitleg": "aanbod voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak ga je naar je moeder?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Met de trein kom je er toch ook?",
+      "uitleg": "zijn doel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-19",
+   "soort": "Lang gekoesterd",
+   "zin": "Dit jaar moet de toetsplanning nu echt eerder rond zijn.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar moet’, ‘nu echt’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘eerder rond’ voor je betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat hield het vorig jaar op?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel eerder?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat ligt niet aan mij.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat alle surveillanten een maand van tevoren weten wanneer ze moeten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik de planning een maand vooraf.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel surveillanten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Surveillanten zijn flexibel genoeg.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-20",
+   "soort": "Lang gekoesterd",
+   "zin": "Eindelijk hebben we een weekend samen.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘een goed weekend’ voor je betekenen?",
+      "uitleg": "vraag wat het nu moet worden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang is dat geleden?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wat wil je doen?",
+      "uitleg": "springt naar de uitvoering."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik moet zaterdag wel even werken.",
+      "uitleg": "de verwachting meteen breken."
+     }
+    ]
+   },
+   "antwoord": "Dat we tijd hebben zonder planning en zonder telefoon.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik mijn telefoon uit.",
+      "uitleg": "toezegging; het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om rust?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een beetje planning is toch handig?",
+      "uitleg": "haar wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-21",
+   "soort": "Lang gekoesterd",
+   "zin": "Nu gaat het eindelijk gebeuren: mijn vak wordt geaccrediteerd.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘nu … eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag wat het nu moet worden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe lang ben je hier al mee bezig?",
+      "uitleg": "je blijft in het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer is de visitatie?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Accreditatie is vooral papierwerk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat het panel ziet hoe sterk de praktijkcomponent is.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zorg ik dat de visitatiedag goed wordt ingeroosterd.",
+      "uitleg": "actie voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zitten er in het panel?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Panels kijken vooral naar documenten.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-22",
+   "soort": "Lang gekoesterd",
+   "zin": "Dit jaar moet de leiderschapstraining eindelijk effect hebben.",
+   "patroon": "Lang gekoesterd",
+   "signaal": "Lang gekoesterd: ‘dit jaar moet … eindelijk’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou ‘effect’ voor jullie betekenen?",
+      "uitleg": "maak de maatstaf concreet."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Waarom had het eerder geen effect?",
+      "uitleg": "waarom-vraag over het verleden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel leidinggevenden zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Effect hangt af van de deelnemers.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   },
+   "antwoord": "Dat medewerkers in het tevredenheidsonderzoek hun leidinggevende beter beoordelen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat staat er voor jullie op het spel?",
+      "uitleg": "de vervolgvraag bij lang gekoesterd."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan meet ik vooraf en achteraf.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe scoren ze nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Tevredenheid zegt weinig over leiderschap.",
+      "uitleg": "de maatstaf wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-23",
+   "soort": "Lokzin",
+   "zin": "Eindelijk, je bent er! Zullen we beginnen?",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een begroeting (‘eindelijk’ is hier luchtig)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Sorry voor het wachten. Waar wil je mee beginnen?",
+      "uitleg": "kort erkennen en aan de slag."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "belangvraag bij een begroeting."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang wacht je al?",
+      "uitleg": "maakt het wachten groter dan nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik ben maar vijf minuten te laat.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Met de lokalen voor blok 3.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima, dan pak ik het overzicht erbij.",
+      "uitleg": "gewoon beginnen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom de lokalen eerst?",
+      "uitleg": "waarom-vraag zonder reden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is het minst interessante deel.",
+      "uitleg": "ongevraagd oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-24",
+   "soort": "Lokzin",
+   "zin": "Nu stop ik er echt mee.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik stop’ (‘nu echt’ onderstreept het besluit)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dat klinkt definitief. Hoe ben je daartoe gekomen?",
+      "uitleg": "een besluit; eerst erkennen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag bij lang gekoesterd; mist het besluit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Weet je het zeker?",
+      "uitleg": "twijfel zaaien."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zeg je elke keer.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Ik heb drie keer om ondersteuning gevraagd en die is er nooit gekomen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als die ondersteuning er nu komt, blijf je dan?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heb je het gevraagd?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ondersteuning is overal schaars.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-25",
+   "soort": "Lokzin",
+   "zin": "Dit jaar moet het rooster volgens de cao vóór 1 juni bekend zijn.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten: een regel (‘dit jaar moet’ is hier feitelijk)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het later bekend is?",
+      "uitleg": "de regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag bij lang gekoesterd; het gaat hier om een regel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie controleert dat?",
+      "uitleg": "zoekt de handhaver."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Die cao-regel wordt nooit gehandhaafd.",
+      "uitleg": "de regel negeren."
+     }
+    ]
+   },
+   "antwoord": "Dan kunnen docenten een klacht indienen en moeten we de inzet opnieuw doen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik het rooster vóór 1 juni af.",
+      "uitleg": "toezegging voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel klachten zijn er geweest?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een klacht is zo afgehandeld.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-26",
+   "soort": "Lokzin",
+   "zin": "Kun je nu echt even naar mijn rooster kijken?",
+   "patroon": "Verzoek",
+   "signaal": "Verzoek: ‘kun je’ (‘nu echt’ maakt het alleen dringender)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het je opleveren als ik ernaar kijk?",
+      "uitleg": "een verzoek; vraag waarvoor het is."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "dicht bij, maar er is geen lang gekoesterde wens."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer heb je het nodig?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik heb het nu echt te druk.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dan weet ik of ik mijn colleges in Apeldoorn kan combineren met die in Enschede.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "En als dat geregeld is, wat is er dan anders?",
+      "uitleg": "de vervolgvraag bij een verzoek."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan kijk ik er vanmiddag naar.",
+      "uitleg": "toezegging; het belang blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel colleges zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Combineren lukt bijna nooit.",
+      "uitleg": "ontmoedigen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-27",
+   "soort": "Lokzin",
+   "zin": "Ik ga het nu echt eens bekijken, volgende week.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘volgende week’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag bij lang gekoesterd; mist het uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kan het niet deze week?",
+      "uitleg": "druk zetten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zei je vorige week ook.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Of ik genoeg tijd heb om de wijzigingen door te voeren.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan voer ik de wijzigingen voor je door.",
+      "uitleg": "overnemen voordat de voorwaarden bekend zijn."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel wijzigingen zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zoveel tijd kost het niet.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-28",
+   "soort": "Lokzin",
+   "zin": "Eindelijk durf ik het te zeggen: ik voel me niet gesteund.",
+   "patroon": "Aankondiger",
+   "signaal": "Aankondiger: ‘eindelijk durf ik het te zeggen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Fijn dat je het zegt. Waar merk je dat?",
+      "uitleg": "geeft ruimte voor wat moeite kost om te zeggen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag bij lang gekoesterd; mist de aankondiger."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang speelt dit al?",
+      "uitleg": "relevant, maar zonder eerst ruimte te geven."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je had het eerder moeten zeggen.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Bij elke roosterwijziging sta ik er alleen voor tegenover de docenten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou er voor jou anders moeten?",
+      "uitleg": "de vervolgvraag bij een aankondiger."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik voortaan zelf de wijzigingen rond.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke docenten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat hoort bij je functie.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-29",
+   "soort": "Lokzin",
+   "zin": "Het rooster is eindelijk gepubliceerd; klopt mijn lokaal?",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een praktische vraag",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Even kijken: je hebt B2.14 op dinsdag. Klopt dat met wat je verwachtte?",
+      "uitleg": "gewoon helpen en controleren."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag bij lang gekoesterd; hier gaat het om een feit."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom twijfel je?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kun je zelf in het rooster zien.",
+      "uitleg": "afwimpelen."
+     }
+    ]
+   },
+   "antwoord": "Ja, dat klopt.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Mooi, dan staat alles goed.",
+      "uitleg": "afronden."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat staat er voor je op het spel?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Zal ik de rest ook nalopen?",
+      "uitleg": "aanbod zonder vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je had het ook zelf kunnen nakijken.",
+      "uitleg": "verwijt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-LG-30",
+   "soort": "Lokzin",
+   "zin": "Nu is het echt de derde keer dat mijn lokaal verandert.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘de derde keer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit opnieuw gebeurt?",
+      "uitleg": "de herhaling wijst op gedeukt vertrouwen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou ‘goed geregeld’ voor je betekenen?",
+      "uitleg": "vraag bij lang gekoesterd; mist de herhaling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk lokaal is het nu?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Lokaalwissels zijn soms nodig.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat mijn studenten elke week zoeken waar ze moeten zijn.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je lokaal vast.",
+      "uitleg": "oplossing voordat je weet wat het vertrouwen herstelt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten kunnen toch in de app kijken?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  }
+ ]
+}

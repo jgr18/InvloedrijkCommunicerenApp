@@ -1,0 +1,1688 @@
+{
+ "set": "vermijding",
+ "titel": "Vermijding",
+ "familie": "B",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L1-BP-VM-01",
+   "soort": "Vermijding",
+   "zin": "Ik wil geen gedoe meer met lokaalwissels.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘geen gedoe meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "het belang zit in de negatieve vorm; vraag naar het positieve."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe vaak is je lokaal gewisseld?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ben je er klaar mee?",
+      "uitleg": "gesloten vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Lokaalwissels zijn soms onvermijdelijk.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik aan het begin van het blok weet waar ik sta, en dat dat zo blijft.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als die wissels wegvallen?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je lokalen vast voor het hele blok.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je wilt duidelijkheid?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een wissel staat toch altijd in de app?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-02",
+   "soort": "Vermijding",
+   "zin": "Ik wil voorkomen dat docenten op het laatste moment worden ingezet.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘voorkomen dat’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Is dat vaak gebeurd?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zet ze dan in?",
+      "uitleg": "zoekt de oorzaak; nodig, maar later."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat is nu eenmaal zo bij ziekte.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat iedereen uiterlijk twee weken vooraf weet wat hij doet.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat zo geregeld is?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een deadline voor inzetwijzigingen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel last-minute-inzet was er dit blok?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Flexibiliteit hoort bij het onderwijs.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-03",
+   "soort": "Vermijding",
+   "zin": "We willen niet weer een training waar niemand iets mee doet.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zouden jullie in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat ging er de vorige keer mis?",
+      "uitleg": "nuttig, maar je blijft bij wat niet moet."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Was de vorige trainer niet goed?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Bij mij doen mensen er wel iets mee.",
+      "uitleg": "jezelf verkopen voordat je het doel kent."
+     }
+    ]
+   },
+   "antwoord": "Dat mensen er na een maand nog mee werken in hun gesprekken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er dan wél anders in jullie organisatie?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bouw ik terugkomsessies in.",
+      "uitleg": "ontwerpen voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om transfer?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat hangt vooral af van de deelnemers zelf.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-04",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet dat we weer de hele kerst bij jouw familie zitten.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet … weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vind je mijn familie vervelend?",
+      "uitleg": "vermoeden dat als verwijt kan klinken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel dagen dan?",
+      "uitleg": "onderhandelen over de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Mijn ouders rekenen erop.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat we ook een dag voor onszelf hebben.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als we die dag hebben?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan gaan we tweede kerstdag niet.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om tijd samen?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt toch ook bij mijn familie ontspannen?",
+      "uitleg": "haar wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-05",
+   "soort": "Vermijding",
+   "zin": "Ik wil zonder tussenuren werken.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘zonder’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat doe je nu in die tussenuren?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel tussenuren heb je?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zonder tussenuren lukt het rooster niet.",
+      "uitleg": "afwijzen zonder onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat ik mijn lessen aaneensluitend geef en daarna naar huis kan.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als je eerder naar huis kunt?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zet ik je lessen aaneen.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je wilt eerder thuis zijn?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Tussenuren zijn handig om na te kijken.",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-06",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet dat dit weer op mijn bord komt.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet … weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je het te druk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie zou het dan moeten doen?",
+      "uitleg": "springt naar de oplossing."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Jij bent nu eenmaal de beste in dit soort dingen.",
+      "uitleg": "ompraten met een compliment."
+     }
+    ]
+   },
+   "antwoord": "Dat we duidelijk afspreken wie eigenaar is van de toetsplanning.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat duidelijk is?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik voor dat de examencoördinator het oppakt.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om eigenaarschap?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen moet weleens iets extra doen.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-07",
+   "soort": "Vermijding",
+   "zin": "Ik wil geen klachten meer van studenten over het rooster.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘geen … meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoeveel klachten zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waar gaan de klachten over?",
+      "uitleg": "nuttig, maar je blijft bij het negatieve."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Klachten komen er altijd.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat studenten het rooster zien als iets waar ze op kunnen bouwen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat zo is?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bevries ik het rooster na publicatie.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke studenten klagen het meest?",
+      "uitleg": "je blijft bij de klachten."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten klagen altijd ergens over.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-08",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet weer zo’n verjaardag waar ik niemand ken.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Voel je je dan ongemakkelijk?",
+      "uitleg": "vermoeden over een gevoel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wiens verjaardag is het?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan blijf je toch thuis?",
+      "uitleg": "afdoen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik met een paar mensen echt kan praten.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat lukt?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik je voor aan een paar vrienden van mij.",
+      "uitleg": "oplossing; misschien goed, maar te vroeg."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus je houdt niet van grote groepen?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je moet je er gewoon overheen zetten.",
+      "uitleg": "advies dat zijn gevoel wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-09",
+   "soort": "Vermijding",
+   "zin": "Ik wil voorkomen dat mijn practicum in de toetsweek valt.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘voorkomen dat’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Komen de studenten dan niet?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "In welke week valt het nu?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het practicumrooster ligt al vast.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Dat het practicum in de week vóór de toets valt, zodat ze kunnen oefenen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als het in die week valt?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan schuif ik het practicum een week naar voren.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten doen mee?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Oefenen kan ook zonder practicum.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-10",
+   "soort": "Vermijding",
+   "zin": "Ik wil geen dubbele boekingen meer.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘geen … meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hoe vaak gebeurt dat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Ligt het aan het systeem?",
+      "uitleg": "vermoeden over de oorzaak."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat ligt aan de mensen die boeken, niet aan ons.",
+      "uitleg": "afschuiven."
+     }
+    ]
+   },
+   "antwoord": "Dat elke boeking één eigenaar heeft die je kunt aanspreken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat zo is?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een overzicht met eigenaren.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om aanspreekbaarheid?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dubbele boekingen los je toch snel op?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-11",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet dat het weer zo’n praatsessie wordt.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet … weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat bedoel je met een praatsessie?",
+      "uitleg": "preciseren; nuttig, maar je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Was de vorige training te vaag?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Praten hoort bij een communicatietraining.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Dat mensen echt oefenen en feedback krijgen op hun eigen gesprekken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er dan wél, als ze dat doen?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik het programma voor tachtig procent praktijk.",
+      "uitleg": "ontwerpen voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke gesprekken bedoel je?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Feedback is spannend; dat willen mensen vaak niet.",
+      "uitleg": "bezwaar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-12",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet dat je elke avond nog je mail leest.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet … elke avond’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vind je dat ik te veel werk?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Vanaf hoe laat niet meer?",
+      "uitleg": "onderhandelen over de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik moet nu eenmaal bereikbaar zijn.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat we na het eten echt samen zijn.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als we dat zijn?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan leg ik mijn telefoon na het eten weg.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om aandacht?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Ik zit toch naast je?",
+      "uitleg": "haar ervaring ontkennen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-13",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet dat het weer misgaat met de herkansingen.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet … weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat ging er vorig jaar mis?",
+      "uitleg": "nuttig, maar je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie regelt de herkansingen?",
+      "uitleg": "zoekt de verantwoordelijke."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vorig jaar lag dat niet aan mij.",
+      "uitleg": "verdedigen."
+     }
+    ]
+   },
+   "antwoord": "Dat elke student binnen twee weken weet wanneer en waar hij herkanst.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat lukt?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan publiceer ik het herkansingsrooster tegelijk met de cijfers.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel herkansers zijn er?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Studenten moeten zelf ook opletten.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-14",
+   "soort": "Vermijding",
+   "zin": "Ik wil geen avondlessen meer.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘geen … meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je ’s avonds andere verplichtingen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel avondlessen heb je nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iemand moet de avondlessen geven.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat ik mijn uren overdag kan maken, ook als dat iets meer dagen kost.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als je overdag werkt?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan verplaats ik je naar het dagrooster.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus meer dagen is geen probleem?",
+      "uitleg": "toetst de voorwaarde, maar je klimt niet."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Avondlessen zijn juist rustig.",
+      "uitleg": "zijn wens wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-15",
+   "soort": "Vermijding",
+   "zin": "Ik wil dat overleg zonder dat de directeur erbij zit.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘zonder dat’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Durf je niet vrijuit te praten als hij erbij is?",
+      "uitleg": "vermoeden over een gevoelig punt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie wil je er wel bij?",
+      "uitleg": "uitvoering vóór belang."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Hij moet wel geïnformeerd worden.",
+      "uitleg": "bezwaar vóór onderzoek."
+     }
+    ]
+   },
+   "antwoord": "Dat we eerst onderling eerlijk kunnen bespreken wat we vinden.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat kan?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan plannen we eerst een overleg zonder hem.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om eerlijkheid?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je moet toch gewoon kunnen zeggen wat je vindt?",
+      "uitleg": "zijn ervaring wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-16",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet weer de hele zomer thuis zitten.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet weer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Heb je geen geld voor een vakantie?",
+      "uitleg": "vermoeden over een gevoelig punt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang heb je vrij?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Thuis is ook lekker.",
+      "uitleg": "zijn wens wegzetten."
+     }
+    ]
+   },
+   "antwoord": "Dat ik in elk geval een week iets nieuws zie.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als je dat ziet?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zoek ik samen met je een goedkope reis.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waar zou je heen willen?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je kunt ook in Nederland iets nieuws zien.",
+      "uitleg": "alternatief dat zijn wens wegzet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-17",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet dat mijn colleges op vrijdagmiddag staan.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet … op vrijdagmiddag’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Komen er op vrijdagmiddag weinig studenten?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk uur op vrijdag?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iemand moet de vrijdagmiddag vullen.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat ze op een moment staan waarop studenten er echt zijn.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat zo is?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan verplaats ik ze naar dinsdagochtend.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel komen er op vrijdag?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Opkomst is de verantwoordelijkheid van studenten.",
+      "uitleg": "verantwoordelijkheid verleggen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-18",
+   "soort": "Vermijding",
+   "zin": "We willen geen trainer die alleen maar vertelt.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘geen … alleen maar’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat willen jullie in plaats daarvan?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Hadden jullie zo’n trainer?",
+      "uitleg": "je blijft bij het negatieve."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel theorie mag er in?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Zonder theorie werkt het niet.",
+      "uitleg": "tegenspreken."
+     }
+    ]
+   },
+   "antwoord": "Iemand die met ons meekijkt in onze eigen praktijk.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er dan wél anders voor jullie?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan bied ik een sessie on the job aan.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welke praktijk bedoel je?",
+      "uitleg": "inhoud."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Meekijken is wel duurder.",
+      "uitleg": "bezwaar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-19",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet steeds achter de docenten aan hoeven.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet steeds’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Leveren ze hun beschikbaarheid te laat in?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Achter welke docenten?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat hoort bij je werk.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   },
+   "antwoord": "Dat docenten hun gegevens zelf op tijd invullen zonder herinnering.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat zo is?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik automatische herinneringen.",
+      "uitleg": "oplossing; je mist het belang."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel docenten zijn te laat?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Docenten hebben het ook druk.",
+      "uitleg": "de kant van de ander kiezen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-20",
+   "soort": "Vermijding",
+   "zin": "Ik wil geen discussie meer over wie de open dag draait.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘geen … meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wil niemand het doen?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer is de open dag?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Daar heb je als teamleider een rol in.",
+      "uitleg": "verantwoordelijkheid terugleggen."
+     }
+    ]
+   },
+   "antwoord": "Dat er een vaste toerbeurt is die iedereen kent.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als die er is?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een toerbeurtrooster voor drie jaar.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om eerlijkheid?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Een beetje discussie is gezond.",
+      "uitleg": "zijn punt wegzetten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-21",
+   "soort": "Vermijding",
+   "zin": "Ik wil niet dat we elke avond voor de tv eten.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘niet … elke avond’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Vind je de tv vervelend?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak dan wel?",
+      "uitleg": "onderhandelen over de maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Na een lange dag is dat juist lekker.",
+      "uitleg": "je eigen voorkeur ertegenover zetten."
+     }
+    ]
+   },
+   "antwoord": "Dat we aan tafel horen hoe ieders dag was.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als we dat horen?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan zetten we de tv voortaan uit tijdens het eten.",
+      "uitleg": "oplossing; het gesprek stopt."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om contact?",
+      "uitleg": "label in jouw woorden."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "We praten toch ook tijdens de reclame?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-22",
+   "soort": "Vermijding",
+   "zin": "Ik wil voorkomen dat studenten twee toetsen op één dag hebben.",
+   "patroon": "Vermijding",
+   "signaal": "Vermijding: ‘voorkomen dat’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vraagt naar het positieve beeld."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Krijg je daar klachten over?",
+      "uitleg": "vermoeden."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Over welke vakken gaat het?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat kan ik niet voor alle combinaties garanderen.",
+      "uitleg": "afwijzen."
+     }
+    ]
+   },
+   "antwoord": "Dat elke student per dag maar één toets heeft, met een dag ertussen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er wél, als dat zo is?",
+      "uitleg": "de vervolgvraag bij vermijding."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een spreiding per opleiding.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten hebben er nu twee?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "In het werkveld moet je ook schakelen.",
+      "uitleg": "zijn punt wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-23",
+   "soort": "Lokzin",
+   "zin": "Ik doe niet meer mee aan de open dagen.",
+   "patroon": "Besluit of nee",
+   "signaal": "Besluit: ‘ik doe niet meer mee’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dat is duidelijk. Hoe ben je daartoe gekomen?",
+      "uitleg": "eerst erkennen, dan naar de afweging."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; mist dat het besluit al genomen is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Weet je het zeker?",
+      "uitleg": "gesloten; zaait twijfel."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Maar we hebben je echt nodig.",
+      "uitleg": "ompraten."
+     }
+    ]
+   },
+   "antwoord": "Ik sta er elk jaar alleen en krijg er geen uren voor.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is voor jou belangrijk in hoe het nu verder gaat?",
+      "uitleg": "de vervolgvraag bij een besluit."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Als ik uren voor je regel, doe je dan wel mee?",
+      "uitleg": "verkapt ompraten."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om de uren?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Iedereen draagt een steentje bij.",
+      "uitleg": "oordeel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-24",
+   "soort": "Lokzin",
+   "zin": "Ik ben volgende week niet beschikbaar, ik ben op vakantie.",
+   "patroon": "Geen patroon",
+   "signaal": "Geen patroon: een mededeling (‘niet’ is hier feitelijk)",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dus de hele week niet, klopt dat?",
+      "uitleg": "samenvatten en controleren."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag bij een mededeling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waar ga je heen?",
+      "uitleg": "privé, en niet nodig."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat had je eerder moeten melden.",
+      "uitleg": "verwijt."
+     }
+    ]
+   },
+   "antwoord": "Klopt, maandag tot en met vrijdag.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Dan plan ik je die week nergens in. Fijne vakantie.",
+      "uitleg": "afronden en bevestigen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat is er wél, als je terug bent?",
+      "uitleg": "doorvragen zonder aanleiding."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Kun je maandagochtend nog even?",
+      "uitleg": "toch onderhandelen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Neem je je laptop mee?",
+      "uitleg": "een grens niet respecteren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-25",
+   "soort": "Lokzin",
+   "zin": "Ik krijg het rooster niet meer op papier.",
+   "patroon": "Verandering",
+   "signaal": "Verandering: ‘niet meer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat is er veranderd?",
+      "uitleg": "‘niet meer’ wijst hier op iets wat is weggevallen."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; dicht bij, maar mist de verandering."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Waarom wil je het op papier?",
+      "uitleg": "waarom-vraag."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Papier is niet meer van deze tijd.",
+      "uitleg": "oordeel."
+     }
+    ]
+   },
+   "antwoord": "Vroeger hing het rooster in de docentenkamer; nu staat het alleen in de app.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je terug willen hebben?",
+      "uitleg": "de vervolgvraag bij een verandering."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan hang ik weer een uitdraai op.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe vaak kijk je in de app?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "De app is altijd actueel, papier niet.",
+      "uitleg": "tegenargument."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-26",
+   "soort": "Lokzin",
+   "zin": "Dat nieuwe beleid is niet te doen.",
+   "patroon": "Oordeel zonder maatstaf",
+   "signaal": "Oordeel zonder maatstaf: ‘niet te doen’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou het voor jou wél werkbaar maken?",
+      "uitleg": "vraagt naar de verborgen maatstaf."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; dicht bij, maar mist de maatstaf."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Welk deel van het beleid?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het beleid is door de directie vastgesteld.",
+      "uitleg": "regel als antwoord."
+     }
+    ]
+   },
+   "antwoord": "Als ik per blok maar met één opleiding hoef af te stemmen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Waaraan zou je merken dat het werkt?",
+      "uitleg": "de vervolgvraag bij een oordeel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stel ik voor dat jij één opleiding krijgt.",
+      "uitleg": "oplossing voordat de maatstaf helder is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel opleidingen zijn het nu?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Andere collega’s redden het ook.",
+      "uitleg": "vergelijken met anderen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-27",
+   "soort": "Lokzin",
+   "zin": "Dat kan niet, dat mag niet van de examencommissie.",
+   "patroon": "Moeten en niet kunnen",
+   "signaal": "Moeten en niet kunnen: ‘dat kan niet’, ‘mag niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat gebeurt er als het toch anders gaat?",
+      "uitleg": "de regel beschermt iets; vraag naar het gevolg."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; mist de regel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie in de examencommissie?",
+      "uitleg": "personen zoeken."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zien we dan wel.",
+      "uitleg": "de regel negeren."
+     }
+    ]
+   },
+   "antwoord": "Dan is de toets niet geldig en moeten alle studenten opnieuw.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat wil je daarmee veiligstellen?",
+      "uitleg": "de vervolgvraag bij moeten."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan laat ik het zoals het is.",
+      "uitleg": "meegeven zonder het belang te kennen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoeveel studenten zijn het?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat zal zo’n vaart niet lopen.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-28",
+   "soort": "Lokzin",
+   "zin": "Daar kom ik later op terug, nu even niet.",
+   "patroon": "Uitstel",
+   "signaal": "Uitstel: ‘later’, ‘nu even niet’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Prima. Wat wil je nog afwegen?",
+      "uitleg": "uitstel verbergt twijfel; vraag naar de bron."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; past niet bij uitstel."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wanneer dan?",
+      "uitleg": "planning vóór onderzoek."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Het moet echt deze week besloten worden.",
+      "uitleg": "druk zetten."
+     }
+    ]
+   },
+   "antwoord": "Of ik het eerst met mijn teamleider moet afstemmen.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat moet er gebeuren voordat je kunt besluiten?",
+      "uitleg": "de vervolgvraag bij uitstel."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan stuur ik je teamleider een mail.",
+      "uitleg": "de beslissing overnemen."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie is je teamleider?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dat hoeft echt niet, je mag het zelf beslissen.",
+      "uitleg": "de twijfel wegredeneren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-29",
+   "soort": "Lokzin",
+   "zin": "Echt niemand wil nog op maandag lesgeven.",
+   "patroon": "Versterker of bewijs",
+   "signaal": "Versterker: ‘echt niemand’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat merk jij er zelf van?",
+      "uitleg": "‘echt niemand’ zoekt steun; haal het terug naar de eigen ervaring."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "vermijdingsvraag; mist de versterker."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Wie heb je het gevraagd?",
+      "uitleg": "bewijs opvragen."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Er staan anders twaalf docenten op maandag.",
+      "uitleg": "tegenspreken met feiten."
+     }
+    ]
+   },
+   "antwoord": "Ik moet elke maandag drie vervangers zoeken.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor jou?",
+      "uitleg": "de vervolgvraag bij een versterker."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan maak ik een vervangersrooster.",
+      "uitleg": "oplossing voordat het belang bekend is."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe lang duurt dat zoeken?",
+      "uitleg": "maat."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Vervangers zoeken hoort bij je taak.",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L1-BP-VM-30",
+   "soort": "Lokzin",
+   "zin": "Elke keer krijg ik de roostermail op zaterdag.",
+   "patroon": "Herhaling",
+   "signaal": "Herhaling: ‘elke keer’",
+   "stap1": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat betekent het voor je dat dit steeds gebeurt?",
+      "uitleg": "‘elke keer’ wijst op een patroon."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Wat zou je in plaats daarvan willen?",
+      "uitleg": "goede vraag, maar mist de herhaling."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Hoe laat komt die mail?",
+      "uitleg": "details."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Dan lees je hem gewoon op maandag.",
+      "uitleg": "afdoen."
+     }
+    ]
+   },
+   "antwoord": "Dat mijn weekend er toch mee begint met werk.",
+   "stap2": {
+    "opties": [
+     {
+      "type": "juist",
+      "tekst": "Wat zou je nodig hebben om erop te vertrouwen dat het anders gaat?",
+      "uitleg": "de vervolgvraag bij herhaling."
+     },
+     {
+      "type": "bijna1",
+      "tekst": "Dan verstuur ik hem voortaan op vrijdag.",
+      "uitleg": "toezegging; prima, maar het vertrouwen blijft onbesproken."
+     },
+     {
+      "type": "bijna2",
+      "tekst": "Dus het gaat om je weekend?",
+      "uitleg": "samenvatting op hetzelfde niveau."
+     },
+     {
+      "type": "misgreep",
+      "tekst": "Je hoeft hem toch niet te openen?",
+      "uitleg": "bagatelliseren."
+     }
+    ]
+   }
+  }
+ ]
+}
