@@ -1,5 +1,5 @@
 {
- "versie": "1.6",
+ "versie": "1.8",
  "families": [
   {
    "code": "1",
@@ -51,6 +51,39 @@
      ]
     }
    ]
+  },
+  {
+   "id": "les2",
+   "titel": "Les 2 · Helder oordelen en reageren",
+   "onderdelen": [
+    {
+     "id": "vvv-ver",
+     "titel": "Vragen beantwoorden en herstellen (VVV en VER)",
+     "mixTitel": "VVV en VER door elkaar",
+     "sets": [
+      "les2/vvv.json",
+      "les2/ver.json"
+     ]
+    },
+    {
+     "id": "wen",
+     "titel": "Wat – En dus – En nu",
+     "mixTitel": "Alle opgaven",
+     "sets": [
+      "les2/wen.json"
+     ]
+    },
+    {
+     "id": "bluf",
+     "titel": "BLUF: de kern eerst",
+     "mixTitel": "Alle opgaven",
+     "sets": [
+      "les2/bluf.json"
+     ]
+    }
+   ]
   }
- ]
+ ],
+ "structuren": "structuren.json",
+ "naslag": "naslag.json"
 }

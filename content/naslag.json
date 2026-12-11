@@ -1,0 +1,663 @@
+{
+ "versie": "1.0",
+ "titel": "Naslag",
+ "themas": [
+  {
+   "id": "houding",
+   "titel": "Houding en mensbeeld",
+   "intro": "Waarom mensen meebewegen, en welke houding daarbij past.",
+   "kaarten": [
+    {
+     "term": "Drie waarnemingen over mensen",
+     "kern": "Mensen willen zich belangrijk voelen, handelen vanuit hun eigen verlangens en verdedigen hun standpunt zodra hun zelfrespect geraakt wordt.",
+     "punten": [
+      "‘Mijn’ is het krachtigste woord: mijn rooster, mijn team.",
+      "Wie eerst begrijpt waarom de ander iets vindt, hoeft dat standpunt niet aan te vallen."
+     ],
+     "bron": "Carnegie",
+     "les": "1"
+    },
+    {
+     "term": "Oprechte belangstelling",
+     "kern": "Belangstelling is zichtbaar wanneer het antwoord van de ander verandert wat jij daarna vraagt, zegt of voorstelt.",
+     "punten": [
+      "Toets: zou ik net zo luisteren als de ander precies wist wat ik deed en waarom?"
+     ],
+     "bron": "Carnegie",
+     "les": "1"
+    },
+    {
+     "term": "Waardering, geen vleierij",
+     "kern": "Vleierij is algemeen en berekend; waardering is concreet. Benoem de handeling, de kwaliteit en het effect.",
+     "zin": "“Dat je de lesweken al per blok had gegroepeerd, scheelde me een dag uitzoekwerk.”",
+     "bron": "Carnegie",
+     "les": "1"
+    },
+    {
+     "term": "Je eerste reactie is een oordeel",
+     "kern": "De eerste reactie op wat iemand zegt is een evaluatie (Rogers). Wantrouw die reactie: ze is meestal verdedigend.",
+     "punten": [
+      "Er is altijd een reden waarom de ander zo denkt. Zoek die eerst."
+     ],
+     "zin": "“Als ik in jouw plaats zat, zou ik hetzelfde willen weten.”",
+     "bron": "Carnegie",
+     "les": "2"
+    },
+    {
+     "term": "Geen ruzie winnen",
+     "kern": "Een ruzie valt niet te winnen: wie wint, heeft de ander vernederd en niet overtuigd. Stellig in de zaak, rustig in de vorm.",
+     "punten": [
+      "Franklin schrapte ‘zeker’ en ‘ongetwijfeld’ en zei ‘naar ik het nu zie’."
+     ],
+     "zin": "“Naar ik het nu zie… In dit geval lijkt het anders te liggen.”",
+     "bron": "Carnegie",
+     "les": "2"
+    },
+    {
+     "term": "Ongelijk snel toegeven",
+     "kern": "Geef je ongelijk snel en nadrukkelijk toe, voordat de ander het doet. Dan neem je hem de rol van aanklager af.",
+     "bron": "Carnegie",
+     "les": "2"
+    },
+    {
+     "term": "De ander het idee laten hebben",
+     "kern": "Een voorstel dat begint bij de eigen nummer één van de ander, is ook een beetje van hem.",
+     "bron": "Carnegie",
+     "les": "3"
+    },
+    {
+     "term": "Zifter, geen alchemist",
+     "kern": "Je zoekt uit of jouw voorstel past. Je probeert niet van iets wat niet past toch goud te maken. Past het niet, dan zeg je dat eerlijk.",
+     "bron": "Belfort",
+     "les": "1, 3"
+    }
+   ]
+  },
+  {
+   "id": "model",
+   "titel": "Het model van Belfort",
+   "intro": "De kaart waarop je ziet waar de ander staat en waar het gesprek naartoe gaat.",
+   "kaarten": [
+    {
+     "term": "Drie Tienen",
+     "kern": "Op het moment van ja moet de ander zeker genoeg zijn over drie dingen: het aanbod, jou als persoon en de organisatie achter jou.",
+     "punten": [
+      "Aanbod: je roostervoorstel, je inzetplanning, je training.",
+      "Persoon: vertrouwen en verbinding.",
+      "Organisatie: komt wat we afspreken ook echt in het rooster, en wordt het bijgehouden?"
+     ],
+     "bron": "Belfort",
+     "les": "2"
+    },
+    {
+     "term": "Zekerheidsschaal",
+     "kern": "Zekerheid staat op een schaal van 1 tot 10. Niemand begint op nul: eerdere ervaringen zetten iemand al ergens op de schaal.",
+     "bron": "Belfort",
+     "les": "2"
+    },
+    {
+     "term": "Rationele en emotionele zekerheid",
+     "kern": "Per Tien: klopt de redenering (rationeel) en voelt het goed (emotioneel)?",
+     "punten": [
+      "Rationeel tekort: “dat klopt niet met wat ik weet.”",
+      "Emotioneel tekort: “het klinkt logisch, maar…”, “ik wil er nog even over nadenken.”"
+     ],
+     "bron": "Belfort",
+     "les": "2"
+    },
+    {
+     "term": "De tweede Tien: rapport",
+     "kern": "Vertrouwen in jou rust op zorg (je geeft om zijn belang) en gelijkenis (hij merkt dat je op hem lijkt). Het ontstaat in het informatie verzamelen zelf.",
+     "punten": [
+      "Rapport is geen bezit: het verandert met elke uitspraak."
+     ],
+     "bron": "Belfort",
+     "les": "1"
+    },
+    {
+     "term": "Rookgordijn",
+     "kern": "Het bezwaar dat iemand noemt, is zelden de echte twijfel. “Ik moet erover nadenken” zegt hij liever dan “ik weet niet of ik jou vertrouw.”",
+     "bron": "Belfort",
+     "les": "2"
+    },
+    {
+     "term": "De rechte lijn",
+     "kern": "Links de opening, rechts het besluit, met boven en onder een grens.",
+     "punten": [
+      "Op de lijn: jij praat, elk woord heeft een doel.",
+      "Tussen lijn en grens: de ander praat, jij luistert. Daar haal je informatie op.",
+      "Buiten de grens: de regie is weg."
+     ],
+     "bron": "Belfort",
+     "les": "3"
+    },
+    {
+     "term": "Twee helften",
+     "kern": "Eerste helft: regie, informatie, rapport. Tweede helft: presentatie, bezwaren, looping. Wie de eerste helft goed doet, hoeft in de tweede minder te overtuigen.",
+     "bron": "Belfort",
+     "les": "3"
+    },
+    {
+     "term": "Regie",
+     "kern": "Regie zit niet in wie het meest praat, maar in wie de volgende vraag kiest.",
+     "bron": "Belfort",
+     "les": "1, 3"
+    },
+    {
+     "term": "Kruit droog houden",
+     "kern": "Neem pijn niet te vroeg weg. Wie direct geruststelt, haalt de urgentie weg en belooft een oplossing voordat hij het probleem kent.",
+     "bron": "Belfort",
+     "les": "1, 3"
+    },
+    {
+     "term": "Overstapzin",
+     "kern": "Het einde van de eerste helft. Werkt alleen als het waar is.",
+     "zin": "“Op basis van alles wat je me net vertelde, past dit precies bij je.”",
+     "bron": "Belfort",
+     "les": "3"
+    }
+   ]
+  },
+  {
+   "id": "luisteren",
+   "titel": "Luisteren",
+   "intro": "Horen wat er gezegd wordt, wat het betekent en wat er op het spel staat.",
+   "kaarten": [
+    {
+     "term": "Drie niveaus",
+     "kern": "Inhoud: wat er feitelijk gebeurt. Betekenis: hoe de ander het ziet. Belang: wat hij wil bereiken of beschermen.",
+     "zin": "“Wat speelt er?” — “Wat betekent dat voor jou?” — “Wat moet er in elk geval overeind blijven?”",
+     "bron": "eigen model",
+     "les": "1"
+    },
+    {
+     "term": "Verzoek of belang",
+     "kern": "Het verzoek is de oplossing die de ander zelf bedacht. Het belang is wat die oplossing moet opleveren. Wie op het verzoek reageert, loopt vast als het verzoek niet kan.",
+     "punten": [
+      "Een beperking begrenst de mogelijke oplossingen (“twee studenten kunnen alleen op donderdag”)."
+     ],
+     "bron": "eigen model",
+     "les": "1"
+    },
+    {
+     "term": "Zichtbaar luisteren",
+     "kern": "Stil zitten, aankijken, meedenken terwijl de ander praat (Eliot). Laat merken dat het antwoord aankomt: knikken, meeleven, subtiel afstemmen op tempo en woordkeus.",
+     "bron": "Carnegie, Belfort",
+     "les": "1"
+    },
+    {
+     "term": "Drie soorten ruis",
+     "kern": "Externe ruis (drukke omgeving), lichamelijke ruis (moe, gespannen) en psychologische ruis (al bezig met je antwoord of oordeel).",
+     "bron": "Abrahams",
+     "les": "1"
+    },
+    {
+     "term": "Gas terugnemen",
+     "kern": "Vertraag bewust: laat een stilte bestaan, laat de ander zijn gedachte afmaken, en vraag pas daarna verder.",
+     "bron": "Abrahams",
+     "les": "1"
+    },
+    {
+     "term": "Toon van je vraag",
+     "kern": "Dezelfde vraag kan klinken als verhoor of als uitnodiging.",
+     "punten": [
+      "Vragen: ‘ik wil het echt weten’.",
+      "Vragen naar een probleem: ‘ik voel je pijn’."
+     ],
+     "bron": "Belfort",
+     "les": "1"
+    },
+    {
+     "term": "Advies of klankbord?",
+     "kern": "Niet iedereen die over een probleem praat, wil een oplossing.",
+     "punten": [
+      "Verleden tijd, herhaling, emotie, geen vraag: klankbord.",
+      "Concrete vraag (“wat zou jij doen?”): eerst onderzoeken, dan adviseren."
+     ],
+     "zin": "“Wil je dat ik meedenk, of wil je het eerst even kwijt?”",
+     "bron": "Carnegie",
+     "les": "1"
+    },
+    {
+     "term": "Begrijpen zonder over te nemen",
+     "kern": "Je kunt weergeven hoe de ander het ziet zonder zijn verklaring als feit over te nemen. Vul ook geen betekenis voor hem in.",
+     "zin": "“Je denkt dat het systeem de dubbele invoer veroorzaakt. Ik wil nagaan op welk moment die ontstaat.”",
+     "les": "1"
+    }
+   ]
+  },
+  {
+   "id": "onderzoeken",
+   "titel": "Onderzoeken en doorvragen",
+   "intro": "Welke informatie je zoekt, in welke volgorde, en wanneer je stopt.",
+   "kaarten": [
+    {
+     "term": "Vier richtingen",
+     "kern": "Situatie, oorzaak, gevolg, oplossing. Geen vragenlijst: ze helpen je horen wat er al is en wat ontbreekt.",
+     "punten": [
+      "Situatie: wanneer, bij wie, hoe vaak.",
+      "Oorzaak: waardoor, en waaruit blijkt dat?",
+      "Gevolg: wat het kost en voor wie (= de pijn).",
+      "Oplossing: wat er anders moet, in de woorden van de ander."
+     ],
+     "bron": "eigen model",
+     "les": "1"
+    },
+    {
+     "term": "Begin bij een concreet voorval",
+     "kern": "“Wat ging er afgelopen dinsdag mis?” levert een beschrijving op. “Waarom gaat het altijd fout?” klinkt als een beschuldiging.",
+     "zin": "“Kun je de laatste keer beschrijven?”",
+     "les": "1"
+    },
+    {
+     "term": "De vorm van je vraag",
+     "kern": "Open verkent, gesloten controleert. Eén vraag tegelijk. Stop het antwoord niet in de vraag.",
+     "zin": "Niet: “Zou een training niet helpen?” Wel: “Wat hebben je mensen nodig om dit zelf te kunnen?”",
+     "les": "1"
+    },
+    {
+     "term": "Signalen dat er iets ontbreekt",
+     "kern": "Vaag woord, generalisatie (altijd, iedereen), weglating, vergelijking zonder maat, aangenomen oorzaak, gedachtelezen, onbenoemde partij, verdwenen voorwaarde.",
+     "zin": "“Wanneer ging het wel goed?” — “Waaraan merk je dat?” — “Wie beslist?”",
+     "bron": "metamodel",
+     "les": "1, 3"
+    },
+    {
+     "term": "Belangmodelvragen",
+     "kern": "Per taalsignaal de vraag die naar het belang leidt, in vijf families: Oplossingen, Afwijzingen, Vergelijkingen, Inkledingen en Oordelen.",
+     "punten": [
+      "Metamodelvragen maken de inhoud preciezer; belangmodelvragen gaan een niveau omhoog, naar het belang.",
+      "Oefen ze in de app onder Les 1."
+     ],
+     "bron": "eigen model",
+     "les": "1"
+    },
+    {
+     "term": "Sorteren in vier vakken",
+     "kern": "Sorteer bij het samenvatten wat je hoorde in situatie, oorzaak, gevolg en oplossing. Dan zie je welk vak leeg of vaag blijft.",
+     "les": "1"
+    },
+    {
+     "term": "Eerst breed, dan diep",
+     "kern": "Zorg dat elk vak globaal gevuld is, en ga daarna de diepte in waar het antwoord ertoe doet.",
+     "punten": [
+      "Belfort: een ui pellen, van de buitenkant naar binnen."
+     ],
+     "bron": "Belfort",
+     "les": "1, 3"
+    },
+    {
+     "term": "De doorvraagtoets",
+     "kern": "Zou het antwoord mijn beeld, mijn advies of mijn volgende stap veranderen? Zo niet, dan is de vraag nu niet nodig.",
+     "les": "1, 3"
+    },
+    {
+     "term": "Domeinen van informatie verzamelen",
+     "kern": "Behoefte, niet-wensen, pijn, waarden, ervaringen en overtuigingen, voorwaarden, beslisruimte en belang. Kies vooraf welke voor het besluit van vandaag tellen.",
+     "bron": "Belfort",
+     "les": "3"
+    },
+    {
+     "term": "Vragenvolgorde",
+     "kern": "Ervaring → wat werkte en wat niet → einddoel → zwaarstwegende factor.",
+     "zin": "“Hoe ging het tot nu toe?” — “Wat wil je zeker behouden?” — “Hoe zou het er idealiter uitzien?” — “Wat weegt het zwaarst?”",
+     "bron": "Belfort",
+     "les": "3"
+    },
+    {
+     "term": "Laten rangschikken",
+     "kern": "Laat de ander zijn wensen ordenen voordat je een voorstel doet. Zo ziet hij zelf dat niet alles tegelijk kan, en weet jij waarop je voorstel beoordeeld wordt.",
+     "punten": [
+      "Moment: aan het eind van de vragen, vlak voor de samenvatting."
+     ],
+     "zin": "“Als ik er maar één echt goed kon regelen, welke zou je kiezen? En als tweede?” — “Eis of wens?”",
+     "bron": "Belfort",
+     "les": "3"
+    },
+    {
+     "term": "Pijn voelbaar houden",
+     "kern": "Maak de pijn concreet met vervolgvragen en bewaar de oplossing voor de presentatie. Begrip tonen mag; geruststellen nog niet.",
+     "zin": "“Altijd? Wat betekent dat voor jullie in die week?”",
+     "bron": "Belfort",
+     "les": "3"
+    },
+    {
+     "term": "Wie nog meer?",
+     "kern": "Een wens raakt bijna altijd meer partijen: wie beslist, wie moet meewerken, wie heeft er belang bij?",
+     "zin": "“Wie moet hier verder iets van vinden?”",
+     "les": "3"
+    },
+    {
+     "term": "Killer slotvraag",
+     "kern": "Sluit je vragen af met één open vraag, en wacht. Wacht dan nog even.",
+     "zin": "“Is er iets wat ik niet heb gevraagd en wat ik wel zou moeten weten?”",
+     "bron": "Abrahams, Belfort",
+     "les": "3"
+    }
+   ]
+  },
+  {
+   "id": "regie",
+   "titel": "Gespreksregie en route",
+   "intro": "Hoe je een gesprek opent, op koers houdt en de eerste helft afsluit.",
+   "kaarten": [
+    {
+     "term": "Begin bij het besluit",
+     "kern": "Bepaal vooraf het besluit waar de ander ja op kan zeggen. Niemand koopt een nee.",
+     "punten": [
+      "Onderscheid het eindresultaat en de beslissing van vandaag."
+     ],
+     "bron": "Belfort",
+     "les": "3"
+    },
+    {
+     "term": "Voorbereiding in drie zinnen",
+     "kern": "Aan het eind wil ik dat we kunnen besluiten over … Daarvoor moet ik weten … De ander zou daar ja op zeggen omdat …",
+     "punten": [
+      "Kun je de derde zin niet invullen, dan is dat wat je in de eerste helft gaat ophalen."
+     ],
+     "les": "3"
+    },
+    {
+     "term": "Opening",
+     "kern": "Aanleiding, wat jij wilt begrijpen, wat het de ander oplevert, en toestemming om vragen te stellen.",
+     "zin": "“Mag ik eerst een paar vragen stellen, zodat ik precies weet waar het wringt? Is er iets wat jij vandaag zeker duidelijk wilt krijgen?”",
+     "bron": "Belfort",
+     "les": "3"
+    },
+    {
+     "term": "Toestemming met ‘zodat’",
+     "kern": "Wie toestemming geeft om vragen te beantwoorden, verbindt zich aan het gesprek. Een reden erbij maakt ja makkelijker.",
+     "punten": [
+      "Het kopieerapparaat: zelfs een nietszeggende reden met ‘omdat’ verhoogde de bereidheid."
+     ],
+     "bron": "Belfort, Abrahams",
+     "les": "3"
+    },
+    {
+     "term": "Gids-les",
+     "kern": "Vertel aan het begin waar het gesprek naartoe gaat. Wie weet wat er komt, luistert beter.",
+     "bron": "Abrahams",
+     "les": "3"
+    },
+    {
+     "term": "Zijwegen: snelweg met afritten",
+     "kern": "Je mag een afslag nemen, maar je gaat weer de snelweg op. Bevat de zijweg iets wat telt, maak er een vraag van; zo niet, erken kort en stuur terug met een reden.",
+     "zin": "“Dat neem ik mee voor de jaarplanning. Om vandaag te kiezen, wil ik eerst weten wie over de inzet beslist.”",
+     "bron": "Abrahams",
+     "les": "3"
+    },
+    {
+     "term": "Vier routes na de eerste helft",
+     "kern": "Overstappen naar je voorstel, eerst onderzoeken, aanpassen, of eerlijk afronden.",
+     "punten": [
+      "Aanpassen wordt het vaakst overgeslagen. Open blijven is beïnvloeden met een beter voorstel."
+     ],
+     "zin": "“Ik had iets anders voorbereid, maar wat je vertelt vraagt om …”",
+     "bron": "Belfort",
+     "les": "3"
+    }
+   ]
+  },
+  {
+   "id": "controleren",
+   "titel": "Samenvatten, controleren en bijstellen",
+   "intro": "De cyclus vóór je adviseert: onderzoeken → samenvatten → controleren → bijstellen → advies.",
+   "kaarten": [
+    {
+     "term": "Parafraseren op de essentie",
+     "kern": "Niet herhalen wat er gezegd is, maar verwoorden waar het om gaat. In de woorden van de ander, met de voorwaarden erin.",
+     "zin": "“Voor jou staat … voorop, op voorwaarde dat …”",
+     "bron": "Abrahams",
+     "les": "1, 3"
+    },
+    {
+     "term": "Controleren met ruimte",
+     "kern": "Na een controlevraag wacht je. Begrip is geen instemming.",
+     "zin": "“Klopt dat, of mis ik iets?”",
+     "les": "1, 3"
+    },
+    {
+     "term": "Een correctie is winst",
+     "kern": "Ze kost nu één zin, en na je voorstel een heel gesprek. Maak het veranderde beeld hoorbaar en laat het gevolgen hebben voor wat je doet.",
+     "zin": "“Dan zit het anders dan ik dacht: …”",
+     "les": "1"
+    },
+    {
+     "term": "Herstellen als je te snel was",
+     "kern": "Benoem wat je zei, wat daarvan niet vaststaat, wat dat betekent en wat je nu doet. Geen uitleg over wat je eigenlijk bedoelde.",
+     "zin": "“Ik zei dat vrijdag haalbaar was. Daarbij had ik de toestemming nog niet gecontroleerd. Ik laat je om vier uur weten wanneer dat besluit valt.”",
+     "les": "2"
+    },
+    {
+     "term": "Wanneer je adviseert",
+     "kern": "Hoeveel je moet weten, hangt af van het gewicht van de beslissing. Luisteren geeft geen recht op eindeloos onderzoek.",
+     "les": "1, 3"
+    }
+   ]
+  },
+  {
+   "id": "oordelen",
+   "titel": "Oordelen en twijfel plaatsen",
+   "intro": "Wat er bij jou gebeurt tussen horen en antwoorden.",
+   "kaarten": [
+    {
+     "term": "Waarneming, interpretatie, afweging",
+     "kern": "Waarneming: wat je hoort of leest, met de herkomst. Interpretatie: de betekenis die je eraan geeft. Afweging: wat je daarom nu doet.",
+     "les": "2"
+    },
+    {
+     "term": "Snel en langzaam oordelen",
+     "kern": "Een snelle indruk is bruikbaar waar patronen voorspelbaar zijn. Bij wat iemand drijft veel minder. Een sterk gevoel van zekerheid zegt niets over de juistheid.",
+     "bron": "Kahneman",
+     "les": "2"
+    },
+    {
+     "term": "Onderbouwing past bij de stap",
+     "kern": "Een verkennende vraag mag rusten op een vermoeden; een verwijt, toezegging of besluit vraagt meer. Formuleer afgebakend, niet als eigenschap.",
+     "zin": "Niet “Deze opleiding levert altijd te laat aan”, maar “In deze drie weken kwam de aanlevering na de deadline.”",
+     "les": "2"
+    },
+    {
+     "term": "De toetsvraag",
+     "kern": "Wat zou ik zien of horen als mijn verklaring niet klopt, en heb ik daar al naar gevraagd?",
+     "les": "2"
+    },
+    {
+     "term": "Een verklaring toetsen in vier stappen",
+     "kern": "1 Benoem de verklaring als verklaring. 2 Bedenk een tweede die tot een andere handeling leidt. 3 Zoek het gegeven dat ze onderscheidt en vraag ernaar. 4 Stop zodra het antwoord je keuze niet meer verandert.",
+     "les": "2"
+    },
+    {
+     "term": "Algemeen antwoord",
+     "kern": "“Het is druk” past bij elke verklaring. Vraag naar het onderscheid.",
+     "zin": "“Wat heeft nu voorrang, en wie bepaalt dat?”",
+     "les": "2"
+    },
+    {
+     "term": "Bronnen die elkaar tegenspreken",
+     "kern": "Controleer of ze over dezelfde afspraak en versie gaan. Benoem het verschil zonder oordeel en houd de grens van je onderzoek zichtbaar.",
+     "zin": "“In de bevestiging staat dinsdag. Jij noemt donderdag. Is de afspraak daarna nog aangepast?”",
+     "les": "2"
+    },
+    {
+     "term": "Waar zit de twijfel?",
+     "kern": "Bij welke Tien, en rationeel of emotioneel? Je eerste vermoeden toets je met een vervolgvraag.",
+     "zin": "“Waar twijfel je nog het meest over: of het werkt, of het bij jullie past, of iets anders?” — “Wat zou je moeten zien om zeker te zijn?”",
+     "bron": "Belfort",
+     "les": "2"
+    },
+    {
+     "term": "Vier soorten twijfelsituaties",
+     "kern": "Er ontbreekt zekerheid (gericht opbouwen) · het aanbod past niet (eerlijk zeggen) · de belangen verschillen (afweging zichtbaar maken, wie beslist?) · een duidelijke afwijzing (afronden en respecteren).",
+     "les": "2"
+    }
+   ]
+  },
+  {
+   "id": "antwoorden",
+   "titel": "Antwoorden onder druk",
+   "intro": "Rustig en helder reageren op een onverwachte of kritische vraag.",
+   "kaarten": [
+    {
+     "term": "Eerst rust",
+     "kern": "Spanning hoort erbij en maakt alert. Adem uit en maak de uitademing twee keer zo lang als de inademing. Benoem de spanning voor jezelf als alertheid.",
+     "bron": "Abrahams",
+     "les": "2"
+    },
+    {
+     "term": "Een pauze mag",
+     "kern": "Een korte pauze hoeft geen uitleg, maar een zin maakt haar begrijpelijk.",
+     "zin": "“Ik wil even scheiden wat vaststaat en wat nog openstaat.”",
+     "bron": "Abrahams",
+     "les": "2"
+    },
+    {
+     "term": "Wat wordt er gevraagd?",
+     "kern": "Een feit, een verklaring, een oordeel of een besluit? Leiden twee lezingen tot een ander antwoord, vraag het. Anders antwoord je direct.",
+     "zin": "“Bedoel je of we klaar zijn, of wil je nu de datum vastleggen?”",
+     "les": "2"
+    },
+    {
+     "term": "De voorwaarde hoort in de kern",
+     "kern": "Noem extra inzet of een besluit van een ander in de eerste zin, niet achteraf.",
+     "zin": "“Ja, als … Dat betekent … Ik laat je … weten.”",
+     "les": "2"
+    },
+    {
+     "term": "Een voorstel is nog geen afspraak",
+     "kern": "Formuleer een voorstel niet alsof de ander al gekozen heeft.",
+     "zin": "“Er is volgende week ruimte. Wil je die optie bespreken?”",
+     "les": "2"
+    },
+    {
+     "term": "Ja, en",
+     "kern": "Erken wat de ander inbrengt en bouw erop voort, in plaats van ‘ja, maar’. Zoek eerst de punten waarover je het eens bent.",
+     "bron": "Abrahams",
+     "les": "2"
+    },
+    {
+     "term": "Structuur is geen bewijs",
+     "kern": "Ook een zwak onderbouwde boodschap kan helder klinken. Blijf vragen: welk deel weet ik, en welk deel moet ik nog controleren?",
+     "les": "2"
+    }
+   ]
+  },
+  {
+   "id": "afkortingen",
+   "titel": "Afkortingen en structuren (Abrahams)",
+   "intro": "Alle korte structuren uit Think Faster, Talk Smarter. Waar het traject ze oefent, staat bij ‘les’.",
+   "kaarten": [
+    {
+     "term": "VVV",
+     "kern": "Vraag – Voorbeeld – Voordeel. Beantwoord de vraag in één zin, geef een voorbeeld, noem wat het voor de vraagsteller betekent.",
+     "punten": [
+      "Bij een kritische vraag zeg je in de voordeelstap wat je eraan doet.",
+      "Daarna terug naar je lijn."
+     ],
+     "bron": "Abrahams",
+     "les": "2 (en 11)"
+    },
+    {
+     "term": "VER",
+     "kern": "Verantwoordelijkheid – Erken – Rectificeer. Zeg wat jij deed, benoem het gevolg voor de ander, zeg hoe je het herstelt.",
+     "punten": [
+      "Geen ‘het spijt me als…’, geen ‘maar’, niet te lang wachten."
+     ],
+     "bron": "Abrahams",
+     "les": "2"
+    },
+    {
+     "term": "Wat – En dus – En nu",
+     "kern": "Onderwerp → waarom het ertoe doet voor de luisteraar → wat we ermee doen. De multitool: als je er één leert, deze.",
+     "bron": "Abrahams",
+     "les": "2"
+    },
+    {
+     "term": "BLUF",
+     "kern": "Bottom line up front: de kern eerst, daarna alleen het detail dat de ander nodig heeft. Begraaf de kern niet.",
+     "bron": "Abrahams",
+     "les": "2 (en 8)"
+    },
+    {
+     "term": "PREP",
+     "kern": "Punt – Reden – Voorbeeld – Punt. Een standpunt onderbouwen en terugkomen op de bewering.",
+     "bron": "Abrahams",
+     "les": "8"
+    },
+    {
+     "term": "Probleem – Oplossing – Profijt",
+     "kern": "Pijnpunt → aanpak → voordeel. De opbouw van een pitch of presentatie; bij verwachte weerstand eerst het profijt.",
+     "bron": "Abrahams",
+     "les": "8"
+    },
+    {
+     "term": "Vergelijking – Contrast – Conclusie",
+     "kern": "Overeenkomsten → verschillen → conclusie. Opties afwegen, of een alternatief voorleggen aan twee partijen.",
+     "bron": "Abrahams",
+     "les": "14"
+    },
+    {
+     "term": "STAR",
+     "kern": "Situatie – Taak – Actie – Resultaat. Een eigen ervaring vertellen, bijvoorbeeld in een sollicitatie.",
+     "bron": "Abrahams",
+     "les": "15"
+    },
+    {
+     "term": "4 I's",
+     "kern": "Informatie – Impact – Invitatie – Implicaties. Feedback als uitnodiging om samen een probleem op te lossen.",
+     "bron": "Abrahams",
+     "les": "14"
+    },
+    {
+     "term": "WWWW",
+     "kern": "Waarom zijn we hier – Wie ben je – Wetenswaardigheden – Wens. Een toost, huldiging of introductie.",
+     "bron": "Abrahams",
+     "les": "15"
+    },
+    {
+     "term": "Bonusstructuur pitch",
+     "kern": "Stel dat je… / Zodat… / Bijvoorbeeld… / En dat is nog niet alles… Steun vragen voor je eigen onderneming.",
+     "bron": "Abrahams",
+     "les": "15"
+    },
+    {
+     "term": "ABP",
+     "kern": "AngstBeheersPlan: drie tot vijf technieken tegen de spanningssymptomen die jou het meest hinderen, als geheugensteun. Testen en bijstellen.",
+     "bron": "Abrahams",
+     "les": "5"
+    },
+    {
+     "term": "abc van spreekangst",
+     "kern": "A affectief (gevoel), B gedrag en lichaam, C cognitief (black-out, zelfspraak). Elke groep heeft eigen technieken.",
+     "bron": "Abrahams",
+     "les": "5"
+    },
+    {
+     "term": "Gas terugnemen – ruimte – welwillend",
+     "kern": "Pace, Space & Grace: vertragen, ruimte maken voordat je reageert, en welwillend zijn, ook voor jezelf.",
+     "bron": "Abrahams",
+     "les": "1, 7"
+    },
+    {
+     "term": "Weten – voelen – doen",
+     "kern": "Je doel in drie lagen: wat moet de ander weten, voelen en doen?",
+     "bron": "Abrahams",
+     "les": "4"
+    },
+    {
+     "term": "Next play",
+     "kern": "Blijf niet hangen in wat er net gebeurde; gun jezelf het gevoel en richt je op de volgende actie.",
+     "bron": "Abrahams",
+     "les": "12"
+    },
+    {
+     "term": "Oma-test",
+     "kern": "Zou iemand zonder voorkennis het begrijpen? Tegen de vloek van kennis.",
+     "bron": "Abrahams",
+     "les": "9"
+    }
+   ]
+  }
+ ]
+}

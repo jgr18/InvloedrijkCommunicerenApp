@@ -1,0 +1,1016 @@
+{
+ "set": "vvv",
+ "titel": "VVV · een vraag beantwoorden",
+ "structuur": "VVV",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L2-VVV-01",
+   "structuur": "VVV",
+   "situatie": "Teamoverleg. Je licht het nieuwe rooster toe. Een docent onderbreekt je.",
+   "zin": "Waarom staan de practica dit jaar allemaal op vrijdag?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Omdat de labs alleen op vrijdag vrij zijn voor het hele cohort tegelijk.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Nou, dat is een lang verhaal, het begon eigenlijk met de verbouwing vorig jaar…",
+       "uitleg": "aanloop; het antwoord komt pas veel later."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Daar is goed over nagedacht, dat kan ik je verzekeren.",
+       "uitleg": "geruststelling zonder antwoord."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat is niet mijn keuze geweest.",
+       "uitleg": "afschuiven in plaats van antwoorden."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Op dinsdag zit chemie er bijvoorbeeld de hele dag in; dan kan maar de helft van je groep tegelijk.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er spelen allerlei roostertechnische factoren mee, zoals de bezetting, de beschikbaarheid van docenten en de groepsgrootte.",
+       "uitleg": "algemeen; geen voorbeeld dat het zichtbaar maakt."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Bij andere hogescholen zie je dit ook vaak; daar staan de practica zelfs allemaal op maandag of op vrijdag.",
+       "uitleg": "voorbeeld dat niets zegt over zijn situatie."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Vorig jaar klaagde jouw team ook al over de labs.",
+       "uitleg": "voorbeeld als verwijt."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Voor jouw groep betekent het dat iedereen tegelijk practicum heeft, dus je geeft niets meer dubbel.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Voor mij scheelt het enorm veel puzzelwerk, omdat ik de labs niet meer per halve groep hoef in te delen.",
+       "uitleg": "voordeel voor jou, niet voor hem."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus daarom staan ze op vrijdag.",
+       "uitleg": "herhaalt het antwoord; geen voordeel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dus je zult het ermee moeten doen.",
+       "uitleg": "afsluiten met een machtswoord."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Maar je moet ook begrijpen dat ik niet alles kan oplossen.",
+    "uitleg": "rechtvaardiging; hoort niet in VVV."
+   }
+  },
+  {
+   "id": "L2-VVV-02",
+   "structuur": "VVV",
+   "situatie": "Een teamleider spreekt je onverwacht aan in de gang.",
+   "zin": "Kunnen we de herkansingen niet gewoon in blok 4 zetten?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, als de examencommissie akkoord gaat met een kortere nakijktermijn.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Tja, dat is lastig, er zijn heel veel afhankelijkheden in blok 4.",
+       "uitleg": "aanloop die op een nee lijkt."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "In principe kan alles, het is maar wat je wilt.",
+       "uitleg": "vaag; de voorwaarde ontbreekt."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat hebben we vorig jaar geprobeerd en het werd een chaos.",
+       "uitleg": "afwijzen zonder op de vraag in te gaan."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "De herkansing statistiek in week 4.8 geeft dan uitslag ruim vóór de BSA-datum.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat heeft gevolgen voor van alles en nog wat, van de nakijkweken tot de vakanties.",
+       "uitleg": "geen concreet voorbeeld."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik kan je de hele planning van blok 4 sturen, dan zie je zelf wat er allemaal verschuift als we dat doen.",
+       "uitleg": "te veel; geen voorbeeld."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Kijk wat er bij Bedrijfskunde gebeurde, daar ging het helemaal mis.",
+       "uitleg": "voorbeeld dat angst zaait."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dan kennen jouw studenten hun BSA-stand vóór de zomer en hoeft je team in augustus niets meer na te kijken.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dan heb ik er in de zomer geen werk meer aan en kan ik in augustus meteen met de roosters voor het nieuwe jaar beginnen.",
+       "uitleg": "voordeel voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus het kan, met die voorwaarde.",
+       "uitleg": "herhaalt het antwoord."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Maar ik zou er zelf niet aan beginnen.",
+       "uitleg": "ondergraaft je eigen antwoord."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Goede vraag, daar heb ik eigenlijk nog nooit over nagedacht.",
+    "uitleg": "stopreactie die je deskundigheid ondergraaft."
+   }
+  },
+  {
+   "id": "L2-VVV-03",
+   "structuur": "VVV",
+   "situatie": "Kennismaking met een opleidingsmanager over een training vanuit je eigen bedrijf.",
+   "zin": "Wat levert zo'n training ons concreet op?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dat jouw docenten in lastige gesprekken met studenten sneller bij het echte probleem komen.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "NLP is ontstaan in de jaren zeventig, toen Bandler en Grinder bestudeerden wat succesvolle therapeuten precies deden, en…",
+       "uitleg": "geschiedenis in plaats van antwoord."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Heel veel, het is echt een fantastische training.",
+       "uitleg": "enthousiasme zonder inhoud."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat hangt helemaal van je docenten af, en van hoeveel ze na de training zelf willen oefenen.",
+       "uitleg": "legt de vraag terug zonder antwoord."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Een docent bij een vorige opdrachtgever ontdekte met twee vragen dat een ‘onwillige’ student mantelzorger was.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Deelnemers geven de training gemiddeld een 8,6.",
+       "uitleg": "waardering, geen voorbeeld van het effect."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik heb ook trainingen gegeven bij banken en ziekenhuizen, en daar waren de reacties achteraf eigenlijk altijd heel positief.",
+       "uitleg": "over jou, niet over haar vraag."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Als je dat niet ziet, houdt het op.",
+       "uitleg": "druk; geen voorbeeld."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Voor jullie betekent dat minder escalaties bij de studieloopbaanbegeleiding, waar je net zelf over begon.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat maakt de training voor mij ook leuk om te geven, omdat ik dan echt zie dat mensen er in hun werk iets mee doen.",
+       "uitleg": "voordeel voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus het levert echt wat op.",
+       "uitleg": "herhaling zonder relevantie."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dus eigenlijk kun je niet zonder.",
+       "uitleg": "overdreven; ze haakt af."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "En de prijs valt trouwens reuze mee.",
+    "uitleg": "zijpad; daar vroeg ze niet naar."
+   }
+  },
+  {
+   "id": "L2-VVV-04",
+   "structuur": "VVV",
+   "situatie": "MT-vergadering. De directeur stelt een kritische vraag.",
+   "zin": "Hoe kan het dat er weer een dubbele boeking in het rooster stond?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Een wijziging is met de hand ingevoerd zonder de lokaalcontrole te draaien.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het rooster is een heel complex geheel met duizenden boekingen per week, dus…",
+       "uitleg": "aanloop die als excuus klinkt."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dat gebeurt bij elke hogeschool wel eens.",
+       "uitleg": "normaliseren in plaats van antwoorden."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat komt doordat teams hun wijzigingen te laat doorgeven.",
+       "uitleg": "afschuiven."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dinsdag is de toets van Recht in B1.12 gezet, terwijl daar al een werkcollege stond.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Zulke dingen kunnen in allerlei situaties gebeuren.",
+       "uitleg": "geen concreet voorbeeld."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Vorige maand waren het er nog drie en nu één, dus als je de lijn doortrekt, gaat het eigenlijk steeds beter.",
+       "uitleg": "cijfers die afleiden van de vraag."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik wil niet met namen gaan wijzen, maar het was niet iemand van mijn eigen team.",
+       "uitleg": "suggereert schuld zonder voorbeeld."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Vanaf deze week draait de controle automatisch na elke handmatige wijziging, dus dit kan niet meer ongemerkt gebeuren.",
+       "uitleg": "bij een kritische vraag zeg je in de voordeelstap wat je eraan doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik hoop dat het hierbij blijft.",
+       "uitleg": "hoop is geen maatregel."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het was dus een handmatige fout.",
+       "uitleg": "herhaling; hij wil weten wat je eraan doet."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Maar met deze bezetting en dit aantal wijzigingen per week kan ik eerlijk gezegd niet garanderen dat het niet nog eens gebeurt.",
+       "uitleg": "kondigt de volgende fout aan."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik heb zelf ook geen tijd gehad om het na te lopen.",
+    "uitleg": "rechtvaardiging; verzwakt je antwoord."
+   }
+  },
+  {
+   "id": "L2-VVV-05",
+   "structuur": "VVV",
+   "situatie": "Een student belt je, nadat hij een mail heeft gestuurd met de opleidingscoördinator in de cc.",
+   "zin": "Waarom krijg ik mijn rooster pas twee weken voor de start?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Omdat we wachten tot alle docenten hun beschikbaarheid hebben doorgegeven.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik begrijp je frustratie heel goed, het is ook echt vervelend…",
+       "uitleg": "begrip zonder antwoord; het antwoord blijft uit."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dat is gewoon de afspraak binnen de hogeschool.",
+       "uitleg": "regel zonder reden."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Twee weken is eigenlijk ruim op tijd.",
+       "uitleg": "zijn punt wegredeneren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Vorig jaar publiceerden we eerder, en daarna moesten we veertig lessen verplaatsen.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er zitten veel stappen in het proces, en bij elke stap kan er weer iets veranderen.",
+       "uitleg": "algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Bij andere opleidingen is het nog later; daar krijgen studenten hun rooster soms pas een week voor de start van het blok.",
+       "uitleg": "vergelijking die hem niet helpt."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Studenten klagen altijd over het rooster.",
+       "uitleg": "generaliseren over hem."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Het rooster dat je krijgt verandert daardoor bijna niet meer, dus je kunt je werk en vervoer erop plannen.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Zo houden wij het overzichtelijk, want anders moeten we na publicatie nog tientallen wijzigingen doorvoeren en communiceren.",
+       "uitleg": "voordeel voor de organisatie."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus het blijft twee weken.",
+       "uitleg": "herhaling."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dus je zult het ermee moeten doen.",
+       "uitleg": "machtswoord."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Je bent echt niet de enige die dit vraagt.",
+    "uitleg": "bagatelliseert zijn vraag."
+   }
+  },
+  {
+   "id": "L2-VVV-06",
+   "structuur": "VVV",
+   "situatie": "Overleg met andere planners. Een collega vraagt naar jouw werkwijze.",
+   "zin": "Waarom gebruik jij voor de inzetplanning een eigen Excel in plaats van het systeem?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Omdat het systeem geen deeltijdfactor per blok kan tonen en mijn bestand wel.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik werk al jaren zo, dat is zo gegroeid.",
+       "uitleg": "gewoonte, geen reden."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het systeem heeft zo zijn beperkingen.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Omdat het systeem eerlijk gezegd gewoon waardeloos is voor dit soort planningen.",
+       "uitleg": "oordeel; lokt discussie uit."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Een docent met 0,6 fte die in blok 2 minder werkt, zie ik in één oogopslag; in het systeem open ik vier schermen.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er zijn veel situaties waarin dat handig is.",
+       "uitleg": "geen voorbeeld."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik heb er ook macro's in gebouwd.",
+       "uitleg": "over het middel, niet over het verschil."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Vraag het maar aan de teamleiders, die werken er ook mee en zien het verschil met het systeem elke week weer opnieuw.",
+       "uitleg": "verwijzen in plaats van een voorbeeld geven."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Als jij dezelfde soort planning maakt, laat ik je het bestand graag zien; het scheelt je bij elke wijziging tijd.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het scheelt mij enorm veel tijd, vooral bij wijzigingen halverwege het blok, als er een docent uitvalt en ik moet schuiven.",
+       "uitleg": "voordeel voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Daarom gebruik ik dus Excel, en ik denk eerlijk gezegd niet dat ik daar binnenkort mee stop.",
+       "uitleg": "herhaling."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dus je hoeft je er niet mee te bemoeien.",
+       "uitleg": "sluit de ander buiten."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Al weet ik dat het eigenlijk niet de bedoeling is.",
+    "uitleg": "ondergraaft je keuze."
+   }
+  },
+  {
+   "id": "L2-VVV-07",
+   "structuur": "VVV",
+   "situatie": "Ledenvergadering van je sportvereniging. Je bent penningmeester. Een lid steekt zijn hand op.",
+   "zin": "Waarom gaat de contributie omhoog?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Omdat de gemeente de huur van de sporthal met twintig procent verhoogt.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Goede vraag, laat ik even teruggaan naar hoe de begroting is opgebouwd…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Alles wordt duurder tegenwoordig.",
+       "uitleg": "algemeen; geen antwoord op deze verhoging."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat heeft het bestuur nu eenmaal besloten.",
+       "uitleg": "gezag in plaats van reden."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Voor de dinsdagavond alleen betalen we volgend seizoen 1.800 euro meer.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "De kosten zijn op meerdere posten gestegen.",
+       "uitleg": "geen concreet voorbeeld."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Andere clubs zitten al veel hoger.",
+       "uitleg": "vergelijking, geen voorbeeld van de oorzaak."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Als niemand vrijwilliger wordt en we alles moeten uitbesteden, kost het nog veel meer.",
+       "uitleg": "verwijt."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Zo blijven alle trainingsavonden bestaan, ook die van de recreanten.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Zo blijft de begroting voor het bestuur sluitend.",
+       "uitleg": "voordeel voor het bestuur."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus daarom gaat hij omhoog.",
+       "uitleg": "herhaling."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Wie het te duur vindt, kan altijd opzeggen.",
+       "uitleg": "dreigend."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik vind het zelf ook geen prettige boodschap, hoor.",
+    "uitleg": "over jezelf; verzwakt de boodschap."
+   }
+  },
+  {
+   "id": "L2-VVV-08",
+   "structuur": "VVV",
+   "situatie": "Je presenteert het jaarrooster aan een opleidingsteam. Een docent onderbreekt je.",
+   "zin": "Hebben jullie wel rekening gehouden met de stageweken?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, de stageweken van jaar 3 zijn vrijgehouden van alle onderwijs.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Daar kom ik straks nog op, ik wil eerst het hele plaatje laten zien.",
+       "uitleg": "uitstel; de vraag blijft hangen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We houden overal rekening mee.",
+       "uitleg": "algemeen; geen antwoord over de stages."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Natuurlijk, wat dacht je dan? Dat is wel het eerste waar we naar kijken.",
+       "uitleg": "gepikeerd; schaadt de relatie."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Week 2.3 tot en met 2.7 zijn leeg, en de terugkomdag staat pas in week 2.8.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat zie je op meerdere plekken in het rooster terug.",
+       "uitleg": "geen concreet voorbeeld."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik heb het afgestemd met de stagecoördinator, de examencommissie en…",
+       "uitleg": "opsomming van wie, niet van wat."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Vorig jaar was dat inderdaad een puinhoop.",
+       "uitleg": "voedt het wantrouwen."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Jij hoeft in die weken dus niets te verplaatsen en kunt je stagebezoeken vrij plannen.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Zo loopt het rooster voor ons strak door.",
+       "uitleg": "voordeel voor jullie, niet voor hem."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus ja, die zijn meegenomen.",
+       "uitleg": "herhaling."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Je kunt er dus gewoon van uitgaan dat het klopt, want we hebben het allemaal heel zorgvuldig nagelopen.",
+       "uitleg": "vraagt vertrouwen zonder het te geven."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik had liever gehad dat je dit vooraf had gemaild.",
+    "uitleg": "verwijt over de timing."
+   }
+  },
+  {
+   "id": "L2-VVV-09",
+   "structuur": "VVV",
+   "situatie": "Je geeft een training. Een deelnemer die eerder vertelde over een lastige collega, vraagt:",
+   "zin": "Werkt dit ook bij mensen die gewoon niet willen?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, als je eerst onderzoekt wat ze niet willen en waarom.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Mensen zijn heel verschillend, dus het is moeilijk daar iets algemeens over te zeggen.",
+       "uitleg": "aanloop die op een nee lijkt."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het werkt bij iedereen, als je het goed doet.",
+       "uitleg": "te absoluut; de voorwaarde ontbreekt."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Mensen die niet willen, bestaan eigenlijk niet.",
+       "uitleg": "ontkent zijn ervaring."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Een teamleider die elke wijziging weigerde, bleek bang voor overbelasting in de toetsweek; daar viel over te praten.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik heb het in de praktijk vaak zien werken.",
+       "uitleg": "claim zonder voorbeeld."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Uit onderzoek blijkt dat weerstand meestal een functie heeft: mensen beschermen er iets mee wat voor hen belangrijk is.",
+       "uitleg": "theorie, geen voorbeeld."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Misschien ligt het ook een beetje aan hoe jij het vraagt.",
+       "uitleg": "verwijt."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Bij jouw collega kun je dus met die ene vraag beginnen, in plaats van opnieuw te overtuigen.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Daarom zit het ook in deze training, en daar komen we morgen in de rollenspellen nog uitgebreid op terug.",
+       "uitleg": "voordeel voor de training."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus ja, het werkt, ook bij mensen die op het eerste gezicht helemaal niet willen.",
+       "uitleg": "herhaling."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dus aan de slag ermee.",
+       "uitleg": "opdracht zonder relevantie."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Het blijft natuurlijk altijd mensenwerk.",
+    "uitleg": "cliché dat het antwoord afzwakt."
+   }
+  },
+  {
+   "id": "L2-VVV-10",
+   "structuur": "VVV",
+   "situatie": "Jaargesprek. Je leidinggevende vraagt naar je resultaten.",
+   "zin": "Wat heb je dit jaar eigenlijk bereikt met de roosters?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Het aantal roosterwijzigingen na publicatie is gehalveerd.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het was een bewogen jaar, met de verbouwing en de nieuwe software en…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik heb heel hard gewerkt, dat kan ik je wel zeggen.",
+       "uitleg": "inspanning in plaats van resultaat."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat zou je eigenlijk aan de teams moeten vragen.",
+       "uitleg": "ontwijkt."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "In blok 1 waren het er nog 120, in blok 3 nog 55.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat is op allerlei manieren te zien.",
+       "uitleg": "geen voorbeeld."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik heb ook drie procedures geschreven en twee trainingen gevolgd.",
+       "uitleg": "opsomming; verwatert het resultaat."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "En dat terwijl ik het zonder extra hulp moest doen.",
+       "uitleg": "klacht."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Voor jou betekent dat minder klachten van teamleiders op je bureau en meer rust in de teams.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik ben er zelf best trots op.",
+       "uitleg": "over jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus het is gehalveerd.",
+       "uitleg": "herhaling."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dus ik denk dat ik bij de volgende ronde wel in aanmerking kom voor een hogere schaal, eerlijk gezegd.",
+       "uitleg": "springt naar je eigen eis."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Al was dat natuurlijk ook een beetje geluk.",
+    "uitleg": "ondergraaft je eigen resultaat."
+   }
+  },
+  {
+   "id": "L2-VVV-11",
+   "structuur": "VVV",
+   "situatie": "Een docent spreekt je aan bij het koffieapparaat.",
+   "zin": "Kun je mijn vrije woensdag niet gewoon vastzetten in het systeem?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Nee, maar ik kan hem als harde wens invoeren, en die wordt bijna altijd gehonoreerd.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het systeem werkt met allerlei prioriteiten en regels, en een vaste blokkade gaat daar eigenlijk dwars doorheen…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Daar moet ik eens naar kijken.",
+       "uitleg": "uitstel; geen antwoord."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Als ik dat voor jou doe, wil iedereen het.",
+       "uitleg": "afwijzen met een algemene regel."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Van de veertig harde wensen dit blok zijn er achtendertig volledig gelukt.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat gaat meestal wel goed.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Een collega van je heeft ook een vaste vrije dag.",
+       "uitleg": "voorbeeld over een ander; privé."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Alleen als er een tentamen valt, schuift het; daar kan ik niks aan doen.",
+       "uitleg": "begint bij de uitzondering."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je kunt je woensdag dus vrijwel zeker inplannen, en als er iets schuift, hoor je het als eerste van mij.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Zo houd ik zelf de flexibiliteit die ik nodig heb als er halverwege het blok iets verschuift bij een van de andere teams.",
+       "uitleg": "voordeel voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus het wordt een harde wens, en die zet ik er vandaag nog in, zodat het voor het volgende blok geregeld is.",
+       "uitleg": "herhaling."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dus je moet het maar afwachten.",
+       "uitleg": "onzekerheid zonder steun."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Officieel mag ik dit eigenlijk niet eens toezeggen.",
+    "uitleg": "zaait twijfel."
+   }
+  },
+  {
+   "id": "L2-VVV-12",
+   "structuur": "VVV",
+   "situatie": "Einde van je pitch bij een mogelijke opdrachtgever.",
+   "zin": "Waarom zou ik jou kiezen en niet een groot trainingsbureau?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Omdat ik zelf in het onderwijs werk en de gesprekken van jouw docenten van binnenuit ken.",
+       "uitleg": "beantwoordt de vraag direct, in één zin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Grote bureaus hebben natuurlijk ook hun sterke kanten, met veel trainers en een breed aanbod…",
+       "uitleg": "begint bij de concurrent."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Omdat ik gewoon goed ben in wat ik doe.",
+       "uitleg": "claim zonder inhoud."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Grote bureaus zijn duur en onpersoonlijk.",
+       "uitleg": "afkraken; maakt jou kleiner."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik oefen met casussen uit jullie eigen praktijk, zoals een student die na de deadline een herkansing eist.",
+       "uitleg": "één concreet voorbeeld dat het antwoord zichtbaar maakt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik heb veel ervaring met allerlei doelgroepen.",
+       "uitleg": "algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik heb ook een NLP-mastercertificaat, en ik heb de trainersopleiding gedaan bij een van de bekendste instituten.",
+       "uitleg": "kwalificatie, geen voorbeeld van wat zij krijgt."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Vorige week koos een school nog voor een groot bureau, en ik hoorde dat ze daar inmiddels behoorlijk spijt van hebben.",
+       "uitleg": "roddel; ondermijnt vertrouwen."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Jouw docenten oefenen dus met hun gesprekken van volgende week, en dat zie je direct terug in de klas.",
+       "uitleg": "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Voor mij is dat de leukste manier van werken, omdat ik dan echt kan aansluiten bij wat er in een team speelt.",
+       "uitleg": "over jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dus daarom ik.",
+       "uitleg": "herhaling."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Je bent gek als je het niet doet.",
+       "uitleg": "druk."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Maar ik snap het ook als je voor zekerheid gaat.",
+    "uitleg": "geeft het besluit uit handen."
+   }
+  }
+ ]
+}

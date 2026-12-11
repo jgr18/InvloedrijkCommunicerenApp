@@ -1,0 +1,1016 @@
+{
+ "set": "ver",
+ "titel": "VER · herstellen na een fout",
+ "structuur": "VER",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L2-VER-01",
+   "structuur": "VER",
+   "situatie": "Een docent belt boos. Zijn groep stond vanochtend voor een lokaal waar al les was.",
+   "zin": "We stonden vanochtend met dertig studenten op de gang!",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dat is mijn fout: ik heb gisteren een wijziging doorgevoerd zonder het lokaal te controleren.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er is gisteren iets misgegaan bij een wijziging die op het laatste moment nog binnenkwam.",
+       "uitleg": "passief; niemand neemt verantwoordelijkheid."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dat is mijn fout, maar ik kreeg de wijziging ook pas om vijf uur binnen en moest hem diezelfde dag nog verwerken.",
+       "uitleg": "‘maar’ maakt er een verdediging van."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het spijt me als je dat als vervelend hebt ervaren.",
+       "uitleg": "schijnexcuus: legt het bij zijn beleving."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor begon je les een kwartier te laat en stond je voor je groep te improviseren.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik snap dat het niet handig was, en dat zoiets op een maandagochtend extra vervelend is.",
+       "uitleg": "te algemeen; hij hoort niet dat je ziet wat het hem kostte."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je bent vast woedend op me.",
+       "uitleg": "vult zijn gevoel in."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Gelukkig was het maar één les.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je lokaal staat nu voor de rest van het blok vast, en vanaf vandaag controleer ik elke wijziging op lokaalconflicten.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het zal niet meer gebeuren.",
+       "uitleg": "belofte zonder maatregel."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Wat wil je dat ik doe?",
+       "uitleg": "legt het herstel bij hem; VER vraagt dat jij het noemt."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Check voortaan even de roosterapp voordat je met je groep naar het lokaal loopt; dan zie je zo'n wijziging meteen staan.",
+       "uitleg": "legt de oplossing bij hem."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Het was eerlijk gezegd een drukke week.",
+    "uitleg": "excuus; maakt de verantwoordelijkheid kleiner."
+   }
+  },
+  {
+   "id": "L2-VER-02",
+   "structuur": "VER",
+   "situatie": "Je zei een teamleider toe de inzetplanning vrijdag te sturen. Het is dinsdag.",
+   "zin": "Ik zit nog steeds op die inzetplanning te wachten.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Klopt, ik had hem je vrijdag toegezegd en dat heb ik niet gehaald.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ja, het is wat later geworden.",
+       "uitleg": "passief en vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Klopt, maar er kwamen vorige week ook drie zieke docenten tussendoor.",
+       "uitleg": "‘maar’ maakt er een verdediging van."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik had niet door dat het zo'n haast had.",
+       "uitleg": "legt het bij haar."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor kon je je teamoverleg van maandag niet voorbereiden en moest je je team nog langer laten wachten.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik begrijp dat het onhandig is, zeker omdat je team ook op die planning zat te wachten.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik weet hoe frustrerend het is als iemand zijn afspraak niet nakomt; dat heb ik zelf ook vaak genoeg meegemaakt.",
+       "uitleg": "maakt er een algemene ervaring van."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Een paar dagen maakt toch niet veel uit?",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je hebt hem morgen om twaalf uur, en voortaan meld ik het meteen als een deadline in gevaar komt.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik ga mijn best doen om hem zo snel mogelijk te sturen; waarschijnlijk lukt het ergens deze week nog wel.",
+       "uitleg": "geen concreet moment."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Wanneer heb je hem uiterlijk nodig?",
+       "uitleg": "nuttige vraag, maar eerst noem jij het herstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Je kunt in de tussentijd de oude planning gebruiken.",
+       "uitleg": "schuift het probleem door."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Het spijt me als het overkomt alsof ik je vergeten ben.",
+    "uitleg": "schijnexcuus."
+   }
+  },
+  {
+   "id": "L2-VER-03",
+   "structuur": "VER",
+   "situatie": "In je training gebruikte je het verhaal van een deelnemer als voorbeeld. Ze spreekt je in de pauze aan.",
+   "zin": "Ik vond het niet prettig dat je mijn verhaal zomaar aan de groep vertelde.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je hebt gelijk: ik heb je verhaal gebruikt zonder het je eerst te vragen.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat was niet de bedoeling.",
+       "uitleg": "over je bedoeling, niet over wat je deed."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik heb het gebruikt, maar het was wel een heel goed voorbeeld.",
+       "uitleg": "verdedigt met een compliment."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Iedereen deelt hier toch zijn ervaringen?",
+       "uitleg": "normaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daarmee lag iets persoonlijks op tafel bij collega's met wie je moet samenwerken.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik kan me voorstellen dat je even schrok toen ik het zo voor de hele groep vertelde.",
+       "uitleg": "te algemeen; het gevolg blijft onbenoemd."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je voelt je vast gekwetst, en dat begrijp ik heel goed, dat zou ik ook zijn.",
+       "uitleg": "vult haar gevoel in."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Niemand zal het onthouden, hoor.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik gebruik het verder niet meer, en vanaf na de pauze vraag ik eerst toestemming als ik iets van iemand inbreng.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik zal er voortaan beter op letten.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Wil je dat ik het in de groep rechtzet?",
+       "uitleg": "een vraag kan erbij, maar zonder eigen voorstel ligt het werk bij haar."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dan moet je het de volgende keer gewoon niet in de groep vertellen, als je niet wilt dat ik het als voorbeeld gebruik.",
+       "uitleg": "legt de verantwoordelijkheid bij haar."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Zo werk ik nu eenmaal met praktijkvoorbeelden.",
+    "uitleg": "rechtvaardiging."
+   }
+  },
+  {
+   "id": "L2-VER-04",
+   "structuur": "VER",
+   "situatie": "Vorige week zei je in het teamoverleg stellig dat de toetsweek niet kon verschuiven. Nu blijkt dat het wel kan.",
+   "zin": "Je zei vorige week nog dat het onmogelijk was.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dat klopt, ik heb dat te snel gezegd, zonder het na te kijken.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Op dat moment was nog niet alle informatie over de toetsweek bekend.",
+       "uitleg": "passief; verschuift het naar de informatie."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dat zei ik, maar zo leek het toen ook.",
+       "uitleg": "verdedigt de vergissing."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Zo heb ik het niet precies gezegd; ik zei dat het heel lastig zou worden.",
+       "uitleg": "ontkennen."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor heeft je team een week gepland rond een beperking die er niet was.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik snap dat dat verwarrend is.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dat zal wel wat irritatie hebben gegeven.",
+       "uitleg": "vaag en invullend."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Gelukkig is er nog niks definitief.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik zet de verschuiving vandaag in het concept, en voortaan kijk ik eerst in het systeem voordat ik in een overleg iets uitsluit.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik zal voortaan voorzichtiger zijn met wat ik in overleggen zeg, zeker als het gaat om dingen die ik op dat moment nog niet heb nagekeken.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Zullen we het er volgende week nog eens over hebben?",
+       "uitleg": "uitstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het is dus eigenlijk goed nieuws.",
+       "uitleg": "maakt van de fout een mededeling."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Het systeem gaf het ook niet duidelijk aan.",
+    "uitleg": "schuift het naar het systeem."
+   }
+  },
+  {
+   "id": "L2-VER-05",
+   "structuur": "VER",
+   "situatie": "Je bent het verjaardagsetentje van een goede vriend vergeten.",
+   "zin": "Je had beloofd dat je zou komen.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je hebt gelijk, ik ben het vergeten en heb niet eens laten weten dat ik niet kwam.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het is er helaas bij ingeschoten; die week liep alles een beetje door elkaar.",
+       "uitleg": "passief."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik ben het vergeten, maar ik had ook echt een gekke week, met allemaal deadlines tegelijk.",
+       "uitleg": "verdediging."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het spijt me als je je daardoor gepasseerd voelde.",
+       "uitleg": "schijnexcuus."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Jullie hebben op me gewacht, en er stond een lege plek aan tafel op je verjaardag.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik snap dat het niet leuk was.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je zult wel teleurgesteld zijn in me.",
+       "uitleg": "maakt het over jou."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het was vast ook zonder mij gezellig.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik neem je volgende week mee uit eten, en afspraken met jou zet ik voortaan meteen in mijn agenda.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik maak het nog wel een keer goed.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Hoe kan ik het goedmaken?",
+       "uitleg": "mag erbij, maar niet in plaats van een eigen voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Volgende keer moet je me gewoon een dag van tevoren even herinneren, dan weet ik zeker dat ik het niet vergeet.",
+       "uitleg": "legt het bij hem."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Je weet hoe ik ben met afspraken.",
+    "uitleg": "maakt van de fout een karaktertrek."
+   }
+  },
+  {
+   "id": "L2-VER-06",
+   "structuur": "VER",
+   "situatie": "Je stuurde het conceptrooster naar het hele team. Er zat een interne notitie bij over een docent die ziek is.",
+   "zin": "Die notitie over Karin had echt niet in die mail mogen staan.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Klopt, ik heb een interne notitie meegestuurd naar het hele team.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er is een verkeerde versie verstuurd.",
+       "uitleg": "passief."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Klopt, maar het bestand had precies dezelfde naam als het concept.",
+       "uitleg": "verdediging."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het was toch geen geheime informatie?",
+       "uitleg": "bagatelliseren en tegenspreken."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor weet het team iets over Karin wat zij zelf wilde vertellen, en dat zet jou in een lastige positie.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik snap dat het vervelend is.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Karin zal wel boos zijn.",
+       "uitleg": "vult haar gevoel in."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "De meeste mensen lezen zo'n bijlage niet eens; ik denk dat het daarom wel meevalt met wie het gezien heeft.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik bel Karin vandaag zelf, en interne notities zet ik voortaan in een apart bestand dat nooit als bijlage meegaat.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik ga voortaan beter opletten.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Zal ik het hele team een mail sturen dat ze die notitie moeten negeren en zo snel mogelijk verwijderen? Dan is het meteen opgelost.",
+       "uitleg": "trekt er juist meer aandacht naar."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Misschien kun jij het beter even met Karin bespreken.",
+       "uitleg": "schuift het herstel door."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik had die dag ook veel te veel op mijn bord.",
+    "uitleg": "excuus."
+   }
+  },
+  {
+   "id": "L2-VER-07",
+   "structuur": "VER",
+   "situatie": "Je hebt een herkansing ingepland op de dag van de open dag. De opleidingsmanager wijst je erop.",
+   "zin": "Die herkansing valt precies op de open dag, dat had je kunnen zien.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je hebt gelijk, ik heb de open dag niet meegenomen in de planning.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Die datum is er tussendoor geglipt bij het maken van de planning.",
+       "uitleg": "passief."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Klopt, maar de open dag stond niet in de jaarkalender die ik kreeg.",
+       "uitleg": "verdediging."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat hadden jullie eerder moeten doorgeven.",
+       "uitleg": "afschuiven."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor heb je op de drukste dag van het jaar te weinig docenten en lokalen voor de voorlichting.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat is natuurlijk niet handig.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik kan me voorstellen dat je je ergert, want zoiets verwacht je eigenlijk niet van een roosteraar.",
+       "uitleg": "invulling van haar gevoel; benoem liever het gevolg."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het gaat maar om een paar lokalen.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik verplaats de herkansing vandaag naar de week erna, en ik zet open dagen voortaan als blokkade in het systeem.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik ga kijken wat ik kan doen.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Welke datum heeft jouw voorkeur?",
+       "uitleg": "nuttig als tweede stap; eerst stel jij een herstel voor."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Misschien kan de open dag een uur later beginnen? Dan kunnen de herkansing en de voorlichting gewoon allebei doorgaan.",
+       "uitleg": "legt het probleem bij haar."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Zulke dingen gebeuren nu eenmaal met zoveel data.",
+    "uitleg": "normaliseren."
+   }
+  },
+  {
+   "id": "L2-VER-08",
+   "structuur": "VER",
+   "situatie": "In je offerte aan een opdrachtgever staat een te hoog bedrag.",
+   "zin": "In de offerte staat ineens 4.800 euro, we hadden 3.600 besproken.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dat klopt, ik heb het verkeerde bedrag in de offerte gezet.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er staat inderdaad een ander bedrag in dan we hadden besproken.",
+       "uitleg": "passief."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Klopt, maar daar zit ook een extra terugkomdag in die ik heb toegevoegd.",
+       "uitleg": "rechtvaardigt achteraf iets wat niet besproken was."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat bedrag is eerlijk gezegd realistischer.",
+       "uitleg": "gebruikt de fout om te onderhandelen."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor leek het alsof ik op de valreep de prijs verhoogde, en dat schaadt het vertrouwen.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik snap dat het verwarrend is.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je zult wel gedacht hebben dat ik je probeerde te bedotten met een hoger bedrag, in de hoop dat het niet zou opvallen.",
+       "uitleg": "vult haar gedachte in."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Gelukkig was er nog niets getekend.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je krijgt vandaag een nieuwe offerte van 3.600 euro, en voortaan check ik offertes eerst tegen mijn gespreksnotities.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik pas het zo snel mogelijk aan, en dan stuur ik je een nieuwe versie zodra ik eraan toekom.",
+       "uitleg": "geen moment en geen preventie."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Wil je dat ik de terugkomdag eruit haal, of laten we hem erin en bekijken we het verschil samen als we elkaar volgende week spreken?",
+       "uitleg": "maakt van de fout een keuze voor haar."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Je kunt het verschil ook als korting zien.",
+       "uitleg": "verdraait de fout."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik werk met een sjabloon, en daar ging het mis.",
+    "uitleg": "schuift het naar het sjabloon."
+   }
+  },
+  {
+   "id": "L2-VER-09",
+   "structuur": "VER",
+   "situatie": "Je mailde een student een verkeerde tentamendatum. Hij heeft het tentamen gemist.",
+   "zin": "Door jouw mail heb ik mijn tentamen gemist!",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik heb je een verkeerde datum gemaild; dat is mijn fout.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er stond een fout in de mail.",
+       "uitleg": "passief."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dat is mijn fout, maar de juiste datum stond ook in Osiris.",
+       "uitleg": "verdediging die hem de schuld geeft."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Je had het ook zelf kunnen controleren.",
+       "uitleg": "afschuiven."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor heb je een kans gemist en loop je misschien vertraging op, terwijl je er wel voor had geleerd.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik snap dat het vervelend is.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je zult wel in paniek zijn.",
+       "uitleg": "vult zijn gevoel in."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Er is toch nog een herkansing aan het eind van het studiejaar? Dan valt de schade eigenlijk wel mee, toch?",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik meld het vandaag met mijn mail erbij bij de examencommissie, zodat je een extra kans kunt krijgen, en ik bel je zodra ik antwoord heb.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik ga kijken of er iets mogelijk is.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je kunt zelf een verzoek bij de examencommissie indienen; het formulier staat op de website, en als je mijn mail meestuurt, maak je een goede kans.",
+       "uitleg": "klopt formeel, maar laat hem alleen met jouw fout."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "De examencommissie beslist, daar kan ik verder niks aan doen.",
+       "uitleg": "afschuiven."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik stuur dagelijks tientallen van zulke mails.",
+    "uitleg": "excuus."
+   }
+  },
+  {
+   "id": "L2-VER-10",
+   "structuur": "VER",
+   "situatie": "In een overleg onderbrak je een collega steeds. Ze spreekt je erop aan.",
+   "zin": "Je liet me net in het overleg geen enkele keer uitpraten.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je hebt gelijk, ik heb je meerdere keren onderbroken.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het overleg liep wat rommelig.",
+       "uitleg": "passief."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Klopt, maar we hadden ook weinig tijd.",
+       "uitleg": "verdediging."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Jij praat zelf ook vaak lang door.",
+       "uitleg": "tegenaanval."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor kwam jouw voorstel over de toetsweek niet over, terwijl je het goed had voorbereid.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik snap dat het irritant was, dat zou ik zelf ook vervelend hebben gevonden.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je voelde je vast niet serieus genomen, zeker omdat de anderen in het overleg het ook konden zien.",
+       "uitleg": "vult haar gevoel in."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Iedereen wist toch al wat je bedoelde.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik vraag de voorzitter je voorstel volgende week als eerste te agenderen, en dan laat ik je uitpraten voor ik reageer.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik zal er voortaan op letten.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Wil je het nu aan mij uitleggen?",
+       "uitleg": "goed gebaar, maar het overleg heeft het nog steeds gemist."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Stuur je voorstel anders gewoon per mail rond, dan kan iedereen het rustig lezen wanneer het uitkomt en hoef je niet op het volgende overleg te wachten.",
+       "uitleg": "schuift het door."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik word nu eenmaal enthousiast in overleggen.",
+    "uitleg": "maakt van de fout een karaktertrek."
+   }
+  },
+  {
+   "id": "L2-VER-11",
+   "structuur": "VER",
+   "situatie": "Je hebt een verlofaanvraag niet verwerkt. De docent staat nu ingeroosterd in zijn vakantie.",
+   "zin": "Ik had dat verlof drie maanden geleden al aangevraagd.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Klopt, ik heb je aanvraag ontvangen en niet in het rooster verwerkt.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Je aanvraag is niet goed doorgekomen in het systeem, helaas.",
+       "uitleg": "passief."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Klopt, maar er kwamen die week ook honderd andere aanvragen tegelijk binnen.",
+       "uitleg": "verdediging."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Weet je zeker dat je hem naar mij hebt gestuurd?",
+       "uitleg": "twijfel zaaien."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor moet je nu twijfelen over een reis die al vastligt.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik snap dat het lastig is.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je zult er wel van wakker liggen.",
+       "uitleg": "vult zijn gevoel in."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het gaat maar om twee lesdagen.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je twee lessen zijn al bij een collega ondergebracht, en verlofaanvragen zet ik voortaan dezelfde dag in het systeem.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik ga het zo snel mogelijk regelen.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Wil je de lessen liever inhalen, of laten we ze door een collega vervangen? Zeg het maar, dan regel ik daarna de rest met je team.",
+       "uitleg": "legt de keuze bij hem terwijl jij nog niets geregeld hebt."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Kun je je reis niet een paar dagen opschuiven?",
+       "uitleg": "legt het herstel bij hem."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Het verlofsysteem is ook echt onoverzichtelijk.",
+    "uitleg": "schuift het naar het systeem."
+   }
+  },
+  {
+   "id": "L2-VER-12",
+   "structuur": "VER",
+   "situatie": "Ledenvergadering. Als penningmeester maakte je een rekenfout in de begroting.",
+   "zin": "Die begroting klopt van geen kant, er mist 2.000 euro.",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dat klopt, ik heb een rekenfout gemaakt in de post zaalhuur.",
+       "uitleg": "benoemt concreet wat jij deed, zonder ‘maar’."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er is een fout in de begroting geslopen.",
+       "uitleg": "passief."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Klopt, maar ik doe dit ook allemaal in mijn vrije tijd, naast mijn werk.",
+       "uitleg": "verdediging."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het is maar een concept, hoor.",
+       "uitleg": "bagatelliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor hebben jullie gepraat over een begroting die niet klopte, en twijfelen jullie nu terecht aan de rest.",
+       "uitleg": "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik snap dat het vervelend is.",
+       "uitleg": "te algemeen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Jullie zullen wel geschrokken zijn.",
+       "uitleg": "vult het gevoel in."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Op het geheel van de begroting is 2.000 euro eigenlijk niet zoveel, dus de grote lijn blijft gewoon overeind.",
+       "uitleg": "minimaliseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Binnen een week stuur ik een gecorrigeerde begroting, nagekeken door de kascommissie, en pas daarna stemmen we.",
+       "uitleg": "zegt wat je herstelt en hoe je herhaling voorkomt."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik ga er nog eens goed naar kijken.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Wie wil er met me meekijken?",
+       "uitleg": "hulp vragen kan, maar zonder eigen herstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Laten we hem toch maar aannemen en het later rechtzetten, dan hoeven we niet nog een extra vergadering in te plannen.",
+       "uitleg": "laat de fout staan."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Niemand anders wilde penningmeester worden.",
+    "uitleg": "excuus."
+   }
+  }
+ ]
+}

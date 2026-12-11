@@ -1,6 +1,6 @@
-# Invloedrijk Communiceren App, versie 1.6: broncode
+# Invloedrijk Communiceren App, versie 1.8: broncode
 
-Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
+Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les 2 (structuren van Abrahams: VVV, VER, Wat – En dus – En nu, BLUF). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
 ## Hosting
 - GitHub Pages: een statische app zonder bouwstap.
@@ -22,15 +22,28 @@ Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen). Je ku
 | `content/index.json` | lessen, onderdelen, de volgorde van de sets en de vijf families (codes 1–5) |
 | `content/patronen.json` | 17 patronen (inclusief "Geen patroon"), met familie, verbergt, belangmodelvraag (veld `eersteVraag`) en door naar belang |
 | `content/les1/<patroon>.json` | 17 sets van 30 opgaven (510 in totaal) |
+| `content/naslag.json` | spiekbrief: begrippen uit les 1–3 en de afkortingen van Abrahams, ingedeeld in negen thema's (`themas[].kaarten[]` met term, kern, punten, zin, bron, les) |
+| `content/structuren.json` | de vier structuren van les 2: naam, wanneer, delen, stapopdrachten, standaarduitleg bij het juiste antwoord, let op |
+| `content/les2/<structuur>.json` | vvv, ver, wen en bluf: 4 sets van 12 opgaven (48 in totaal) |
 
 ## Opgaveformaat (content/les1)
 Een opgave heeft deze velden: `id` (L1-BP-CODE-NN), `zin`, `patroon`, `signaal`, `stap1.opties[]` en `stap2.opties[]`. Elke optie heeft `type` (juist, bijna1, bijna2 of misgreep), `tekst` en `uitleg`. Verder: `antwoord` (het antwoord van de ander na stap 1), `woorden` (de zin gesplitst op spaties) en `signaalIdx` (de indexen van de signaalwoorden; `[]` bij geen patroon, `null` als er geen signaal is gevonden).
+
+## Opgaveformaat (content/les2)
+Een opgave heeft: `id` (L2-VVV-NN, L2-VER-NN, L2-WEN-NN, L2-BLUF-NN), `structuur` (VVV, VER, WEN of BLUF), `situatie`, `zin` (wat de ander zegt) en `stappen[]` (drie stappen, bij BLUF twee), elk met `opties[]` zoals bij les 1 (juist, bijna1, bijna2, misgreep). De juiste opties samen vormen het modelantwoord. VVV, VER en WEN hebben een `afleider` (`tekst`, `uitleg`): een zin die niet in de structuur hoort. BLUF heeft `begraven` (een antwoord in zinnen met de kern ergens in het midden of aan het eind) en `kernIdx`.
+
+Het generatorscript voor les 2 staat niet in de repository; de JSON-bestanden zijn de bron.
 
 ## Oefenvormen (de sleutel staat tussen haakjes)
 - **Eerst de familie, dan het patroon** (`familie`): kies een familie (Oplossingen, Afwijzingen, Vergelijkingen, Inkledingen, Oordelen of Geen patroon), daarna het patroon binnen die familie.
 - **Markeer het signaal** (`signaal`): tik de signaalwoorden aan, daarna kies je het patroon. Goed = minstens één signaalwoord aangetikt en geen woord dat er niet bij hoort.
 - **Herken het patroon** (`herken`): vier patronen om uit te kiezen.
 - **Twee stappen** (`tweestappen`): een belangmodelvraag, daarna een vervolgvraag naar het belang.
+
+Les 2:
+- **Zet in volgorde** (`volgorde`, VVV, VER en WEN): de drie delen van het modelantwoord en één zin die er niet bij hoort; tik de drie delen in de goede volgorde aan. Goed = juiste volgorde en de afleider niet gebruikt.
+- **Vind de kern** (`kern`, BLUF): een antwoord waarin de kern begraven zit; tik de zin aan die vooraan hoort.
+- **Bouw het antwoord** (`bouw`, alle structuren): per stap van de structuur de beste zin kiezen. Wat je in eerdere stappen zei, staat als ‘jij’-ballon in beeld. Na de laatste stap volgt de structuurkaart met het modelantwoord.
 
 ## Planning
 - Herhalen volgt Leitner-bakken met de intervallen 0, 1, 3, 7, 16, 35 en 75 dagen; vanaf bak 3 geldt een opgave als beheerst. Goed: één bak hoger. Fout: de opgave komt na 10 minuten terug. Er wordt niet meer naar zekerheid gevraagd (sinds 1.6).
@@ -39,6 +52,18 @@ Een opgave heeft deze velden: `id` (L1-BP-CODE-NN), `zin`, `patroon`, `signaal`,
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.8 (11-12-2026)
+- Naslag: een spiekbrief per thema (niet per les), te openen via het boekje rechtsboven of de knop op de startpagina. Negen thema's: houding en mensbeeld, het model van Belfort, luisteren, onderzoeken en doorvragen, gespreksregie en route, samenvatten en bijstellen, oordelen en twijfel, antwoorden onder druk, en de afkortingen van Abrahams. Met een zoekveld.
+- De naslag is alleen lezen; er wordt niets opgeslagen.
+
+## Wijzigingen in 1.7 (11-12-2026)
+- Les 2 toegevoegd met drie onderdelen: Vragen beantwoorden en herstellen (VVV en VER), Wat – En dus – En nu, en BLUF. Nieuwe oefenvormen: Zet in volgorde, Vind de kern, Bouw het antwoord.
+- Op de lespagina staan alleen nog de oefenvormen die bij de opgaven van dat onderdeel passen.
+- Dagmix: een les-2-opgave komt pas in de dagmix als je haar in de les hebt geoefend. Daarna gelden herhalingen en de ladder volgorde/kern → bouwen, net als bij les 1. Les-1-planning ongewijzigd.
+- Beheerst-percentage: les 1 telt twee stappen, les 2 telt bouwen (bak ≥ 3).
+- Analyse: les-2-structuren staan bij ‘Nieuwe zinnen per patroon’; ‘Twee stappen en bouwen: soort fout’ telt beide.
+- supabase.sql is ongewijzigd: het veld patroon krijgt bij les 2 de structuurcode.
 
 ## Wijzigingen in 1.6 (10-12-2026)
 - De vraag ‘Hoe zeker ben je?’ (gok, twijfel, zeker) is weg. Je tikt een antwoord aan en krijgt direct de terugkoppeling. Goed telt zoals ‘zeker goed’ eerder telde, fout zoals voorheen. De tellers ‘Goed maar onzeker’ op het eindscherm en in de analyse zijn vervallen. In Supabase blijft de kolom zekerheid bestaan; nieuwe pogingen krijgen daar leeg.

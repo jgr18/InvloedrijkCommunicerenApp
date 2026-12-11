@@ -1,0 +1,86 @@
+{
+ "versie": "1.0",
+ "structuren": {
+  "VVV": {
+   "naam": "VVV",
+   "volledig": "Vraag – Voorbeeld – Voordeel",
+   "wanneer": "Een onverwachte of kritische vraag beantwoorden en daarna terug naar je lijn.",
+   "delen": [
+    "Vraag",
+    "Voorbeeld",
+    "Voordeel"
+   ],
+   "stappen": [
+    "Vraag · beantwoord de vraag in één zin",
+    "Voorbeeld · maak het concreet",
+    "Voordeel · wat heeft de vraagsteller eraan?"
+   ],
+   "juist": [
+    "beantwoordt de vraag direct, in één zin.",
+    "één concreet voorbeeld dat het antwoord zichtbaar maakt.",
+    "maakt duidelijk wat het antwoord betekent voor de vraagsteller."
+   ],
+   "letop": "Bij een kritische vraag zeg je in de voordeelstap wat je eraan doet. Geen ‘goede vraag’, geen rechtvaardiging; daarna terug naar je lijn."
+  },
+  "VER": {
+   "naam": "VER",
+   "volledig": "Verantwoordelijkheid – Erken – Rectificeer",
+   "wanneer": "Herstellen na een fout, een te snelle conclusie of een gebroken toezegging.",
+   "delen": [
+    "Verantwoordelijkheid",
+    "Erken",
+    "Rectificeer"
+   ],
+   "stappen": [
+    "Verantwoordelijkheid · zeg wat jij deed",
+    "Erken · benoem het gevolg voor de ander",
+    "Rectificeer · zeg hoe je het herstelt"
+   ],
+   "juist": [
+    "benoemt concreet wat jij deed, zonder ‘maar’.",
+    "erkent het concrete gevolg voor de ander, zonder zijn gevoel in te vullen.",
+    "zegt wat je herstelt en hoe je herhaling voorkomt."
+   ],
+   "letop": "Geen ‘het spijt me als…’, geen ‘maar’, niet te lang wachten. Specifiek en kort; het herstel komt van jou."
+  },
+  "WEN": {
+   "naam": "Wat – En dus – En nu",
+   "volledig": "Wat – En dus – En nu",
+   "wanneer": "Spontaan je mening of een stand van zaken geven; de multitool als je maar één structuur paraat hebt.",
+   "delen": [
+    "Wat",
+    "En dus",
+    "En nu"
+   ],
+   "stappen": [
+    "Wat · benoem het onderwerp",
+    "En dus · waarom doet het ertoe voor de ander?",
+    "En nu · welke stap stel je voor?"
+   ],
+   "juist": [
+    "benoemt het onderwerp kort en feitelijk.",
+    "maakt duidelijk waarom het voor de luisteraar ertoe doet.",
+    "sluit af met één concrete volgende stap."
+   ],
+   "letop": "Een lijst is geen structuur. ‘En dus’ gaat over de luisteraar, niet over jou; ‘En nu’ is één stap, geen menu."
+  },
+  "BLUF": {
+   "naam": "BLUF",
+   "volledig": "Bottom line up front: de kern eerst",
+   "wanneer": "Elk antwoord waarin de ander vooral wil weten waar hij aan toe is.",
+   "delen": [
+    "Kern",
+    "Daarna"
+   ],
+   "stappen": [
+    "Kern · welke zin zet je vooraan?",
+    "Daarna · welke zin volgt?"
+   ],
+   "juist": [
+    "de kern vooraan, met de voorwaarde erin.",
+    "alleen het detail dat de ander nodig heeft om te handelen."
+   ],
+   "letop": "Begraaf de kern niet onder de aanloop. Bij een ja met een voorwaarde hoort de voorwaarde in de eerste zin."
+  }
+ }
+}

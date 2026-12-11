@@ -1,11 +1,11 @@
 // Service worker van de Invloedrijk Communiceren App.
 // Eerst het netwerk, zodat nieuwe versies en opgaven direct binnenkomen;
 // zonder verbinding valt de app terug op de laatst bewaarde bestanden.
-const CACHE = "icapp-v1.6";
+const CACHE = "icapp-v1.8";
 const BASIS = [
   "./", "index.html", "style.css", "app.js", "store.js", "config.js", "icon.svg",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
-  "content/index.json", "content/patronen.json"
+  "content/index.json", "content/patronen.json", "content/structuren.json", "content/naslag.json"
 ];
 
 self.addEventListener("install", (e) => {

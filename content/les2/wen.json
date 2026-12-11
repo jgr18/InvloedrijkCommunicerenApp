@@ -1,0 +1,1016 @@
+{
+ "set": "wen",
+ "titel": "Wat – En dus – En nu",
+ "structuur": "WEN",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L2-WEN-01",
+   "structuur": "WEN",
+   "situatie": "Teamoverleg. De teamleider vraagt je onverwacht om een stand van zaken.",
+   "zin": "Hoe staat het eigenlijk met het rooster voor blok 3?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Het rooster voor blok 3 is klaar, op twee vakken van jullie team na.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We zijn in november begonnen, toen kwamen eerst de wensen van de teams binnen…",
+       "uitleg": "chronologisch verslag; het onderwerp komt niet."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het gaat eigenlijk best goed, al is het wel krap.",
+       "uitleg": "oordeel zonder feit."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat hangt ervan af wie je het vraagt, er zijn nogal wat meningen over.",
+       "uitleg": "ontwijkt."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Zonder die twee kan ik de lokalen niet vastzetten, en dan schuiven jullie colleges mogelijk naar de avond.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat betekent voor mij dat ik er nog avonden aan zit.",
+       "uitleg": "waarom het voor jou ertoe doet."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het gaat om Recht 2 en Marketing, die hebben elk drie groepen en twee docenten, en een van hen werkt alleen op dinsdag…",
+       "uitleg": "meer details: een lijst is geen structuur."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Als dat misgaat, ligt het hele blok stil.",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Kunnen jullie mij vóór vrijdag de docentverdeling voor die twee vakken sturen?",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Daar moeten we dus iets mee.",
+       "uitleg": "vaag; niemand weet wat."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We kunnen wachten, of ik vul zelf iets in, of we plannen nog een apart overleg, of…",
+       "uitleg": "opties zonder voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Anders hoor ik het wel van jullie als er iets is, dan kijken we het daarna.",
+       "uitleg": "geen stap."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik ben trouwens best tevreden over hoe het tot nu toe ging.",
+    "uitleg": "over jezelf; voegt niets toe."
+   }
+  },
+  {
+   "id": "L2-WEN-02",
+   "structuur": "WEN",
+   "situatie": "Vergadering over hybride onderwijs. De voorzitter kijkt jouw kant op.",
+   "zin": "Wat vind jij ervan, vanuit de roosterkant?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Hybride lessen kosten ruimte in het rooster, omdat elke les een lokaal met camera nodig heeft.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik heb er de afgelopen weken veel over nagedacht en met allerlei verschillende mensen over gesproken…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik vind het een mooie ontwikkeling.",
+       "uitleg": "mening zonder onderwerp."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Niemand vraagt ooit wat de roosteraars ervan vinden.",
+       "uitleg": "klacht."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "We hebben er maar vier, dus als meer dan vier teams tegelijk hybride willen, gaat dat ten koste van andere vakken.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Voor mijn werk betekent het extra puzzelen.",
+       "uitleg": "voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Er zijn camera's van twee merken, ze werken niet allemaal even goed, en de microfoons in de grote zalen zijn ook al oud…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dan krijg je dus totale chaos, met teams die om dezelfde lokalen vechten en lessen die op het laatste moment uitvallen.",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Mijn voorstel: we kiezen per blok welke vier vakken hybride gaan, en die rooster ik als eerste in.",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het lijkt me goed om daar nog eens over na te denken.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We kunnen meer camera's kopen, of minder hybride doen, of alleen de grote collegezalen ervoor gebruiken, of…",
+       "uitleg": "opties zonder voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik zou er maar niet aan beginnen.",
+       "uitleg": "blokkeert zonder alternatief."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Maar goed, ik ben natuurlijk geen onderwijskundige.",
+    "uitleg": "ondergraaft je inbreng."
+   }
+  },
+  {
+   "id": "L2-WEN-03",
+   "structuur": "WEN",
+   "situatie": "Na de eerste trainingsdag belt je opdrachtgever.",
+   "zin": "En, hoe ging het vandaag?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "De groep is goed gestart: iedereen heeft al een eigen gesprek geoefend.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We begonnen om negen uur met een kennismakingsronde, daarna gingen we naar de theorie…",
+       "uitleg": "chronologisch verslag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het was heel leuk!",
+       "uitleg": "gevoel zonder inhoud."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Er zaten wel een paar lastige types in.",
+       "uitleg": "begint bij klagen."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Morgen nemen ze hun echte casussen mee, en daar zit voor jullie het rendement.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Voor mij is dat altijd een fijne start.",
+       "uitleg": "voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Er waren twaalf deelnemers: drie van de administratie, vier docenten en vijf teamleiders…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Als ze dat niet doen, heeft de training eigenlijk geen zin.",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Kun jij de teamleiders vragen om morgen een lastig gesprek van deze week in te brengen?",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We zien wel hoe het morgen loopt.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik kan het programma aanpassen, of de groep splitsen, of het oefenen naar de middag schuiven, of…",
+       "uitleg": "opties zonder voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Verder hoef je niets te doen.",
+       "uitleg": "mist de kans om de opdrachtgever mee te laten bouwen."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik had eigenlijk nog meer stof willen behandelen.",
+    "uitleg": "zelfkritiek die twijfel zaait."
+   }
+  },
+  {
+   "id": "L2-WEN-04",
+   "structuur": "WEN",
+   "situatie": "Je teamleider vraagt het je in de gang.",
+   "zin": "Wat vind jij van het voorstel om de lesdag om half negen te laten beginnen?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Half negen beginnen levert per dag één lesuur extra op.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Daar zijn al heel wat discussies over geweest, vorig jaar ook al…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik ben er eigenlijk niet zo'n voorstander van.",
+       "uitleg": "mening zonder onderwerp."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat bedenken ze weer zonder ons te vragen.",
+       "uitleg": "klacht."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daarmee lossen we het lokaaltekort op dinsdag en donderdag op, maar studenten die met de trein komen halen het eerste uur dan net niet.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Voor mij wordt het roosteren er makkelijker van.",
+       "uitleg": "voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Er zijn ook nog de pauzetijden, en de schoonmaak, en…",
+       "uitleg": "opsomming."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dan krijg je massaal te laat komende studenten.",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik zou het eerste uur alleen voor zelfstudie gebruiken. Zal ik dat in het voorstel zetten?",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het is goed om daar eens over door te praten.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We kunnen om half negen, kwart voor negen of negen uur beginnen, en dat kan ook nog per dag verschillen…",
+       "uitleg": "opties zonder voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik zou het gewoon laten zoals het is; dan weet iedereen tenminste waar hij aan toe is.",
+       "uitleg": "blokkeert."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Maar uiteindelijk is het niet aan mij.",
+    "uitleg": "ondergraaft je inbreng."
+   }
+  },
+  {
+   "id": "L2-WEN-05",
+   "structuur": "WEN",
+   "situatie": "Je zus belt over het feest voor jullie vader.",
+   "zin": "Hoe gaat het met de voorbereiding van het feest?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "De zaal is geregeld, alleen het eten nog niet.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik heb eerst drie zalen bekeken, de eerste was te klein…",
+       "uitleg": "chronologisch verslag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het komt wel goed, denk ik.",
+       "uitleg": "gevoel zonder feit."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Jij vraagt dat wel, maar ik doe alles alleen.",
+       "uitleg": "verwijt."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Als we het eten niet deze week bestellen, is de cateraar volgeboekt.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik heb er al heel wat avonden in gestoken.",
+       "uitleg": "voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "De zaal heeft ook een terras, en een parkeerplaats, en een aparte ruimte voor de kinderen…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dan staan er vijftig mensen zonder eten, en dat op pa's feest.",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Wil jij de cateraar bellen? Ik stuur je het nummer en het aantal gasten.",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We moeten er dus nog even naar kijken.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We kunnen een buffet doen, of een barbecue, of hapjes, of een walking dinner…",
+       "uitleg": "opties zonder voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik regel het wel weer.",
+       "uitleg": "neemt alles op je; geen gezamenlijke stap."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Pa zou het trouwens vast ook prima vinden zonder feest.",
+    "uitleg": "zijpad."
+   }
+  },
+  {
+   "id": "L2-WEN-06",
+   "structuur": "WEN",
+   "situatie": "MT-overleg. De opleidingsmanager vraagt het je plotseling.",
+   "zin": "Wat moeten we volgens jou met de lege lokalen op vrijdagmiddag?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Op vrijdagmiddag staat zestig procent van onze lokalen leeg.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat zie ik al langer, eigenlijk sinds de invoering van…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik vind dat zonde.",
+       "uitleg": "oordeel zonder feit."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Niemand wil op vrijdagmiddag lesgeven, dat weten we toch allemaal al jaren.",
+       "uitleg": "cynisme."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Tegelijk hebben we op dinsdag en donderdag te weinig lokalen, en daar komen de meeste klachten van teams vandaan.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Voor mij is dat een puzzel die steeds terugkomt.",
+       "uitleg": "voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het gaat om B1.10 tot en met B1.18, de collegezalen in C en de twee practicumlokalen naast de kantine…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Als we niets doen, moeten we er een gebouw bij huren.",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik stel voor dat elk team twee vakken op vrijdagmiddag probeert. Zal ik een proef voor blok 4 uitwerken?",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Daar zouden we eens over moeten nadenken.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We kunnen de lokalen verhuren, of er studieplekken van maken, of ze aanbieden aan andere opleidingen, of…",
+       "uitleg": "opties zonder voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik zou de teams verplichten op vrijdag te roosteren.",
+       "uitleg": "dwang; lokt weerstand uit."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Maar ik weet dat dit een gevoelig punt is.",
+    "uitleg": "kondigt weerstand aan die er nog niet is."
+   }
+  },
+  {
+   "id": "L2-WEN-07",
+   "structuur": "WEN",
+   "situatie": "Op een netwerkborrel vraagt iemand naar je eigen bedrijf.",
+   "zin": "Wat doe jij eigenlijk naast je werk op de hogeschool?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik geef trainingen in gesprekstechniek, met NLP als basis.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het begon toen ik zelf een cursus volgde, jaren geleden alweer…",
+       "uitleg": "chronologisch verhaal."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Van alles eigenlijk, ik ben nogal breed.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ach, niks bijzonders, een beetje lesgeven hier en daar.",
+       "uitleg": "maakt jezelf klein."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Vooral voor mensen in het onderwijs die vastlopen in gesprekken met studenten of collega's.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik vind dat zelf het leukste werk dat er is.",
+       "uitleg": "over jou, niet over wie er iets aan heeft."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik heb een practitioner-, een master- en een trainerscertificaat, en ik volg nu nog een opleiding in coaching.",
+       "uitleg": "kwalificaties in plaats van relevantie."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Want daar gaat ontzettend veel mis, ongelooflijk.",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Werk jij ook met veel lastige gesprekken? Dan vertel ik je graag hoe ik dat aanpak.",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dus als je ooit iets nodig hebt…",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik heb een website, een LinkedIn-pagina en een nieuwsbrief, en binnenkort ook een podcast…",
+       "uitleg": "opsomming."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Hier is mijn kaartje, bel me maar.",
+       "uitleg": "verkoopt voordat je weet of het past."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Maar het is nog maar een bijbaantje, hoor.",
+    "uitleg": "maakt jezelf klein."
+   }
+  },
+  {
+   "id": "L2-WEN-08",
+   "structuur": "WEN",
+   "situatie": "Een docent vraagt het je bij de koffie.",
+   "zin": "Wat vind jij van het nieuwe roosterprogramma?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Het nieuwe programma zet wijzigingen direct in de app van studenten.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We zijn er in september mee begonnen, na een lange en lastige aanbesteding…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het is wennen, maar het valt mee.",
+       "uitleg": "oordeel zonder feit."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Daar kun je beter niet over beginnen.",
+       "uitleg": "ontwijkt."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Voor jou betekent dat: een wijziging die ik vandaag doorvoer, staat morgen niet meer verkeerd in hun agenda.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Voor mij scheelt het veel mailen en bellen met studenten die niet weten waar ze moeten zijn.",
+       "uitleg": "voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het heeft ook een nieuwe export, een koppeling met Brightspace, en je kunt er tegenwoordig ook lokalen mee reserveren…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Al gaat het soms ook gruwelijk mis.",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Als je een wijziging wilt, meld je die dus het best uiterlijk een dag van tevoren bij mij.",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Je merkt het vanzelf wel.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je kunt mailen, bellen, langskomen of het formulier invullen; dat maakt eigenlijk niet zoveel uit.",
+       "uitleg": "opties zonder advies."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Lees de handleiding maar even.",
+       "uitleg": "afwimpelen."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Al had ik zelf liever een ander pakket gekozen.",
+    "uitleg": "zijpad met eigen mening."
+   }
+  },
+  {
+   "id": "L2-WEN-09",
+   "structuur": "WEN",
+   "situatie": "Sollicitatiegesprek voor een interne functie.",
+   "zin": "Wat zie jij als het grootste knelpunt in onze planning?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Het grootste knelpunt is dat wensen van teams na de deadline nog worden gehonoreerd.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er spelen zoveel dingen, ik zou kunnen beginnen bij de deadlines, maar ook bij de systemen…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik denk dat communicatie het probleem is.",
+       "uitleg": "te algemeen om iets mee te doen."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Eerlijk gezegd is het hele proces rommelig.",
+       "uitleg": "breed oordeel; klinkt als een klacht."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor schuift elk rooster nog weken, en verliezen de teams die zich wél aan de deadline houden.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat maakt mijn werk soms frustrerend.",
+       "uitleg": "voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Vorig blok waren het er 63, waarvan 12 van Recht, 9 van Marketing, 8 van Techniek en de rest verspreid…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat is gewoon niet eerlijk tegenover iedereen.",
+       "uitleg": "oordeel in plaats van gevolg."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik zou de deadline handhaven en per blok één vast wijzigingsmoment invoeren; dat zou ik als eerste oppakken.",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Daar moeten we met z'n allen iets aan doen.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je kunt strenger zijn, of juist soepeler, of de deadline verschuiven, of per team en per blok andere afspraken maken…",
+       "uitleg": "opties zonder voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Maar dat is natuurlijk aan jullie; jullie kennen de organisatie veel beter dan ik.",
+       "uitleg": "geeft je visie uit handen, juist in een sollicitatie."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Ik hoop niet dat ik nu iemand voor het hoofd stoot.",
+    "uitleg": "onzekerheid die je verhaal verzwakt."
+   }
+  },
+  {
+   "id": "L2-WEN-10",
+   "structuur": "WEN",
+   "situatie": "Je partner vraagt het 's avonds op de bank.",
+   "zin": "Zullen we dit jaar weer naar dezelfde camping?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Die camping is in de meivakantie al bijna volgeboekt.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Vorig jaar was het leuk, al was het weer wel… en de buren…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Vind ik wel prima, denk ik.",
+       "uitleg": "geen onderwerp en geen standpunt."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Jij beslist toch altijd waar we heen gaan.",
+       "uitleg": "verwijt."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Als we deze week niet boeken, zitten we vast aan de zomer, en dan is het er duur en druk.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dan heb ik daar tenminste geen stress meer over.",
+       "uitleg": "voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ze hebben ook nieuwe chalets, en een zwembad, en de prijzen zijn dit jaar ook weer wat omhooggegaan…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dan zitten we de hele vakantie thuis, en dat wil jij toch ook niet?",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Zal ik morgen twee plaatsen voor de meivakantie vastleggen?",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We moeten er dus wel snel iets mee.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We kunnen boeken, of iets anders zoeken, of eerst nog even rondkijken…",
+       "uitleg": "opties zonder voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik zie het wel als jij het hebt besloten.",
+       "uitleg": "geeft het uit handen."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Al had ik eigenlijk wel eens iets anders willen proberen.",
+    "uitleg": "zijpad."
+   }
+  },
+  {
+   "id": "L2-WEN-11",
+   "structuur": "WEN",
+   "situatie": "Overleg met de examencommissie.",
+   "zin": "Kunnen jullie in het rooster rekening houden met studenten die extra tentamentijd hebben?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Studenten met extra tijd zitten nu in dezelfde zaal als de rest, en die zaal is na twee uur weer nodig.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat is een onderwerp waar we al jaren mee worstelen, eigenlijk sinds de regeling voor extra tijd is uitgebreid…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We doen ons best, maar het is lastig met zoveel toetsen in zo'n korte toetsweek, en de zalen zijn ook beperkt.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat moet de examencommissie toch zelf regelen?",
+       "uitleg": "afschuiven."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor moeten zij soms halverwege verhuizen, en dat kost hun juist de rust die de extra tijd moet geven.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Voor ons kost het veel extra werk om dat te regelen.",
+       "uitleg": "voor jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het gaat per periode om veertig tot vijftig studenten, verdeeld over vier gebouwen en zo'n twaalf verschillende toetsen…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat is eigenlijk onacceptabel.",
+       "uitleg": "oordeel in plaats van gevolg."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Als jullie de lijst twee weken voor de toetsweek aanleveren, plan ik voor hen een aparte zaal die de hele middag vrij is.",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We moeten kijken wat er kan.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We kunnen een aparte zaal nemen, of de toets inkorten, of…",
+       "uitleg": "opties zonder voorstel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Met het huidige aantal zalen kan het niet.",
+       "uitleg": "blokkeert."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Al vind ik dat sommige studenten er te makkelijk aan komen.",
+    "uitleg": "oordeel dat niets toevoegt en de relatie schaadt."
+   }
+  },
+  {
+   "id": "L2-WEN-12",
+   "structuur": "WEN",
+   "situatie": "Na een training vraagt een deelnemer om advies.",
+   "zin": "Wat zou jij mij aanraden om als eerste te oefenen?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Jij schiet in lastige gesprekken vaak meteen in een oplossing.",
+       "uitleg": "benoemt het onderwerp kort en feitelijk."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er zijn zoveel dingen die je kunt oefenen, het hangt er ook vanaf…",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je doet het eigenlijk al heel goed.",
+       "uitleg": "compliment zonder richting."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Eerlijk gezegd zag ik nogal wat verbeterpunten.",
+       "uitleg": "overweldigend en zonder onderwerp."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Daardoor hoor je niet wat de ander eigenlijk wil, en voelt hij zich niet gehoord.",
+       "uitleg": "maakt duidelijk waarom het voor de luisteraar ertoe doet."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Dat herken ik zelf ook heel goed.",
+       "uitleg": "over jou."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ook je houding, je tempo, je oogcontact en de manier waarop je samenvat kunnen nog beter…",
+       "uitleg": "een lijst is geen structuur."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Zo maak je veel gesprekken eigenlijk kapot.",
+       "uitleg": "dramatiseren."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Stel deze week bij elk verzoek eerst één vraag naar het belang, en schrijf op wat je hoort.",
+       "uitleg": "sluit af met één concrete volgende stap."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Blijf er vooral mee bezig, dan gaat het vanzelf steeds beter.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Je kunt boeken lezen, video's kijken, een coach nemen of samen met een collega gaan oefenen…",
+       "uitleg": "opties zonder advies."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Kom anders een vervolgtraining doen.",
+       "uitleg": "verkopen in plaats van adviseren."
+      }
+     ]
+    }
+   ],
+   "afleider": {
+    "tekst": "Maar iedereen leert natuurlijk op zijn eigen manier.",
+    "uitleg": "cliché."
+   }
+  }
+ ]
+}

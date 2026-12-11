@@ -1,0 +1,775 @@
+{
+ "set": "bluf",
+ "titel": "BLUF · de kern eerst",
+ "structuur": "BLUF",
+ "versie": "1.0",
+ "items": [
+  {
+   "id": "L2-BLUF-01",
+   "structuur": "BLUF",
+   "situatie": "Een teamleider mailt je een vraag.",
+   "zin": "Kan het extra werkcollege voor jaar 2 nog in blok 3?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, het kan op donderdag het vierde uur, als de studenten van het keuzevak een opname krijgen.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik heb naar alle lokalen in blok 3 gekeken, en op maandag en woensdag zit eigenlijk alles vol.",
+       "uitleg": "achtergrond vooraan; de kern blijft begraven."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ja, dat kan.",
+       "uitleg": "kern zonder de voorwaarde; zo beloof je te veel."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Blok 3 is eigenlijk al overvol.",
+       "uitleg": "begint bij het probleem; klinkt als een nee."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Laat je me vóór vrijdag weten of de docent die opname kan maken?",
+       "uitleg": "alleen het detail dat de ander nodig heeft om te handelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Maandag en woensdag zitten namelijk vol met tentamentrainingen.",
+       "uitleg": "uitleg die ze niet nodig heeft om te besluiten."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het lokaal is B2.04, er passen 32 mensen in, er is een beamer, en…",
+       "uitleg": "te veel details tegelijk."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het was wel een heel gepuzzel, dat kan ik je zeggen.",
+       "uitleg": "over jouw moeite."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "Ik heb gekeken naar de lokalen in blok 3.",
+    "Op maandag en woensdag zit alles vol met tentamentrainingen.",
+    "Op donderdag is er nog een lokaal vrij, maar alleen het vierde en vijfde uur.",
+    "Dat valt samen met het keuzevak van een deel van de groep.",
+    "Het kan dus, als het donderdag het vierde uur mag en de keuzevakstudenten een opname krijgen."
+   ],
+   "kernIdx": 4
+  },
+  {
+   "id": "L2-BLUF-02",
+   "structuur": "BLUF",
+   "situatie": "De directeur vraagt het je in de lift.",
+   "zin": "Liggen we op schema met het jaarrooster?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, we halen 1 april, als de teams hun laatste wijzigingen vóór 1 maart doorgeven.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We zijn in september begonnen met de wensen van de teams.",
+       "uitleg": "chronologisch verslag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ja hoor, alles loopt prima.",
+       "uitleg": "kern zonder voorwaarde; een geruststelling die later kan tegenvallen."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Door de twee nieuwe opleidingen liepen we in het najaar eerst flink achter op de planning.",
+       "uitleg": "begint bij de vertraging."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Wil je dat in het MT nog eens onder de aandacht brengen?",
+       "uitleg": "geeft hem de rol die hij kan spelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Die twee nieuwe opleidingen hebben ons twee weken gekost.",
+       "uitleg": "geschiedenis."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Er staan nog veertien wijzigingen open, waarvan zes van Techniek, vier van…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Al blijft het natuurlijk altijd spannend.",
+       "uitleg": "zaait twijfel."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "We zijn in september begonnen met de wensen van de teams.",
+    "Daarna kwamen er twee nieuwe opleidingen bij.",
+    "Dat heeft ons twee weken gekost.",
+    "We halen 1 april, als de teams hun laatste wijzigingen vóór 1 maart doorgeven.",
+    "De achterstand is inmiddels bijna ingehaald."
+   ],
+   "kernIdx": 3
+  },
+  {
+   "id": "L2-BLUF-03",
+   "structuur": "BLUF",
+   "situatie": "Een opdrachtgever vraagt om een kortere training.",
+   "zin": "Kun je de training in vier dagdelen doen in plaats van zes?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, vier dagdelen kan, als de deelnemers vooraf per dagdeel een uur lezen.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "De training is opgebouwd uit zes onderdelen, en elk onderdeel heeft theorie en oefening.",
+       "uitleg": "achtergrond vooraan."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ja, geen probleem.",
+       "uitleg": "kern zonder voorwaarde."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dan haal je er eigenlijk de kern uit.",
+       "uitleg": "begint bij het bezwaar."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Zo blijft alle oefentijd behouden, en daar zit het resultaat.",
+       "uitleg": "alleen het detail dat de ander nodig heeft om te handelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Elk onderdeel heeft namelijk theorie en oefening.",
+       "uitleg": "uitleg die niet nodig is."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik kan het ook in vijf doen, of in vier lange dagdelen, of in drie hele dagen, of…",
+       "uitleg": "opties die het antwoord vertroebelen."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Al raad ik het zelf eigenlijk af, eerlijk gezegd.",
+       "uitleg": "ondergraaft je eigen ja."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "De training is opgebouwd uit zes onderdelen.",
+    "Elk onderdeel heeft theorie en oefening.",
+    "Het oefenen kost de meeste tijd, omdat iedereen aan de beurt moet komen.",
+    "Als de theorie vooraf leesstof wordt, blijft er tijd voor het oefenen.",
+    "Vier dagdelen kan dus, als de deelnemers vooraf per dagdeel een uur lezen."
+   ],
+   "kernIdx": 4
+  },
+  {
+   "id": "L2-BLUF-04",
+   "structuur": "BLUF",
+   "situatie": "Een docent loopt je kamer binnen.",
+   "zin": "Waarom staat mijn les ineens in een ander gebouw?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Je zit tot de herfstvakantie in gebouw C, omdat je eigen lokaal door een lekkage dicht is.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er is vorige week een lekkage geweest in gebouw A, en de facilitaire dienst heeft lokalen afgesloten.",
+       "uitleg": "chronologisch; de kern komt later."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dat is tijdelijk.",
+       "uitleg": "te kaal: hoe lang, en waarom?"
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik heb er ook niet om gevraagd, hoor.",
+       "uitleg": "defensief."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Na de herfstvakantie ben je weer terug in je eigen lokaal.",
+       "uitleg": "alleen het detail dat de ander nodig heeft om te handelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "De facilitaire dienst heeft drie lokalen afgesloten.",
+       "uitleg": "achtergrond."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Gebouw C heeft drie verdiepingen, de lift is aan de achterkant, en…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Iedereen moest schuiven, dus je bent echt niet de enige die verhuist.",
+       "uitleg": "vergelijken in plaats van informeren."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "Er is vorige week een lekkage geweest in gebouw A.",
+    "De facilitaire dienst heeft drie lokalen afgesloten.",
+    "Daarom zit je tot de herfstvakantie in gebouw C.",
+    "Ik heb alle lessen uit die lokalen opnieuw moeten plaatsen.",
+    "In gebouw A was op jouw tijd niets meer vrij."
+   ],
+   "kernIdx": 2
+  },
+  {
+   "id": "L2-BLUF-05",
+   "structuur": "BLUF",
+   "situatie": "Je leidinggevende vraagt of je er een klus bij kunt nemen.",
+   "zin": "Kun jij het assessmentrooster er deze maand nog bij hebben?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, als de inzetplanning voor blok 4 een week later mag.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik zit deze maand vol met het jaarrooster.",
+       "uitleg": "begint bij je drukte; klinkt als een nee."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ja, prima.",
+       "uitleg": "zonder voorwaarde; dan loop je straks vast."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Eerlijk gezegd zit ik deze maand al tot over mijn oren in het werk.",
+       "uitleg": "klacht in plaats van antwoord."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Kun jij de teamleiders laten weten dat die planning dan op de twintigste komt?",
+       "uitleg": "alleen het detail dat de ander nodig heeft om te handelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het assessmentrooster kost namelijk ongeveer drie dagen.",
+       "uitleg": "uitleg die hij niet nodig heeft om ja te zeggen."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Daarnaast heb ik nog het jaarrooster, de inzetplanning, twee overleggen en de evaluatie…",
+       "uitleg": "opsomming."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Maar dan moet het ook echt de laatste keer zijn dat er iets bij komt.",
+       "uitleg": "voorwaarde als dreigement."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "Ik zit deze maand vol met het jaarrooster.",
+    "Daarnaast loopt de inzetplanning voor blok 4.",
+    "Ik kan het doen, als de inzetplanning een week later mag.",
+    "Het assessmentrooster kost ongeveer drie dagen.",
+    "Die tijd heb ik nu nergens anders vrij."
+   ],
+   "kernIdx": 2
+  },
+  {
+   "id": "L2-BLUF-06",
+   "structuur": "BLUF",
+   "situatie": "Je buurman belt aan.",
+   "zin": "Kun je zaterdag helpen met verhuizen?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, vanaf één uur kan ik helpen.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Zaterdagochtend ben ik trainer bij de voetbal.",
+       "uitleg": "achtergrond vooraan."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ja hoor, reken maar op me.",
+       "uitleg": "zonder voorwaarde; hij rekent op je hele dag."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Zaterdag is eigenlijk mijn enige vrije dag.",
+       "uitleg": "klacht; klinkt als een nee."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Zet de zware spullen dan voor de middag klaar, dan beginnen we daarmee.",
+       "uitleg": "geeft hem iets om mee te plannen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "De training is om twaalf uur afgelopen.",
+       "uitleg": "uitleg."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ik kan tot zes, of tot vijf als we nog eten, of iets langer als het echt nodig is…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik hoop wel dat het niet de hele middag duurt.",
+       "uitleg": "ondergraaft je ja."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "Zaterdagochtend ben ik trainer bij de voetbal.",
+    "Vanaf één uur kan ik je helpen.",
+    "De training is om twaalf uur afgelopen.",
+    "Daarna ruim ik nog het materiaal op."
+   ],
+   "kernIdx": 1
+  },
+  {
+   "id": "L2-BLUF-07",
+   "structuur": "BLUF",
+   "situatie": "Een student aan de balie.",
+   "zin": "Kan ik mijn tentamen in een andere week doen?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dat kan alleen als de examencommissie je verzoek goedkeurt.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Tentamens liggen vast in de toetsplanning.",
+       "uitleg": "regel vooraan; klinkt als een nee."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ja, dat kan.",
+       "uitleg": "zonder voorwaarde; je belooft iets wat niet aan jou is."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat vraagt iedereen, maar zo werkt het hier nu eenmaal niet.",
+       "uitleg": "afwimpelen."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dien je verzoek met bewijs uiterlijk twee weken vooraf in via het formulier op de website.",
+       "uitleg": "alleen het detail dat de ander nodig heeft om te handelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Daarover beslist namelijk de examencommissie.",
+       "uitleg": "herhaling."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Er zijn regels voor ziekte, mantelzorg, topsport, ondernemerschap, bestuurswerk en nog een paar…",
+       "uitleg": "opsomming."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Al wordt het meestal afgewezen.",
+       "uitleg": "ontmoedigt."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "Tentamens liggen vast in de toetsplanning.",
+    "Dat is zo afgesproken om de toetsweken overzichtelijk te houden.",
+    "Uitzonderingen zijn aan de examencommissie.",
+    "Je moet dan wel een verzoek indienen met bewijs.",
+    "Het kan dus, als de examencommissie je verzoek goedkeurt."
+   ],
+   "kernIdx": 4
+  },
+  {
+   "id": "L2-BLUF-08",
+   "structuur": "BLUF",
+   "situatie": "Je teamleider vraagt naar je overleg met een ander team.",
+   "zin": "Hoe is het gesprek met Techniek gegaan?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "We hebben een afspraak, als jij akkoord geeft: zij krijgen de maandag, wij de dinsdag.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We zijn begonnen met hun wensen voor blok 4.",
+       "uitleg": "chronologisch verslag."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Goed, we zijn eruit.",
+       "uitleg": "zonder de afspraak, en zonder dat je zijn akkoord nodig hebt."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Het was een lastig gesprek; ze zijn bij Techniek nogal star als het om hun practica gaat.",
+       "uitleg": "oordeel over het andere team."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Kun je me vandaag laten weten of dat voor ons team werkt?",
+       "uitleg": "alleen het detail dat de ander nodig heeft om te handelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ze wilden eerst alle practica op maandag.",
+       "uitleg": "geschiedenis."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Het gaat om zes practica, drie lokalen, twee docenten en een assistent…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik heb eigenlijk alles toegegeven wat ze wilden.",
+       "uitleg": "maakt je resultaat kleiner."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "We zijn begonnen met hun wensen voor blok 4.",
+    "Ze wilden alle practica op maandag.",
+    "Dat botste met onze toetsweek.",
+    "We hebben afgesproken dat zij de maandag krijgen en wij de dinsdag, als jij akkoord geeft.",
+    "Ze waren in het begin nogal star."
+   ],
+   "kernIdx": 3
+  },
+  {
+   "id": "L2-BLUF-09",
+   "structuur": "BLUF",
+   "situatie": "Een deelnemer aan je training mailt.",
+   "zin": "Krijg ik een certificaat als ik één dag mis?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, je krijgt het certificaat als je de opdracht van die dag inlevert.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Het certificaat is gekoppeld aan aanwezigheid.",
+       "uitleg": "regel vooraan."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ja, geen probleem.",
+       "uitleg": "zonder voorwaarde."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Eigenlijk is het de bedoeling dat je er alle dagen bent, dat staat ook in de voorwaarden.",
+       "uitleg": "begint met een terechtwijzing."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ik stuur je die opdracht na de betreffende dag toe.",
+       "uitleg": "alleen het detail dat de ander nodig heeft om te handelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "We vragen namelijk minimaal 80 procent aanwezigheid.",
+       "uitleg": "uitleg."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "De training heeft vijf dagen, van negen tot vijf, met…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Maar mis er dan ook echt niet meer dan één.",
+       "uitleg": "dreigend."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "Het certificaat is gekoppeld aan aanwezigheid.",
+    "We vragen minimaal 80 procent.",
+    "De training heeft vijf dagen.",
+    "Eén dag missen is precies 80 procent.",
+    "Je krijgt het certificaat dus, als je de opdracht van die dag inlevert."
+   ],
+   "kernIdx": 4
+  },
+  {
+   "id": "L2-BLUF-10",
+   "structuur": "BLUF",
+   "situatie": "De opleidingsmanager vraagt naar het budget.",
+   "zin": "Waarom zijn de kosten voor externe zalen dit jaar zo gestegen?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "De stijging komt bijna helemaal door de zaterdaglessen van de twee nieuwe deeltijdopleidingen.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Vorig jaar zijn we gestart met twee nieuwe deeltijdopleidingen, en die hebben allebei les op zaterdag.",
+       "uitleg": "klopt, maar de kern komt pas later."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Dat heeft meerdere oorzaken.",
+       "uitleg": "vaag."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat is niet mijn budget, hoor.",
+       "uitleg": "afschuiven."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Als we ons eigen gebouw op zaterdag openen, kost dat de helft van de huur.",
+       "uitleg": "geeft haar een handelingsperspectief."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Op zaterdag is ons eigen gebouw namelijk dicht.",
+       "uitleg": "uitleg."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "We huren bij drie partijen, met verschillende tarieven per dagdeel en per zaalgrootte…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Daar heeft niemand mij destijds over gevraagd, terwijl ik het had kunnen zien aankomen.",
+       "uitleg": "klacht."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "Vorig jaar zijn we gestart met twee nieuwe deeltijdopleidingen.",
+    "Die hebben les op zaterdag, en dan is ons eigen gebouw dicht.",
+    "De stijging komt dus bijna helemaal door de zalen die we op zaterdag huren.",
+    "We huren bij drie partijen.",
+    "De tarieven verschillen per dagdeel."
+   ],
+   "kernIdx": 2
+  },
+  {
+   "id": "L2-BLUF-11",
+   "structuur": "BLUF",
+   "situatie": "Een collega vraagt naar zijn wijziging.",
+   "zin": "Heb jij mijn wijziging voor dinsdag al verwerkt?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, hij is verwerkt, alleen zit je in B1.14 in plaats van B1.12.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Ik heb je mail gisteren gelezen.",
+       "uitleg": "chronologisch."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ja, staat erin.",
+       "uitleg": "zonder de wijziging die hij moet weten."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik had het er wel druk mee, want het lokaal bleek bezet, maar goed.",
+       "uitleg": "over jouw moeite."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Dat is op dezelfde verdieping, twee deuren verder.",
+       "uitleg": "alleen het detail dat de ander nodig heeft om te handelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "B1.12 was namelijk al bezet.",
+       "uitleg": "uitleg die hij niet nodig heeft."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "B1.14 heeft 28 plaatsen, een whiteboard, een beamer…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Kijk voortaan zelf even of het lokaal vrij is.",
+       "uitleg": "verwijt."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "Ik heb je mail gisteren gelezen.",
+    "Hij is verwerkt, alleen zit je in B1.14 in plaats van B1.12.",
+    "Ik moest eerst checken of het lokaal vrij was.",
+    "B1.12 bleek bezet.",
+    "B1.14 is op dezelfde verdieping."
+   ],
+   "kernIdx": 1
+  },
+  {
+   "id": "L2-BLUF-12",
+   "structuur": "BLUF",
+   "situatie": "Teamoverleg. Een docent vraagt naar een MT-besluit.",
+   "zin": "Gaan we nou wel of niet over op blokken van acht weken?",
+   "stappen": [
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "Ja, vanaf volgend studiejaar, als de pilot bij Bedrijfskunde slaagt.",
+       "uitleg": "de kern vooraan, met de voorwaarde erin."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er is in het MT uitgebreid over gesproken, met voor- en tegenstanders.",
+       "uitleg": "aanloop."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "Ja, het gaat door.",
+       "uitleg": "zonder voorwaarde."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Dat is nog helemaal niet zeker, hoor.",
+       "uitleg": "te somber; er ís een besluit."
+      }
+     ]
+    },
+    {
+     "opties": [
+      {
+       "type": "juist",
+       "tekst": "De uitkomst van de pilot hoor je in maart; tot die tijd verandert er voor jullie niets.",
+       "uitleg": "alleen het detail dat de ander nodig heeft om te handelen."
+      },
+      {
+       "type": "bijna1",
+       "tekst": "Er waren namelijk voor- en tegenstanders.",
+       "uitleg": "geschiedenis."
+      },
+      {
+       "type": "bijna2",
+       "tekst": "De pilot loopt in vier klassen, met twee toetsmomenten en een evaluatie onder de studenten…",
+       "uitleg": "details."
+      },
+      {
+       "type": "misgreep",
+       "tekst": "Ik was er zelf trouwens tegen, en ik ben benieuwd of die pilot het gaat redden.",
+       "uitleg": "eigen mening die niet gevraagd is."
+      }
+     ]
+    }
+   ],
+   "begraven": [
+    "Er is in het MT uitgebreid over gesproken.",
+    "Er waren voor- en tegenstanders.",
+    "De tegenstanders maakten zich zorgen over de toetsdruk.",
+    "Het besluit is: ja, vanaf volgend studiejaar, als de pilot bij Bedrijfskunde slaagt.",
+    "De pilot loopt dit voorjaar."
+   ],
+   "kernIdx": 3
+  }
+ ]
+}
