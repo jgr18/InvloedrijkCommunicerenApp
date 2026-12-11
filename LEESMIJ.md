@@ -1,4 +1,4 @@
-# Invloedrijk Communiceren App, versie 1.8: broncode
+# Invloedrijk Communiceren App, versie 1.8.1: broncode
 
 Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les 2 (structuren van Abrahams: VVV, VER, Wat – En dus – En nu, BLUF). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
@@ -52,6 +52,12 @@ Les 2:
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.8.1 (11-12-2026)
+- Probleem: na een update kon de telefoon de nieuwe opgaven laden met de oude `app.js` uit de browsercache. De oefeningen van les 2 deden dan niets.
+- `index.html` laadt `app.js`, `store.js` en `style.css` nu met `?v=versie`; verhoog dat nummer bij elke versie.
+- De service worker haalt eigen bestanden op met `cache: "no-cache"`, zodat hij altijd bij GitHub Pages controleert of er een nieuwere versie is.
+- `content/index.json` heeft `minApp`. Is de app ouder dan dat nummer, dan toont hij ‘Nieuwe versie beschikbaar’ met een knop om opnieuw te laden, in plaats van vast te lopen. Verhoog `minApp` als nieuwe inhoud nieuwe code nodig heeft; `APP_VERSIE` staat bovenaan `app.js`.
 
 ## Wijzigingen in 1.8 (11-12-2026)
 - Naslag: een spiekbrief per thema (niet per les), te openen via het boekje rechtsboven of de knop op de startpagina. Negen thema's: houding en mensbeeld, het model van Belfort, luisteren, onderzoeken en doorvragen, gespreksregie en route, samenvatten en bijstellen, oordelen en twijfel, antwoorden onder druk, en de afkortingen van Abrahams. Met een zoekveld.

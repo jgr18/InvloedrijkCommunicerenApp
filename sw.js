@@ -1,7 +1,7 @@
 // Service worker van de Invloedrijk Communiceren App.
 // Eerst het netwerk, zodat nieuwe versies en opgaven direct binnenkomen;
 // zonder verbinding valt de app terug op de laatst bewaarde bestanden.
-const CACHE = "icapp-v1.8";
+const CACHE = "icapp-v1.8.1";
 const BASIS = [
   "./", "index.html", "style.css", "app.js", "store.js", "config.js", "icon.svg",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
@@ -29,7 +29,8 @@ self.addEventListener("fetch", (e) => {
   if (!eigen && !supabaseLib) return; // gegevens van Supabase nooit bewaren
 
   e.respondWith(
-    fetch(req)
+    // eigen bestanden altijd bij de server controleren, niet uit de browsercache halen
+    fetch(eigen ? new Request(req, { cache: "no-cache" }) : req)
       .then((res) => {
         if (res.ok) {
           const kopie = res.clone();

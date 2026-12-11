@@ -1,6 +1,7 @@
-// Invloedrijk Communiceren App, versie 1.6
+// Invloedrijk Communiceren App, versie 1.8.1
 (function () {
   "use strict";
+  const APP_VERSIE = "1.8.1";
 
   const app = document.getElementById("app");
   const toastEl = document.getElementById("toast");
@@ -13,24 +14,33 @@
     familie: "Eerst de familie, dan het patroon",
     signaal: "Markeer het signaal",
     herken: "Herken het patroon",
-    tweestappen: "Twee stappen"
+    tweestappen: "Twee stappen",
+    volgorde: "Zet in volgorde",
+    kern: "Vind de kern",
+    bouw: "Bouw het antwoord"
   };
   const VORM_UITLEG = {
     familie: "Kies eerst de familie, daarna het patroon daarbinnen",
     signaal: "Tik de woorden aan die het patroon verraden",
     herken: "Kies direct het patroon",
-    tweestappen: "Belangmodelvraag en vervolgvraag naar het belang"
+    tweestappen: "Belangmodelvraag en vervolgvraag naar het belang",
+    volgorde: "Zet de delen van het antwoord in de goede volgorde",
+    kern: "Tik de zin aan die vooraan hoort",
+    bouw: "Kies per stap van de structuur de beste zin"
   };
-  const VORM_KORT = { familie: "Familie", signaal: "Signaal", herken: "Herkennen", tweestappen: "Twee stappen" };
+  const VORM_KORT = { familie: "Familie", signaal: "Signaal", herken: "Herkennen", tweestappen: "Twee stappen", volgorde: "Volgorde", kern: "Kern", bouw: "Bouwen" };
   // geschatte seconden per opgave, voor de dagmix van ongeveer tien minuten
-  const DUUR = { familie: 20, signaal: 25, herken: 15, tweestappen: 75 };
+  const DUUR = { familie: 20, signaal: 25, herken: 15, tweestappen: 75, volgorde: 30, kern: 20, bouw: 60 };
   const DAGMIX_SEC = 600;
   const HERHAAL_SEC = 420;
   // nieuwe zinnen erbij zolang er niet te veel tegelijk in de leerfase zitten
   const MAX_LEREND = 30;
   // de treden die een nieuwe zin in de dagmix doorloopt
   const LADDER = ["familie", "signaal", "tweestappen"];
-  const HERKENNEN = ["familie", "signaal", "herken"];
+  // les 2 (structuren): eerst herkennen (volgorde of kern), dan zelf bouwen
+  const ladderVan = (it) => !it.structuur ? LADDER : it.structuur === "BLUF" ? ["kern", "bouw"] : ["volgorde", "bouw"];
+  const eindvorm = (it) => (it.structuur ? "bouw" : "tweestappen");
+  const HERKENNEN = ["familie", "signaal", "herken", "volgorde", "kern"];
   const REDENEN = [
     "Twee antwoorden zijn goed",
     "Het juiste antwoord klopt niet",
@@ -87,6 +97,15 @@
     });
   }
 
+  // true als versie a hoger is dan versie b ("1.8.1" > "1.8")
+  function nieuwer(a, b) {
+    const x = String(a).split(".").map(Number), y = String(b).split(".").map(Number);
+    for (let i = 0; i < Math.max(x.length, y.length); i++) {
+      if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0);
+    }
+    return false;
+  }
+
   // ---------- inhoud ----------
   async function laadInhoud() {
     const get = async (p) => {
@@ -97,6 +116,8 @@
     const index = await get("index.json");
     const pat = await get("patronen.json");
     const patronen = new Map(pat.patronen.map((p) => [p.naam, p]));
+    const structuren = index.structuren ? (await get(index.structuren)).structuren : {};
+    const naslag = index.naslag ? await get(index.naslag) : null;
     const items = new Map();
     const sets = new Map();
     for (const les of index.lessen) {
@@ -114,7 +135,7 @@
         }
       }
     }
-    return { index, patronen, items, sets };
+    return { index, patronen, structuren, naslag, items, sets };
   }
 
   async function laadVoortgang() {
@@ -134,7 +155,16 @@
     if (scope.onderdeel) lijst = lijst.filter((i) => i.onderdeel === scope.onderdeel);
     return lijst.filter((i) => !S.flags.has(i.id));
   }
-  const geschikt = (it, vorm) => vorm !== "signaal" || Array.isArray(it.signaalIdx);
+  function geschikt(it, vorm) {
+    if (it.structuur) {
+      if (vorm === "bouw") return true;
+      if (vorm === "kern") return Array.isArray(it.begraven);
+      if (vorm === "volgorde") return !!it.afleider && !it.begraven;
+      return false;
+    }
+    if (vorm === "bouw" || vorm === "kern" || vorm === "volgorde") return false;
+    return vorm !== "signaal" || Array.isArray(it.signaalIdx);
+  }
 
   function dagmixTelling() {
     const rij = bouwDagmix(false);
@@ -166,11 +196,12 @@
   // De volgende trede voor een zin: familie → signaal → twee stappen.
   // Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   function volgendeTrede(it) {
-    for (let i = 0; i < LADDER.length; i++) {
-      const v = LADDER[i];
+    const ladder = ladderVan(it);
+    for (let i = 0; i < ladder.length; i++) {
+      const v = ladder[i];
       if (!geschikt(it, v)) continue;
       if (S.states.has(key(it.id, v))) continue;
-      const vorige = LADDER.slice(0, i).reverse().find((p) => geschikt(it, p));
+      const vorige = ladder.slice(0, i).reverse().find((p) => geschikt(it, p));
       if (!vorige) return v;
       const st = S.states.get(key(it.id, vorige));
       return st && st.bak >= 1 ? v : null;
@@ -198,13 +229,15 @@
       if (geschikt(it, v) && isDue(st)) due.push({ it, v, t: new Date(st.volgende).getTime() });
     }
     const nieuw = [];
-    const zonderFamilie = items.filter((it) => !S.states.has(key(it.id, "familie")));
+    const zonderFamilie = items.filter((it) => !it.structuur && !S.states.has(key(it.id, "familie")));
     const open = new Set(zonderFamilie.map((it) => it.set));
     const intro = [...S.content.sets.keys()].filter((pad) => open.has(pad)).slice(0, 2);
     for (const it of items) {
       const v = volgendeTrede(it);
       if (!v) continue;
       if (v === "familie" && !intro.includes(it.set)) continue;
+      // les 2: een nieuwe opgave komt pas in de dagmix als je haar in de les hebt geoefend
+      if (it.structuur && v === ladderVan(it)[0]) continue;
       nieuw.push({ it, v });
     }
 
@@ -218,8 +251,8 @@
     }).length;
     const MAX_NIEUW_FAMILIE = Math.max(0, MAX_LEREND - lerend);
     let familieNieuw = 0;
-    const prio = (v) => LADDER.length - LADDER.indexOf(v);
-    shuffle(nieuw).sort((a, b) => prio(a.v) - prio(b.v)).forEach((n) => {
+    const prio = (n) => ladderVan(n.it).length - ladderVan(n.it).indexOf(n.v);
+    shuffle(nieuw).sort((a, b) => prio(a) - prio(b)).forEach((n) => {
       if (n.v === "familie" && familieNieuw >= MAX_NIEUW_FAMILIE) return;
       const voor = rij.length;
       voegToe(n.it, n.v, "nieuw", DAGMIX_SEC);
@@ -269,12 +302,14 @@
     const { item, vorm } = s.rij[s.i];
     s.huidig = {
       item, vorm, fase: "kies", stap: 1,
-      getoond: !S.settings.bedenkEerst || vorm === "familie" || vorm === "signaal",
+      getoond: !S.settings.bedenkEerst || ["familie", "signaal", "volgorde", "kern"].includes(vorm),
       start: now(), keuze: null, uitkomst: {}, vlagOpen: false,
       gemarkeerd: new Set(), geenSignaal: false,
+      delen: vorm === "volgorde" ? volgordeDelen(item) : [], gelegd: [], kernKeuze: null,
       opties: vorm === "herken" ? herkenOpties(item)
         : vorm === "familie" ? familieOpties(item)
-        : vorm === "signaal" ? []
+        : vorm === "signaal" || vorm === "volgorde" || vorm === "kern" ? []
+        : vorm === "bouw" ? shuffle(item.stappen[0].opties)
         : shuffle(item.stap1.opties)
     };
     render();
@@ -294,7 +329,8 @@
   }
 
   function laatsteStap(h) {
-    if (h.vorm === "herken") return true;
+    if (h.vorm === "herken" || h.vorm === "volgorde" || h.vorm === "kern") return true;
+    if (h.vorm === "bouw") return h.stap === h.item.stappen.length;
     if ((h.vorm === "familie" || h.vorm === "signaal") && h.stap === 1) return h.item.patroon === "Geen patroon";
     return h.stap === 2;
   }
@@ -311,7 +347,7 @@
       zekerheid: zekerheid || null,
       eerste_keer: eersteKeer(h.item.id, h.vorm, h.stap),
       duur_ms: Math.round(now() - h.start),
-      patroon: h.item.patroon
+      patroon: h.item.patroon || h.item.structuur
     };
     S.attempts.unshift(Object.assign({ gemaakt_op: new Date().toISOString() }, poging));
     veilig(Store.addAttempt(poging));
@@ -371,7 +407,7 @@
     const h = S.sessie.huidig;
     const optie = h.opties.find((o) => o.tekst === h.keuze);
     const goed = optie.type === "juist";
-    const gekozen = h.vorm === "tweestappen" ? optie.type
+    const gekozen = h.vorm === "tweestappen" || h.vorm === "bouw" ? optie.type
       : h.vorm === "familie" && h.stap === 1 ? optie.code
       : optie.tekst;
     registreer(h, gekozen, goed, null);
@@ -411,11 +447,12 @@
     const h = S.sessie.huidig;
     if (laatsteStap(h)) { rondItemAf(false); return; }
     const opties = h.vorm === "tweestappen" ? shuffle(h.item.stap2.opties)
+      : h.vorm === "bouw" ? shuffle(h.item.stappen[h.stap].opties)
       : h.vorm === "signaal" ? herkenOpties(h.item)
       : patroonInFamilieOpties(h.item);
     Object.assign(h, {
-      stap: 2, fase: "kies", keuze: null, vlagOpen: false,
-      getoond: h.vorm === "tweestappen" ? !S.settings.bedenkEerst : true,
+      stap: h.stap + 1, fase: "kies", keuze: null, vlagOpen: false,
+      getoond: h.vorm === "tweestappen" || h.vorm === "bouw" ? !S.settings.bedenkEerst : true,
       start: now(), opties
     });
     render();
@@ -430,6 +467,49 @@
     rondItemAf(true);
   }
 
+  // ---------- les 2: structuren ----------
+  // De delen van het modelantwoord (de juiste optie per stap) plus één zin die er niet in hoort.
+  function volgordeDelen(item) {
+    const labels = S.content.structuren[item.structuur].delen;
+    const delen = item.stappen.map((st, i) => ({
+      id: "d" + i, pos: i, label: labels[i], tekst: st.opties.find((o) => o.type === "juist").tekst
+    }));
+    if (item.afleider) delen.push({ id: "af", pos: -1, label: "Hoort er niet bij", tekst: item.afleider.tekst, uitleg: item.afleider.uitleg });
+    return shuffle(delen);
+  }
+
+  function controleerVolgorde() {
+    const h = S.sessie.huidig;
+    const nodig = h.item.stappen.length;
+    if (h.gelegd.length !== nodig) return;
+    const delen = h.gelegd.map((id) => h.delen.find((d) => d.id === id));
+    const goed = delen.every((d, i) => d.pos === i);
+    const gekozen = delen.map((d) => (d.pos < 0 ? "afleider" : d.label)).join(" > ");
+    registreer(h, gekozen, goed, null, { afleiderGekozen: delen.some((d) => d.pos < 0) });
+  }
+
+  function kiesKern(i) {
+    const h = S.sessie.huidig;
+    h.kernKeuze = i;
+    registreer(h, String(i), i === h.item.kernIdx, null);
+  }
+
+  function modelAntwoord(item) {
+    return item.stappen.map((st) => st.opties.find((o) => o.type === "juist").tekst);
+  }
+
+  function structuurKaart(item) {
+    const st = S.content.structuren[item.structuur];
+    const delen = modelAntwoord(item).map((t, i) =>
+      `<p><span class="klein">${esc(st.delen[i])}</span><br>${esc(t)}</p>`).join("");
+    return `<div class="patroon">
+      <p class="pnaam">${esc(st.volledig)}</p>
+      <p class="klein">${esc(st.wanneer)}</p>
+      ${delen}
+      <p class="klein">Let op: ${esc(st.letop)}</p>
+    </div>`;
+  }
+
   // ---------- weergave ----------
   function render(houdScroll) {
     if (!houdScroll) window.scrollTo(0, 0);
@@ -442,6 +522,7 @@
     else if (v === "einde") app.innerHTML = viewEinde();
     else if (v === "analyse") app.innerHTML = viewAnalyse();
     else if (v === "instellingen") app.innerHTML = viewInstellingen();
+    else if (v === "naslag") app.innerHTML = viewNaslag();
   }
 
   function demoBalk() {
@@ -467,7 +548,7 @@
   function percentage(lijst) {
     if (!lijst.length) return 0;
     const b = lijst.filter((it) => {
-      const st = S.states.get(key(it.id, "tweestappen"));
+      const st = S.states.get(key(it.id, eindvorm(it)));
       return st && st.bak >= BEHEERST_BAK;
     }).length;
     return Math.round((b / lijst.length) * 100);
@@ -486,6 +567,7 @@
     <header class="kop">
       <h1>${groet}</h1>
       <div class="kopknoppen">
+        ${S.content.naslag ? `<button class="icoon" data-act="naslag" aria-label="Naslag">${svgBoek}</button>` : ""}
         <button class="icoon" data-act="analyse" aria-label="Analyse">${svgBalk}</button>
         <button class="icoon" data-act="instellingen" aria-label="Instellingen">${svgTand}</button>
       </div>
@@ -499,6 +581,8 @@
     </section>
     <h3 class="label">Lessen</h3>
     <div class="lijst">${lessen}</div>
+    ${S.content.naslag ? `<h3 class="label">Naslag</h3><div class="lijst"><button class="rij" data-act="naslag">
+      <span>Spiekbrief: begrippen en afkortingen</span><span class="meta">per thema ›</span></button></div>` : ""}
     ${installPrompt && !geinstalleerd() ? `<div class="kaart installeer"><p>Zet de app op je telefoon, dan open je hem met één tik.</p><button data-act="installeer">Installeren</button></div>` : ""}`;
   }
 
@@ -508,7 +592,7 @@
     const blokken = les.onderdelen.map((ond) => {
       const alle = ond.setData.flatMap((set) => set.items).filter((i) => !S.flags.has(i.id));
       const mix = `<div class="kaart dagmix">
-          <div class="rijkop"><h3>Alle patronen door elkaar</h3><span class="meta">${alle.length} opgaven · ${percentage(alle)}% beheerst</span></div>
+          <div class="rijkop"><h3>${esc(ond.mixTitel || "Alle patronen door elkaar")}</h3><span class="meta">${alle.length} opgaven · ${percentage(alle)}% beheerst</span></div>
           <div class="lijst">${vormKnoppen("oefenOnderdeel", `data-ond="${esc(ond.id)}"`, alle)}</div></div>`;
       const perFamilie = new Map();
       for (const set of ond.setData) {
@@ -516,7 +600,7 @@
         if (!perFamilie.has(f)) perFamilie.set(f, []);
         perFamilie.get(f).push(set);
       }
-      const families = [...perFamilie.keys()].sort().map((f) => {
+      const families = ond.setData.length < 2 ? "" : [...perFamilie.keys()].sort().map((f) => {
         const sets = perFamilie.get(f).sort((a, b) => a.titel.localeCompare(b.titel, "nl")).map((set) => {
           const items = set.items.filter((i) => !S.flags.has(i.id));
           const open = S.openSet === set.pad;
@@ -525,7 +609,7 @@
             <button class="rij kaal" data-act="toggleSet" data-set="${esc(set.pad)}">
               <span>${esc(set.titel)}</span><span class="meta">${items.length} · ${percentage(items)}% ${open ? "▾" : "▸"}</span></button>${vormen}</div>`;
         }).join("");
-        return `<h3 class="label">${f ? esc(fam.get(f) || f) : "Overig"}</h3>${sets}`;
+        return `<h3 class="label">${f ? esc(fam.get(f) || f) : "Per structuur"}</h3>${sets}`;
       }).join("");
       return `<h3 class="label">${esc(ond.titel)}</h3>${mix}${families}`;
     }).join("");
@@ -534,7 +618,7 @@
   }
 
   function vormKnoppen(act, attr, items) {
-    return Object.entries(VORMEN).map(([v, naam]) => {
+    return Object.entries(VORMEN).filter(([v]) => items.some((it) => geschikt(it, v))).map(([v, naam]) => {
       const lijst = items.filter((it) => geschikt(it, v));
       const due = lijst.filter((it) => isDue(S.states.get(key(it.id, v)))).length;
       const gezien = lijst.filter((it) => S.states.has(key(it.id, v))).length;
@@ -593,6 +677,7 @@
   }
 
   function viewSessie() {
+    if (S.sessie.huidig.item.structuur) return viewSessieL2();
     const s = S.sessie, h = s.huidig, it = h.item;
     const voortgang = Math.round((s.i / s.rij.length) * 100);
     const v = h.vorm;
@@ -672,6 +757,87 @@
       ${context}${midden}${onder}`;
   }
 
+  function viewSessieL2() {
+    const s = S.sessie, h = s.huidig, it = h.item, v = h.vorm;
+    const st = S.content.structuren[it.structuur];
+    const voortgang = Math.round((s.i / s.rij.length) * 100);
+    const fb = h.fase === "feedback";
+    const n = it.stappen.length;
+
+    let opdracht;
+    if (v === "volgorde") opdracht = `${esc(st.volledig)} · Tik de ${n} delen aan in de goede volgorde. Eén zin hoort er niet bij.`;
+    else if (v === "kern") opdracht = "BLUF · Dit antwoord begraaft de kern. Tik de zin aan die vooraan hoort.";
+    else opdracht = `${esc(st.naam)} · Stap ${h.stap} van ${n} · ${esc(st.stappen[h.stap - 1])}`;
+
+    // de situatie en de vraag van de ander, en wat je in eerdere stappen al zei
+    const eerder = v === "bouw" ? modelAntwoord(it).slice(0, h.stap - 1) : [];
+    let context = `<p class="situatie">${esc(it.situatie)}</p>
+      <div class="gesprek"><p class="ander">“${esc(it.zin)}”</p>
+      ${eerder.length ? `<p class="jij">${eerder.map(esc).join(" ")}</p>` : ""}</div>`;
+
+    let midden = "";
+    if (v === "kern") {
+      const zinnen = it.begraven.map((z, i) => {
+        if (fb) {
+          const cls = i === it.kernIdx ? (h.kernKeuze === i ? "raak" : "gemist") : h.kernKeuze === i ? "naast" : "";
+          return `<span class="kzin ${cls}">${esc(z)}</span>`;
+        }
+        return `<button class="kzin" data-act="kernZin" data-i="${i}">${esc(z)}</button>`;
+      }).join(" ");
+      midden = `<p class="klein label">Je eerste versie van het antwoord</p><blockquote class="zin begraven">${zinnen}</blockquote>`;
+    } else if (v === "volgorde") {
+      const gelegd = h.gelegd.map((id) => h.delen.find((d) => d.id === id));
+      if (!fb) {
+        const plekken = gelegd.map((d, i) =>
+          `<button class="deel gelegd" data-act="haalTerug" data-id="${esc(d.id)}"><span class="klein">${i + 1}</span> ${esc(d.tekst)}</button>`).join("");
+        const leeg = Array.from({ length: n - gelegd.length }, (_, i) =>
+          `<div class="deel leeg"><span class="klein">${gelegd.length + i + 1}</span></div>`).join("");
+        const over = h.delen.filter((d) => !h.gelegd.includes(d.id)).map((d) =>
+          `<button class="deel" data-act="deel" data-id="${esc(d.id)}" ${gelegd.length >= n ? "disabled" : ""}>${esc(d.tekst)}</button>`).join("");
+        midden = `<div class="volgorde">${plekken}${leeg}</div>
+          <p class="klein label">Tik aan om te leggen; tik een gelegd deel aan om het terug te halen.</p>
+          <div class="opties">${over}</div>
+          <button class="primair vast" data-act="controleerVolgorde" ${gelegd.length === n ? "" : "disabled"}>Controleer</button>`;
+      } else {
+        const af = h.delen.find((d) => d.pos < 0);
+        const jouw = gelegd.map((d, i) =>
+          `<div class="optie ${d.pos === i ? "goed" : "fout"}"><span>${d.pos === i ? "✓" : "✗"} ${esc(d.tekst)}</span></div>`).join("");
+        // de juiste volgorde staat in de structuurkaart hieronder
+        midden = `<p class="klein label">Jouw volgorde</p><div class="opties">${jouw}</div>
+          ${af ? `<p class="klein label">Hoort er niet bij</p><div class="opties"><div class="optie neutraal"><span>${esc(af.tekst)}</span><span class="uitleg">${esc(af.uitleg)}</span></div></div>` : ""}`;
+      }
+    } else if (h.fase === "kies" && !h.getoond) {
+      midden = `<button class="bedenk" data-act="toon">Bedenk eerst zelf wat je zegt bij ‘${esc(st.delen[h.stap - 1])}’.<br><span class="klein">Tik om de opties te tonen</span></button>`;
+    } else {
+      midden = `<div class="opties">${h.opties.map((o) => optieKnop(o, h)).join("")}</div>`;
+    }
+
+    let onder = "";
+    if (fb) {
+      const u = h.uitkomst["stap" + h.stap];
+      const laatste = laatsteStap(h);
+      let oordeel;
+      if (v === "volgorde") oordeel = u.goed ? "Goed gelegd." : u.afleiderGekozen ? "Er zit een zin tussen die niet in deze structuur hoort." : "De volgorde klopt nog niet.";
+      else if (v === "kern") oordeel = u.goed ? "Goed: dat is de kern. Die zet je vooraan, met de voorwaarde erin." : "De kern zat in een andere zin: het antwoord op de vraag, met de voorwaarde erin.";
+      else oordeel = u.goed ? "Goed." : "Niet de beste keuze.";
+      const knopTekst = !laatste ? `Verder naar stap ${h.stap + 1}` : (s.i + 1 >= s.rij.length ? "Afronden" : "Volgende");
+      const kaart = laatste ? structuurKaart(it) : "";
+      onder = `<p class="oordeel ${u.goed ? "ok" : "nok"}">${oordeel}</p>
+        ${kaart}
+        ${h.vlagOpen ? vlagPaneel() : ""}
+        <button class="primair vast" data-act="volgende">${knopTekst}</button>
+        ${h.vlagOpen ? "" : `<button class="link" data-act="vlagOpen">Opgave onbruikbaar</button>`}`;
+    }
+
+    return `<header class="kop sessiekop">
+        <button class="terug" data-act="stopSessie">‹ Stoppen</button>
+        <span class="meta">${esc(VORM_KORT[v])} · ${s.i + 1}/${s.rij.length}</span>
+      </header>
+      <div class="balk"><span style="width:${voortgang}%"></span></div>
+      <p class="opdracht">${opdracht}</p>
+      ${context}${midden}${onder}`;
+  }
+
   function viewEinde() {
     const r = S.sessie.resultaten;
     const goed = r.filter((x) => x.goed).length;
@@ -688,7 +854,7 @@
   function viewAnalyse() {
     const items = [...S.content.items.values()];
     const beheerst = items.filter((it) => {
-      const st = S.states.get(key(it.id, "tweestappen"));
+      const st = S.states.get(key(it.id, eindvorm(it)));
       return st && st.bak >= BEHEERST_BAK;
     }).length;
     const stap1 = S.attempts.filter((a) => a.stap === 1).slice(0, 50);
@@ -707,7 +873,8 @@
       const pct = Math.round((p.goed / p.n) * 100);
       const recentGoed = p.recent.filter(Boolean).length;
       const status = p.recent.length >= 5 && recentGoed >= 4 ? `<span class="tag ok">beheerst</span>` : "";
-      return `<div class="prij"><div class="rijkop"><span>${esc(naam)} ${status}</span><span class="meta">${p.goed}/${p.n}</span></div>
+      const toon = (S.content.structuren[naam] || {}).naam || naam;
+      return `<div class="prij"><div class="rijkop"><span>${esc(toon)} ${status}</span><span class="meta">${p.goed}/${p.n}</span></div>
         <div class="balk klein"><span style="width:${pct}%"></span></div></div>`;
     }).join("") || `<p class="meta">Nog geen gegevens.</p>`;
 
@@ -747,7 +914,7 @@
     }
 
     // keuzes bij twee stappen
-    const fout = S.attempts.filter((a) => a.oefenvorm === "tweestappen" && !a.goed);
+    const fout = S.attempts.filter((a) => (a.oefenvorm === "tweestappen" || a.oefenvorm === "bouw") && !a.goed);
     const bijna = fout.filter((a) => a.gekozen.startsWith("bijna")).length;
     const mis = fout.filter((a) => a.gekozen === "misgreep").length;
 
@@ -778,11 +945,47 @@
       <div class="rij statisch"><span>Raak</span><span class="meta">${sigTel.goed}×</span></div>
       <div class="rij statisch"><span>Deels (te veel woorden)</span><span class="meta">${sigTel.deels}×</span></div>
       <div class="rij statisch"><span>Mis</span><span class="meta">${sigTel.mis}×</span></div>
-      <h3 class="label">Twee stappen: soort fout</h3>
+      <h3 class="label">Twee stappen en bouwen: soort fout</h3>
       <div class="rij statisch"><span>Bijna goed gekozen</span><span class="meta">${bijna}×</span></div>
       <div class="rij statisch"><span>Misgreep gekozen</span><span class="meta">${mis}×</span></div>
       <h3 class="label">Onbruikbare opgaven</h3>
       ${vlaggen ? `<button data-act="kopieerVlaggen">Kopieer lijst</button>${vlaggen}` : `<p class="meta">Geen opgaven gemarkeerd.</p>`}`;
+  }
+
+  // ---------- naslag (spiekbrief per thema) ----------
+  function naslagKaart(k, open) {
+    const meta = [k.bron, k.les ? "les " + k.les : ""].filter(Boolean).join(" · ");
+    return `<details class="nkaart" ${open ? "open" : ""}><summary>${esc(k.term)}</summary>
+      <div class="nbody"><p>${esc(k.kern)}</p>
+      ${k.punten ? `<ul>${k.punten.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      ${k.zin ? `<p class="nzin">${esc(k.zin)}</p>` : ""}
+      ${meta ? `<p class="klein">${esc(meta)}</p>` : ""}</div></details>`;
+  }
+
+  function naslagLijst() {
+    const q = (S.naslagZoek || "").trim().toLowerCase();
+    const themas = S.content.naslag.themas;
+    if (q) {
+      const hits = [];
+      for (const t of themas) for (const k of t.kaarten) {
+        const tekst = [k.term, k.kern, (k.punten || []).join(" "), k.zin || ""].join(" ").toLowerCase();
+        if (tekst.includes(q)) hits.push({ t, k });
+      }
+      if (!hits.length) return `<p class="meta">Niets gevonden voor ‘${esc(S.naslagZoek)}’.</p>`;
+      return hits.map(({ t, k }) => `<p class="klein ntag">${esc(t.titel)}</p>${naslagKaart(k, hits.length <= 3)}`).join("");
+    }
+    return themas.map((t) => `<details class="nthema" ${S.naslagOpen === t.id ? "open" : ""} data-thema="${esc(t.id)}">
+        <summary><span>${esc(t.titel)}</span><span class="meta">${t.kaarten.length}</span></summary>
+        <p class="meta">${esc(t.intro)}</p>
+        ${t.kaarten.map((k) => naslagKaart(k, false)).join("")}
+      </details>`).join("");
+  }
+
+  function viewNaslag() {
+    return `<header class="kop"><button class="terug" data-act="home">‹ Start</button></header>
+      <h1>Naslag</h1>
+      <input type="search" id="naslagZoek" placeholder="Zoek, bijv. VVV of rookgordijn" value="${esc(S.naslagZoek || "")}" autocomplete="off">
+      <div id="naslagLijst" class="naslag">${naslagLijst()}</div>`;
   }
 
   function viewInstellingen() {
@@ -797,9 +1000,10 @@
           : `<p class="meta">Installeren: open het menu van Chrome (⋮) en kies <em>App installeren</em> of <em>Toevoegen aan startscherm</em>.</p>`}
       <p class="meta">Ingelogd als ${esc(S.user.email || "")}</p>
       <button data-act="uitloggen">Uitloggen</button>
-      <p class="meta versie">Versie 1.6</p>`;
+      <p class="meta versie">Versie ${APP_VERSIE}</p>`;
   }
 
+  const svgBoek = `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2zm0 0A2 2 0 0 0 6 22h14v-4"/></svg>`;
   const svgBalk = `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`;
   const svgTand = `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>`;
 
@@ -813,6 +1017,7 @@
       case "home": S.view = "home"; S.sessie = null; render(); break;
       case "les": S.lesId = el.dataset.les; S.view = "les"; render(); break;
       case "analyse": S.view = "analyse"; render(); break;
+      case "naslag": S.view = "naslag"; render(); break;
       case "instellingen": S.view = "instellingen"; render(); break;
       case "dagmix":
         S.view = "sessie";
@@ -847,6 +1052,14 @@
         h.geenSignaal = !h.geenSignaal; if (h.geenSignaal) h.gemarkeerd.clear(); render(true); break;
       case "controleer": if (h.fase === "kies") controleerSignaal(); break;
       case "familie": if (h.fase === "kies") kiesFamilie(el.dataset.code); break;
+      case "deel":
+        if (h.fase === "kies" && h.gelegd.length < h.item.stappen.length) { h.gelegd.push(el.dataset.id); render(true); }
+        break;
+      case "haalTerug":
+        if (h.fase === "kies") { h.gelegd = h.gelegd.filter((id) => id !== el.dataset.id); render(true); }
+        break;
+      case "controleerVolgorde": if (h.fase === "kies") controleerVolgorde(); break;
+      case "kernZin": if (h.fase === "kies") kiesKern(Number(el.dataset.i)); break;
       case "volgende": volgende(); break;
       case "stopSessie":
         S.view = S.sessie.terug === "les" ? "les" : "home"; S.sessie = null; render(); break;
@@ -886,6 +1099,11 @@
     }
   });
 
+  app.addEventListener("toggle", (e) => {
+    const d = e.target;
+    if (d.classList && d.classList.contains("nthema") && d.open) S.naslagOpen = d.dataset.thema;
+  }, true);
+
   app.addEventListener("change", (e) => {
     if (e.target.id === "bedenkEerst") { S.settings.bedenkEerst = e.target.checked; saveSettings(); }
   });
@@ -908,6 +1126,11 @@
   });
 
   app.addEventListener("input", (e) => {
+    if (e.target.id === "naslagZoek") {
+      S.naslagZoek = e.target.value;
+      app.querySelector("#naslagLijst").innerHTML = naslagLijst();
+      return;
+    }
     if (e.target.id === "email" || e.target.id === "wachtwoord") {
       const f = app.querySelector("#loginFout"); if (f) f.textContent = "";
     }
@@ -968,6 +1191,13 @@
     render();
     try {
       S.content = await laadInhoud();
+      if (S.content.index.minApp && nieuwer(S.content.index.minApp, APP_VERSIE)) {
+        app.innerHTML = `<section class="einde"><h1>Nieuwe versie beschikbaar</h1>
+          <p class="meta">De oefeningen zijn bijgewerkt, maar deze app is nog versie ${esc(APP_VERSIE)}. Laad de nieuwe versie.</p>
+          <button class="primair" onclick="location.reload()">Opnieuw laden</button>
+          <p class="meta">Helpt dat niet? Sluit de app helemaal af (ook uit de lijst met recente apps) en open hem opnieuw.</p></section>`;
+        return;
+      }
     } catch (err) {
       console.error(err);
       app.innerHTML = `<section class="einde"><h1>Inhoud laden lukte niet</h1><p class="meta">${esc(err.message)}</p></section>`;
@@ -979,5 +1209,5 @@
   })();
 
   // voor tests
-  window.__oefenapp = { S, plan, bouwRij, bouwDagmix, herkenOpties, volgendeTrede };
+  window.__oefenapp = { S, plan, bouwRij, bouwDagmix, herkenOpties, volgendeTrede, geschikt };
 })();
