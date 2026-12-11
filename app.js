@@ -1,7 +1,7 @@
-// Invloedrijk Communiceren App, versie 1.8.1
+// Invloedrijk Communiceren App, versie 1.8.2
 (function () {
   "use strict";
-  const APP_VERSIE = "1.8.1";
+  const APP_VERSIE = "1.8.2";
 
   const app = document.getElementById("app");
   const toastEl = document.getElementById("toast");
@@ -959,6 +959,7 @@
       <div class="nbody"><p>${esc(k.kern)}</p>
       ${k.punten ? `<ul>${k.punten.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
       ${k.zin ? `<p class="nzin">${esc(k.zin)}</p>` : ""}
+      ${k.voorbeeld ? `<div class="nvb"><p class="klein">${esc(k.voorbeeld.label)}</p><p>${esc(k.voorbeeld.tekst)}</p></div>` : ""}
       ${meta ? `<p class="klein">${esc(meta)}</p>` : ""}</div></details>`;
   }
 
@@ -968,7 +969,7 @@
     if (q) {
       const hits = [];
       for (const t of themas) for (const k of t.kaarten) {
-        const tekst = [k.term, k.kern, (k.punten || []).join(" "), k.zin || ""].join(" ").toLowerCase();
+        const tekst = [k.term, k.kern, (k.punten || []).join(" "), k.zin || "", k.voorbeeld ? k.voorbeeld.tekst : ""].join(" ").toLowerCase();
         if (tekst.includes(q)) hits.push({ t, k });
       }
       if (!hits.length) return `<p class="meta">Niets gevonden voor ‘${esc(S.naslagZoek)}’.</p>`;

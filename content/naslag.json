@@ -1,5 +1,5 @@
 {
- "versie": "1.0",
+ "versie": "1.1",
  "titel": "Naslag",
  "themas": [
   {
@@ -15,7 +15,11 @@
       "Wie eerst begrijpt waarom de ander iets vindt, hoeft dat standpunt niet aan te vallen."
      ],
      "bron": "Carnegie",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Een boze klant van de telefoonmaatschappij weigerde jarenlang zijn rekeningen. Een medewerker liet hem vier keer uitrazen en toonde begrip. De man betaalde alles en trok zijn klachten in: hij zocht eigenlijk erkenning, geen gelijk.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Oprechte belangstelling",
@@ -24,14 +28,22 @@
       "Toets: zou ik net zo luisteren als de ander precies wist wat ik deed en waarom?"
      ],
      "bron": "Carnegie",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Een oliehandelaar kreeg jarenlang niets verkocht aan een winkelketen. Toen hij de directeur om hulp vroeg bij een debat, praatte die twee uur met hem en bestelde later uit zichzelf. Eén gesprek over de wereld van de ander deed meer dan tien jaar praten over zijn product.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Waardering, geen vleierij",
      "kern": "Vleierij is algemeen en berekend; waardering is concreet. Benoem de handeling, de kwaliteit en het effect.",
      "zin": "“Dat je de lesweken al per blok had gegroepeerd, scheelde me een dag uitzoekwerk.”",
      "bron": "Carnegie",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Rockefeller feliciteerde een partner die een miljoen had verloren met het deel dat hij had weten te redden. Een leidinggevende prees een slecht functionerende conciërge telkens openlijk als hij iets extra goed deed; zijn werk verbeterde stap voor stap.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Je eerste reactie is een oordeel",
@@ -41,7 +53,11 @@
      ],
      "zin": "“Als ik in jouw plaats zat, zou ik hetzelfde willen weten.”",
      "bron": "Carnegie",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Toen iemand Carnegie zei dat hij te veel voor zijn gordijnen had betaald, verdedigde hij de aankoop. Tegenover iemand die ze bewonderde, gaf hij uit zichzelf toe dat ze te duur waren geweest.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Geen ruzie winnen",
@@ -51,25 +67,41 @@
      ],
      "zin": "“Naar ik het nu zie… In dit geval lijkt het anders te liggen.”",
      "bron": "Carnegie",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Vrachtwagenverkoper O'Haire won vroeger elke discussie en verkocht weinig. Toen hij op kritiek antwoordde met ‘dat is een goede wagen’ over het concurrerende merk, had de klant niets meer te verdedigen en kwam er ruimte voor zijn eigen voordelen.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Ongelijk snel toegeven",
      "kern": "Geef je ongelijk snel en nadrukkelijk toe, voordat de ander het doet. Dan neem je hem de rol van aanklager af.",
      "bron": "Carnegie",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Carnegie liep met zijn hond zonder lijn een agent tegen het lijf die hem al eens had gewaarschuwd. Hij gaf meteen alles toe. De agent begon het zelf te relativeren en liet hem gaan.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "De ander het idee laten hebben",
      "kern": "Een voorstel dat begint bij de eigen nummer één van de ander, is ook een beetje van hem.",
      "bron": "Carnegie",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Een verkoper van stofontwerpen klopte drie jaar vergeefs aan bij een ontwerper. Toen hij onaf werk meenam en vroeg hoe hij het moest afmaken, kocht de ontwerper alles: het waren nu ook zijn ontwerpen.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Zifter, geen alchemist",
      "kern": "Je zoekt uit of jouw voorstel past. Je probeert niet van iets wat niet past toch goud te maken. Past het niet, dan zeg je dat eerlijk.",
      "bron": "Belfort",
-     "les": "1, 3"
+     "les": "1, 3",
+     "voorbeeld": {
+      "tekst": "‘Verkoop me deze pen.’ De beginner prijst meteen de pen aan. De vakman vraagt eerst waarvoor en hoe lang iemand al een pen zoekt, en stopt als de ander er geen nodig heeft.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     }
    ]
   },
@@ -87,13 +119,21 @@
       "Organisatie: komt wat we afspreken ook echt in het rooster, en wordt het bijgehouden?"
      ],
      "bron": "Belfort",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Belfort vergelijkt een besluit met een kluis met een cijferslot: alle cijfers moeten kloppen. Een sterk merk tilt ook het vertrouwen in de verkoper op; een onbekende organisatie roept scepsis op die je eerst moet overwinnen.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "Zekerheidsschaal",
      "kern": "Zekerheid staat op een schaal van 1 tot 10. Niemand begint op nul: eerdere ervaringen zetten iemand al ergens op de schaal.",
      "bron": "Belfort",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Onder een 5 is de kans op een besluit klein. De meeste serieus geïnteresseerden zitten na een eerste presentatie op 5 tot 7, en daar begint het eigenlijke werk.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "Rationele en emotionele zekerheid",
@@ -103,7 +143,11 @@
       "Emotioneel tekort: “het klinkt logisch, maar…”, “ik wil er nog even over nadenken.”"
      ],
      "bron": "Belfort",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Een HR-adviseur vindt het voorstel inhoudelijk goed en het budget is er (rationeel in orde), maar wil ‘er nog even over nadenken’. Het blijkt te gaan om een eerdere trainer die niet aansloot: het gevoel ontbreekt.",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "De tweede Tien: rapport",
@@ -112,13 +156,21 @@
       "Rapport is geen bezit: het verandert met elke uitspraak."
      ],
      "bron": "Belfort",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Bill Clinton gaf mensen het gevoel dat hij hun pijn voelde. Kletspraat over het weer of een gedeelde hobby bouwt volgens Belfort weinig op; vertrouwen ontstaat aan de manier waarop je vraagt en luistert.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "Rookgordijn",
      "kern": "Het bezwaar dat iemand noemt, is zelden de echte twijfel. “Ik moet erover nadenken” zegt hij liever dan “ik weet niet of ik jou vertrouw.”",
      "bron": "Belfort",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Toen Belfort met zijn verkopers alle bezwaren op een whiteboard zette, waren het er geen duizenden maar zo'n veertien. De helft was een variant van ‘het komt nu niet uit’ of ‘ik wil het eerst met iemand bespreken’.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "De rechte lijn",
@@ -129,32 +181,52 @@
       "Buiten de grens: de regie is weg."
      ],
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Zijwegen noemt Belfort spottend ‘Pluto’ en ‘Uranus’. Laat de ander er even heen, maar breng het gesprek terug voordat het de grens over gaat.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "Twee helften",
      "kern": "Eerste helft: regie, informatie, rapport. Tweede helft: presentatie, bezwaren, looping. Wie de eerste helft goed doet, hoeft in de tweede minder te overtuigen.",
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Volgens Belfort kan ‘een aap’ de eerste helft leren met een goed script; het vakmanschap zit in de tweede helft, bij bezwaren en drempels.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "Regie",
      "kern": "Regie zit niet in wie het meest praat, maar in wie de volgende vraag kiest.",
      "bron": "Belfort",
-     "les": "1, 3"
+     "les": "1, 3",
+     "voorbeeld": {
+      "tekst": "Een verkoper van elektromotoren hoorde dat zijn motoren te heet werden. Met een paar vragen over de norm en de temperatuur in de machinekamer liet hij de klant zelf uitrekenen dat ze normaal werkten. De klant praatte, de verkoper stuurde.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Kruit droog houden",
      "kern": "Neem pijn niet te vroeg weg. Wie direct geruststelt, haalt de urgentie weg en belooft een oplossing voordat hij het probleem kent.",
      "bron": "Belfort",
-     "les": "1, 3"
+     "les": "1, 3",
+     "voorbeeld": {
+      "tekst": "Docent: ‘De herkansingen vallen altijd in de nakijkweek.’ Te vroeg opgelost: ‘O, dat schuif ik.’ Kruit droog: ‘Altijd? Wat betekent dat voor jullie in die week?’",
+      "label": "Voorbeeld uit les 3"
+     }
     },
     {
      "term": "Overstapzin",
      "kern": "Het einde van de eerste helft. Werkt alleen als het waar is.",
      "zin": "“Op basis van alles wat je me net vertelde, past dit precies bij je.”",
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Belfort heeft deze zin in 25 jaar niet veranderd. Hij werkt alleen als je hem echt kunt menen na wat je gehoord hebt.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     }
    ]
   },
@@ -168,7 +240,11 @@
      "kern": "Inhoud: wat er feitelijk gebeurt. Betekenis: hoe de ander het ziet. Belang: wat hij wil bereiken of beschermen.",
      "zin": "“Wat speelt er?” — “Wat betekent dat voor jou?” — “Wat moet er in elk geval overeind blijven?”",
      "bron": "eigen model",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "‘Die les op donderdag moet eruit.’ Inhoud: overlap met afstudeerbegeleiding. Betekenis: ‘ik moet kiezen welke groep ik laat zitten.’ Belang: beide groepen studenten krijgen wat ze nodig hebben.",
+      "label": "Voorbeeld uit les 1"
+     }
     },
     {
      "term": "Verzoek of belang",
@@ -177,25 +253,41 @@
       "Een beperking begrenst de mogelijke oplossingen (“twee studenten kunnen alleen op donderdag”)."
      ],
      "bron": "eigen model",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "De docent vraagt de les naar dinsdag te verplaatsen (verzoek). Na doorvragen blijkt: ‘het hoeft niet per se dinsdag, als het maar in dezelfde week valt’ (belang).",
+      "label": "Voorbeeld uit les 1"
+     }
     },
     {
      "term": "Zichtbaar luisteren",
      "kern": "Stil zitten, aankijken, meedenken terwijl de ander praat (Eliot). Laat merken dat het antwoord aankomt: knikken, meeleven, subtiel afstemmen op tempo en woordkeus.",
      "bron": "Carnegie, Belfort",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Charles Eliot zat stil, keek de spreker aan en dacht na over wat er gezegd werd terwijl het gezegd werd. Carnegie zweeg zelf een hele avond bij een botanicus en werd daarna geprezen als boeiend gesprekspartner.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Drie soorten ruis",
      "kern": "Externe ruis (drukke omgeving), lichamelijke ruis (moe, gespannen) en psychologische ruis (al bezig met je antwoord of oordeel).",
      "bron": "Abrahams",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Een adviseur merkte in een vergadering dat bewindslieden ondanks positieve woorden twijfelden over een verkoop. Hij liet zijn voorbereide advies los en benoemde dat ongemak. Wie al zijn antwoord repeteert, had het gemist.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Gas terugnemen",
      "kern": "Vertraag bewust: laat een stilte bestaan, laat de ander zijn gedachte afmaken, en vraag pas daarna verder.",
      "bron": "Abrahams",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Een producent vroeg waarom een tv-concept géén sciencefiction was. Door door te vragen hoorde de pitcher dat zijn baas net drie sciencefictionflops achter de rug had: precies de informatie die hij nodig had.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Toon van je vraag",
@@ -205,7 +297,11 @@
       "Vragen naar een probleem: ‘ik voel je pijn’."
      ],
      "bron": "Belfort",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Een pijnvraag op harde toon klinkt als ‘geef antwoord!’. Dezelfde vraag op de toon van ‘ik vind het belangrijk’ nodigt uit om te vertellen.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "Advies of klankbord?",
@@ -216,13 +312,21 @@
      ],
      "zin": "“Wil je dat ik meedenk, of wil je het eerst even kwijt?”",
      "bron": "Carnegie",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Lincoln liet midden in de burgeroorlog een oude vriend overkomen, besprak urenlang alle argumenten en stuurde hem naar huis zonder om zijn mening te vragen. Het praten zelf had hem geholpen.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Begrijpen zonder over te nemen",
      "kern": "Je kunt weergeven hoe de ander het ziet zonder zijn verklaring als feit over te nemen. Vul ook geen betekenis voor hem in.",
      "zin": "“Je denkt dat het systeem de dubbele invoer veroorzaakt. Ik wil nagaan op welk moment die ontstaat.”",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "‘Je vindt deze registratie dus onzin’ voegt een oordeel toe. ‘Je moet dezelfde gegevens op meerdere plekken invoeren’ blijft bij wat er gezegd is.",
+      "label": "Voorbeeld uit les 1"
+     }
     }
    ]
   },
@@ -241,26 +345,42 @@
       "Oplossing: wat er anders moet, in de woorden van de ander."
      ],
      "bron": "eigen model",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Een manager vraagt een communicatietraining. Situatie: de avonddienst belt een klant opnieuw. Oorzaak: niets vastgelegd. Gevolg: dubbel werk, ergernis bij de klant. Oplossing: een vaste overdrachtsafspraak, geen tweedaagse training.",
+      "label": "Voorbeeld uit les 3"
+     }
     },
     {
      "term": "Begin bij een concreet voorval",
      "kern": "“Wat ging er afgelopen dinsdag mis?” levert een beschrijving op. “Waarom gaat het altijd fout?” klinkt als een beschuldiging.",
      "zin": "“Kun je de laatste keer beschrijven?”",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "‘Kun je de laatste keer beschrijven dat er iets bleef liggen?’ leverde het verhaal van de dubbel gebelde klant op, en daarmee de echte oorzaak.",
+      "label": "Voorbeeld uit les 3"
+     }
     },
     {
      "term": "De vorm van je vraag",
      "kern": "Open verkent, gesloten controleert. Eén vraag tegelijk. Stop het antwoord niet in de vraag.",
      "zin": "Niet: “Zou een training niet helpen?” Wel: “Wat hebben je mensen nodig om dit zelf te kunnen?”",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "‘Wil je dat ik meedenk over een oplossing, of wil je het eerst even kwijt?’ is één gesloten vraag die precies het juiste onderscheid maakt. ‘Hoe gaat het, wat speelt er en wat wil je?’ zijn er drie tegelijk.",
+      "label": "Voorbeeld uit les 1"
+     }
     },
     {
      "term": "Signalen dat er iets ontbreekt",
      "kern": "Vaag woord, generalisatie (altijd, iedereen), weglating, vergelijking zonder maat, aangenomen oorzaak, gedachtelezen, onbenoemde partij, verdwenen voorwaarde.",
      "zin": "“Wanneer ging het wel goed?” — “Waaraan merk je dat?” — “Wie beslist?”",
      "bron": "metamodel",
-     "les": "1, 3"
+     "les": "1, 3",
+     "voorbeeld": {
+      "tekst": "‘Ze willen gewoon niet’ is gedachtelezen: vraag waaraan de ander dat merkt. ‘Ik wil wel helpen’ mist de voorwaarde: vraag wat er dan geregeld moet zijn.",
+      "label": "Voorbeeld uit les 1"
+     }
     },
     {
      "term": "Belangmodelvragen",
@@ -270,12 +390,20 @@
       "Oefen ze in de app onder Les 1."
      ],
      "bron": "eigen model",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "‘Kan ik niet gewoon een vrije woensdag krijgen?’ is een verzoek. Belangmodelvraag: ‘Wat zou dat je opleveren?’ Door naar belang: ‘En als dat geregeld is, wat is er dan anders?’",
+      "label": "Voorbeeld uit les 1"
+     }
     },
     {
      "term": "Sorteren in vier vakken",
      "kern": "Sorteer bij het samenvatten wat je hoorde in situatie, oorzaak, gevolg en oplossing. Dan zie je welk vak leeg of vaag blijft.",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Bij de les op donderdag: situatie en gevolg raken snel vol, de oorzaak (‘ik dacht dat jullie dat wisten’) laat de planner bewust open, en bij oplossing ontbreekt nog wie over de begeleidingstijden gaat.",
+      "label": "Voorbeeld uit les 1"
+     }
     },
     {
      "term": "Eerst breed, dan diep",
@@ -284,25 +412,41 @@
       "Belfort: een ui pellen, van de buitenkant naar binnen."
      ],
      "bron": "Belfort",
-     "les": "1, 3"
+     "les": "1, 3",
+     "voorbeeld": {
+      "tekst": "Belfort: een te vroege vraag naar geld of gevoelige zaken sluit het gesprek, zoals wie meteen naar de kern van een ui wil. Begin bij ‘wat bevalt je aan je huidige oplossing?’",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "De doorvraagtoets",
      "kern": "Zou het antwoord mijn beeld, mijn advies of mijn volgende stap veranderen? Zo niet, dan is de vraag nu niet nodig.",
-     "les": "1, 3"
+     "les": "1, 3",
+     "voorbeeld": {
+      "tekst": "Bij de les op donderdag is ‘hoe liep de informatie vroeger?’ nu niet nodig. ‘Wie gaat over de begeleidingstijden?’ wel: dat bepaalt wat mogelijk is.",
+      "label": "Voorbeeld uit les 1"
+     }
     },
     {
      "term": "Domeinen van informatie verzamelen",
      "kern": "Behoefte, niet-wensen, pijn, waarden, ervaringen en overtuigingen, voorwaarden, beslisruimte en belang. Kies vooraf welke voor het besluit van vandaag tellen.",
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Belforts kopers met middelen maar weinig urgentie zijn de grootste groep. Door hun pijn concreet te maken, gaan ze beseffen dat er iets moet veranderen.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "Vragenvolgorde",
      "kern": "Ervaring → wat werkte en wat niet → einddoel → zwaarstwegende factor.",
      "zin": "“Hoe ging het tot nu toe?” — “Wat wil je zeker behouden?” — “Hoe zou het er idealiter uitzien?” — “Wat weegt het zwaarst?”",
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Coördinator: ‘Slecht. Tussenuren, herkansingen in de nakijkweek, steeds een ander lokaal.’ Daarna: wat gaat wél goed (de vaste projectdag), hoe zou het er idealiter uitzien, en wat weegt het zwaarst?",
+      "label": "Voorbeeld uit les 3"
+     }
     },
     {
      "term": "Laten rangschikken",
@@ -312,27 +456,43 @@
      ],
      "zin": "“Als ik er maar één echt goed kon regelen, welke zou je kiezen? En als tweede?” — “Eis of wens?”",
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Gevraagd om één keuze, zegt de coördinator: ‘De tussenuren, daar haken de studenten op af. Dan de herkansingen. Het lokaal is vervelend, maar daar overleven we wel mee.’ Zonder dat de planner iets afwees, stond het vaste lokaal nu derde.",
+      "label": "Voorbeeld uit les 3"
+     }
     },
     {
      "term": "Pijn voelbaar houden",
      "kern": "Maak de pijn concreet met vervolgvragen en bewaar de oplossing voor de presentatie. Begrip tonen mag; geruststellen nog niet.",
      "zin": "“Altijd? Wat betekent dat voor jullie in die week?”",
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Tussenuren van vier uur → ‘wat betekenen die voor de studenten?’ → ‘ze gaan naar huis en komen niet terug, vooral de eerstejaars.’ Nu is de pijn concreet: aanwezigheid.",
+      "label": "Voorbeeld uit les 3"
+     }
     },
     {
      "term": "Wie nog meer?",
      "kern": "Een wens raakt bijna altijd meer partijen: wie beslist, wie moet meewerken, wie heeft er belang bij?",
      "zin": "“Wie moet hier verder iets van vinden?”",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "De coördinator deelt docenten met een grotere opleiding die de docenten graag op maandag en dinsdag wil. Die partij moet straks meebewegen.",
+      "label": "Voorbeeld uit les 3"
+     }
     },
     {
      "term": "Killer slotvraag",
      "kern": "Sluit je vragen af met één open vraag, en wacht. Wacht dan nog even.",
      "zin": "“Is er iets wat ik niet heb gevraagd en wat ik wel zou moeten weten?”",
      "bron": "Abrahams, Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Na een stilte zegt de coördinator: ‘Eigenlijk… twee van die docenten zouden zelf liever op woensdag bij ons staan.’ Dat ene antwoord veranderde het hele voorstel.",
+      "label": "Voorbeeld uit les 3"
+     }
     }
    ]
   },
@@ -348,7 +508,11 @@
       "Onderscheid het eindresultaat en de beslissing van vandaag."
      ],
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Niet ‘laten zien dat haar wensen niet haalbaar zijn’ (een nee dat je wilt verkopen), maar ‘afspreken welke twee wensen voorrang krijgen en wat zij daarvoor aanlevert’.",
+      "label": "Voorbeeld uit les 3"
+     }
     },
     {
      "term": "Voorbereiding in drie zinnen",
@@ -356,14 +520,22 @@
      "punten": [
       "Kun je de derde zin niet invullen, dan is dat wat je in de eerste helft gaat ophalen."
      ],
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Aan het eind wil ik dat we kunnen besluiten welke twee wensen voorrang krijgen. Daarvoor moet ik weten wat bovenaan staat en wie er nog meer over gaat. Zij zou ja zeggen omdat haar belangrijkste probleem dan wordt opgelost.",
+      "label": "Voorbeeld uit les 3"
+     }
     },
     {
      "term": "Opening",
      "kern": "Aanleiding, wat jij wilt begrijpen, wat het de ander oplevert, en toestemming om vragen te stellen.",
      "zin": "“Mag ik eerst een paar vragen stellen, zodat ik precies weet waar het wringt? Is er iets wat jij vandaag zeker duidelijk wilt krijgen?”",
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Edward Harriman opende bij een moeilijk bereikbare ondernemer niet met een vraag om werk, maar met de mededeling dat hij geld voor hem kon verdienen. Hij kreeg meteen een baan.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Toestemming met ‘zodat’",
@@ -372,20 +544,32 @@
       "Het kopieerapparaat: zelfs een nietszeggende reden met ‘omdat’ verhoogde de bereidheid."
      ],
      "bron": "Belfort, Abrahams",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Bij het kopieerapparaat lieten mensen iemand vaker voorgaan als hij ‘omdat’ zei, zelfs bij een nietszeggende reden als ‘omdat ik kopieën moet maken’. Belfort: ‘Mag ik je een paar vragen stellen, zodat ik je tijd niet verspil?’",
+      "label": "Voorbeeld uit het boek · Abrahams, Belfort"
+     }
     },
     {
      "term": "Gids-les",
      "kern": "Vertel aan het begin waar het gesprek naartoe gaat. Wie weet wat er komt, luistert beter.",
      "bron": "Abrahams",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Als campusgids leerde Abrahams aan het begin te zeggen waar de groep heen ging en waar niet, hoe lang het duurde en of er pauzes waren. De groep luisterde daarna veel beter.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Zijwegen: snelweg met afritten",
      "kern": "Je mag een afslag nemen, maar je gaat weer de snelweg op. Bevat de zijweg iets wat telt, maak er een vraag van; zo niet, erken kort en stuur terug met een reden.",
      "zin": "“Dat neem ik mee voor de jaarplanning. Om vandaag te kiezen, wil ik eerst weten wie over de inzet beslist.”",
      "bron": "Abrahams",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Een improvisatiedocent vergeleek structuur met een snelweg: je mag een afrit nemen en door een dorpje wandelen, maar je gaat er niet wonen.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Vier routes na de eerste helft",
@@ -395,7 +579,11 @@
      ],
      "zin": "“Ik had iets anders voorbereid, maar wat je vertelt vraagt om …”",
      "bron": "Belfort",
-     "les": "3"
+     "les": "3",
+     "voorbeeld": {
+      "tekst": "Een manager vraagt een tweedaagse communicatietraining, maar het probleem blijkt het vastleggen van overdrachten. De trainer kiest ‘aanpassen’: een dagdeel waarin het team zelf een overdrachtsafspraak maakt.",
+      "label": "Voorbeeld uit les 3"
+     }
     }
    ]
   },
@@ -409,30 +597,50 @@
      "kern": "Niet herhalen wat er gezegd is, maar verwoorden waar het om gaat. In de woorden van de ander, met de voorwaarden erin.",
      "zin": "“Voor jou staat … voorop, op voorwaarde dat …”",
      "bron": "Abrahams",
-     "les": "1, 3"
+     "les": "1, 3",
+     "voorbeeld": {
+      "tekst": "Niet herhalen wat er gezegd is, maar: ‘Kosten zijn voor jou belangrijk, maar vooral dat je vooraf weet wat er komt.’",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Controleren met ruimte",
      "kern": "Na een controlevraag wacht je. Begrip is geen instemming.",
      "zin": "“Klopt dat, of mis ik iets?”",
-     "les": "1, 3"
+     "les": "1, 3",
+     "voorbeeld": {
+      "tekst": "‘Dan zijn we het er dus over eens dat…’ legt meer vast dan ‘Ik begrijp dat voor jou vooral … belangrijk is.’",
+      "label": "Voorbeeld uit les 1"
+     }
     },
     {
      "term": "Een correctie is winst",
      "kern": "Ze kost nu één zin, en na je voorstel een heel gesprek. Maak het veranderde beeld hoorbaar en laat het gevolgen hebben voor wat je doet.",
      "zin": "“Dan zit het anders dan ik dacht: …”",
-     "les": "1"
+     "les": "1",
+     "voorbeeld": {
+      "tekst": "Een deelnemer verweet Abrahams dat hij ‘mensen leert saai te zijn’. In plaats van zich te verdedigen vroeg hij waarom. Het bleek welwillende kritiek op de opbouw van zijn lesstof, die hij daarna verbeterde.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Herstellen als je te snel was",
      "kern": "Benoem wat je zei, wat daarvan niet vaststaat, wat dat betekent en wat je nu doet. Geen uitleg over wat je eigenlijk bedoelde.",
      "zin": "“Ik zei dat vrijdag haalbaar was. Daarbij had ik de toestemming nog niet gecontroleerd. Ik laat je om vier uur weten wanneer dat besluit valt.”",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Een leidinggevende die een salarisfout had gemaakt, bleef tegenover zijn boze baas herhalen dat het zijn fout was, terwijl de baas schuldigen elders zocht. De fout werd hersteld en de baas kreeg meer respect voor hem.",
+      "label": "Voorbeeld uit het boek · Carnegie"
+     }
     },
     {
      "term": "Wanneer je adviseert",
      "kern": "Hoeveel je moet weten, hangt af van het gewicht van de beslissing. Luisteren geeft geen recht op eindeloos onderzoek.",
-     "les": "1, 3"
+     "les": "1, 3",
+     "voorbeeld": {
+      "tekst": "Een manager wil een NLP-opleiding, maar heeft weinig tijd en zoekt vooral rust in zichzelf. De trainer adviseert een korte reeks gesprekken in plaats van de volledige opleiding: minder verkocht, en wel iets wat past.",
+      "label": "Voorbeeld uit les 1"
+     }
     }
    ]
   },
@@ -444,53 +652,89 @@
     {
      "term": "Waarneming, interpretatie, afweging",
      "kern": "Waarneming: wat je hoort of leest, met de herkomst. Interpretatie: de betekenis die je eraan geeft. Afweging: wat je daarom nu doet.",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "‘Mijn collega zegt dat de afspraak is verplaatst’ is een waarneming over wat je collega zegt. Of de afspraak werkelijk is verplaatst, is een tweede vraag.",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "Snel en langzaam oordelen",
      "kern": "Een snelle indruk is bruikbaar waar patronen voorspelbaar zijn. Bij wat iemand drijft veel minder. Een sterk gevoel van zekerheid zegt niets over de juistheid.",
      "bron": "Kahneman",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Een ontbrekende handtekening of een dubbele boeking zie je snel en betrouwbaar. Of een docent ‘de deadline niet serieus neemt’, kun je zo niet beoordelen.",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "Onderbouwing past bij de stap",
      "kern": "Een verkennende vraag mag rusten op een vermoeden; een verwijt, toezegging of besluit vraagt meer. Formuleer afgebakend, niet als eigenschap.",
      "zin": "Niet “Deze opleiding levert altijd te laat aan”, maar “In deze drie weken kwam de aanlevering na de deadline.”",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "‘Zou het kunnen dat…?’ mag op een vermoeden rusten. ‘Jullie leveren altijd te laat aan’ in een overleg niet.",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "De toetsvraag",
      "kern": "Wat zou ik zien of horen als mijn verklaring niet klopt, en heb ik daar al naar gevraagd?",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "De trainer vermoedt dat de prijs het bezwaar is en vraagt: ‘En het bedrag?’ ‘Dat valt wel mee, het budget is er.’ Eén vraag, en de verklaring valt af.",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "Een verklaring toetsen in vier stappen",
      "kern": "1 Benoem de verklaring als verklaring. 2 Bedenk een tweede die tot een andere handeling leidt. 3 Zoek het gegeven dat ze onderscheidt en vraag ernaar. 4 Stop zodra het antwoord je keuze niet meer verandert.",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Een docent levert zijn wensen weer te laat aan. Verklaring 1: hij neemt de deadline niet serieus. Verklaring 2: hij hoort zijn inzet pas na de deadline. Onderscheidend gegeven: wanneer kreeg hij zijn inzet te horen, dit jaar en vorig jaar?",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "Algemeen antwoord",
      "kern": "“Het is druk” past bij elke verklaring. Vraag naar het onderscheid.",
      "zin": "“Wat heeft nu voorrang, en wie bepaalt dat?”",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "‘Het is druk’ past bij werkdruk, een lage prioriteit en onduidelijkheid over de taak. Nog eens vragen of het druk is, helpt niet.",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "Bronnen die elkaar tegenspreken",
      "kern": "Controleer of ze over dezelfde afspraak en versie gaan. Benoem het verschil zonder oordeel en houd de grens van je onderzoek zichtbaar.",
      "zin": "“In de bevestiging staat dinsdag. Jij noemt donderdag. Is de afspraak daarna nog aangepast?”",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "‘Ik heb geen latere bevestiging gevonden’ is iets anders dan ‘er is nooit iets gewijzigd’.",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "Waar zit de twijfel?",
      "kern": "Bij welke Tien, en rationeel of emotioneel? Je eerste vermoeden toets je met een vervolgvraag.",
      "zin": "“Waar twijfel je nog het meest over: of het werkt, of het bij jullie past, of iets anders?” — “Wat zou je moeten zien om zeker te zijn?”",
      "bron": "Belfort",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Belfort vraagt bij ‘ik moet erover nadenken’: stel dat je al jaren met mij werkte en steeds goede ervaringen had, zou je dan nog moeten nadenken? Bijna iedereen zegt nee, en benoemt zo zelf dat vertrouwen de echte hinderpaal is.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     },
     {
      "term": "Vier soorten twijfelsituaties",
      "kern": "Er ontbreekt zekerheid (gericht opbouwen) · het aanbod past niet (eerlijk zeggen) · de belangen verschillen (afweging zichtbaar maken, wie beslist?) · een duidelijke afwijzing (afronden en respecteren).",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Belfort welkomt een nee aan het begin: het scheidt wie wel en wie niet geïnteresseerd is. Zijn taak is niet een nee in een ja veranderen, maar iemand die twijfelt zeker genoeg maken om te besluiten.",
+      "label": "Voorbeeld uit het boek · Belfort"
+     }
     }
    ]
   },
@@ -503,43 +747,71 @@
      "term": "Eerst rust",
      "kern": "Spanning hoort erbij en maakt alert. Adem uit en maak de uitademing twee keer zo lang als de inademing. Benoem de spanning voor jezelf als alertheid.",
      "bron": "Abrahams",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "In onderzoek presteerden mensen die hardop zeiden ‘ik ben enthousiast’ beter dan mensen die probeerden te kalmeren. Angst en opwinding geven bijna dezelfde lichamelijke reactie.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Een pauze mag",
      "kern": "Een korte pauze hoeft geen uitleg, maar een zin maakt haar begrijpelijk.",
      "zin": "“Ik wil even scheiden wat vaststaat en wat nog openstaat.”",
      "bron": "Abrahams",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Bij een black-out kun je herhalen wat je net zei, of een algemene vraag aan je publiek stellen. Dat geeft je een moment om adem te halen en verder te denken.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Wat wordt er gevraagd?",
      "kern": "Een feit, een verklaring, een oordeel of een besluit? Leiden twee lezingen tot een ander antwoord, vraag het. Anders antwoord je direct.",
      "zin": "“Bedoel je of we klaar zijn, of wil je nu de datum vastleggen?”",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "‘Waarom is dit nog niet opgelost?’ klinkt als een verwijt, maar de teamleider wil vooral weten wat er nu gebeurt. De planner geeft de stand van zaken in plaats van een verdediging.",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "De voorwaarde hoort in de kern",
      "kern": "Noem extra inzet of een besluit van een ander in de eerste zin, niet achteraf.",
      "zin": "“Ja, als … Dat betekent … Ik laat je … weten.”",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "‘Vóór twaalf uur kan ik de gecontroleerde opties en hun gevolgen voorleggen. Een definitieve oplossing nog niet: daarvoor ontbreken een vervanger en jouw besluit.’",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "Een voorstel is nog geen afspraak",
      "kern": "Formuleer een voorstel niet alsof de ander al gekozen heeft.",
      "zin": "“Er is volgende week ruimte. Wil je die optie bespreken?”",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "‘We plannen je volgende week in’ loopt vooruit op een keuze. ‘Er is volgende week ruimte. Wil je die optie bespreken?’ laat de keuze bij de ander.",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "Ja, en",
      "kern": "Erken wat de ander inbrengt en bouw erop voort, in plaats van ‘ja, maar’. Zoek eerst de punten waarover je het eens bent.",
      "bron": "Abrahams",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Twee managers wilden allebei een nieuwe medewerker: de een voor training, de ander voor klantenservice. Abrahams herkaderde training als proactieve klantenservice, en er ontstond een functie waar beiden achter stonden.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Structuur is geen bewijs",
      "kern": "Ook een zwak onderbouwde boodschap kan helder klinken. Blijf vragen: welk deel weet ik, en welk deel moet ik nog controleren?",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "‘Ja, als we de groep op woensdag en vrijdag plaatsen’ klinkt helder, maar klopt alleen als je hebt gecontroleerd dat die docenten dan kunnen.",
+      "label": "Voorbeeld uit les 2"
+     }
     }
    ]
   },
@@ -556,7 +828,11 @@
       "Daarna terug naar je lijn."
      ],
      "bron": "Abrahams",
-     "les": "2 (en 11)"
+     "les": "2 (en 11)",
+     "voorbeeld": {
+      "tekst": "Vraag: ‘Waarom staan de practica op vrijdag?’ Vraag: ‘Omdat de labs alleen dan vrij zijn voor het hele cohort.’ Voorbeeld: ‘Op dinsdag zit chemie er de hele dag in.’ Voordeel: ‘Je hoeft niets meer dubbel te geven.’",
+      "label": "Voorbeeld uit de oefeningen van les 2"
+     }
     },
     {
      "term": "VER",
@@ -565,97 +841,161 @@
       "Geen ‘het spijt me als…’, geen ‘maar’, niet te lang wachten."
      ],
      "bron": "Abrahams",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "Verantwoordelijkheid: ‘Ik heb de wijziging doorgevoerd zonder het lokaal te controleren.’ Erken: ‘Daardoor begon je les een kwartier te laat.’ Rectificeer: ‘Je lokaal staat nu vast, en voortaan controleer ik elke wijziging.’",
+      "label": "Voorbeeld uit de oefeningen van les 2"
+     }
     },
     {
      "term": "Wat – En dus – En nu",
      "kern": "Onderwerp → waarom het ertoe doet voor de luisteraar → wat we ermee doen. De multitool: als je er één leert, deze.",
      "bron": "Abrahams",
-     "les": "2"
+     "les": "2",
+     "voorbeeld": {
+      "tekst": "‘Ja, als we de groep op woensdag en vrijdag plaatsen. Dat betekent dat twee docenten een extra middag krijgen, en daar heb ik jouw akkoord voor nodig. Ik leg je morgen de twee opties voor.’",
+      "label": "Voorbeeld uit les 2"
+     }
     },
     {
      "term": "BLUF",
      "kern": "Bottom line up front: de kern eerst, daarna alleen het detail dat de ander nodig heeft. Begraaf de kern niet.",
      "bron": "Abrahams",
-     "les": "2 (en 8)"
+     "les": "2 (en 8)",
+     "voorbeeld": {
+      "tekst": "Abrahams' voorbeeld van een goed gefocuste boodschap: ‘duizend songs in je zak’. De kern staat vooraan; de details volgen pas als de ander wil.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "PREP",
      "kern": "Punt – Reden – Voorbeeld – Punt. Een standpunt onderbouwen en terugkomen op de bewering.",
      "bron": "Abrahams",
-     "les": "8"
+     "les": "8",
+     "voorbeeld": {
+      "tekst": "Punt: ‘We moeten de herkansingen naar blok 4.’ Reden: ‘Dan komen de uitslagen vóór de BSA-datum.’ Voorbeeld: ‘Statistiek in week 4.8 geeft uitslag ruim op tijd.’ Punt: ‘Daarom stel ik blok 4 voor.’",
+      "label": "Voorbeeld"
+     }
     },
     {
      "term": "Probleem – Oplossing – Profijt",
      "kern": "Pijnpunt → aanpak → voordeel. De opbouw van een pitch of presentatie; bij verwachte weerstand eerst het profijt.",
      "bron": "Abrahams",
-     "les": "8"
+     "les": "8",
+     "voorbeeld": {
+      "tekst": "Bierbrouwer Jim Koch vroeg klanten nooit iets te doen wat niet in hun belang was. Zag hij in een bar binnen dertig seconden dat zijn bier er niet paste, dan ging hij door naar de volgende.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Vergelijking – Contrast – Conclusie",
      "kern": "Overeenkomsten → verschillen → conclusie. Opties afwegen, of een alternatief voorleggen aan twee partijen.",
      "bron": "Abrahams",
-     "les": "14"
+     "les": "14",
+     "voorbeeld": {
+      "tekst": "‘Beide opties lossen de tussenuren op. Optie A raakt de andere opleiding niet, optie B wel, maar scheelt de docenten een reisdag. Mijn conclusie: B, als de andere opleiding meebeweegt.’",
+      "label": "Voorbeeld"
+     }
     },
     {
      "term": "STAR",
      "kern": "Situatie – Taak – Actie – Resultaat. Een eigen ervaring vertellen, bijvoorbeeld in een sollicitatie.",
      "bron": "Abrahams",
-     "les": "15"
+     "les": "15",
+     "voorbeeld": {
+      "tekst": "Situatie: tientallen wijzigingen na publicatie. Taak: het rooster stabieler maken. Actie: één vast wijzigingsmoment per blok. Resultaat: van 120 naar 55 wijzigingen.",
+      "label": "Voorbeeld"
+     }
     },
     {
      "term": "4 I's",
      "kern": "Informatie – Impact – Invitatie – Implicaties. Feedback als uitnodiging om samen een probleem op te lossen.",
      "bron": "Abrahams",
-     "les": "14"
+     "les": "14",
+     "voorbeeld": {
+      "tekst": "Informatie: ‘In de laatste drie overleggen kwam je voorstel er niet aan te pas.’ Impact: ‘Ik mis daardoor jouw kennis.’ Invitatie: ‘Wil je het volgende week als eerste inbrengen?’ Implicaties: ‘Dan kunnen we er dit blok nog iets mee.’",
+      "label": "Voorbeeld"
+     }
     },
     {
      "term": "WWWW",
      "kern": "Waarom zijn we hier – Wie ben je – Wetenswaardigheden – Wens. Een toost, huldiging of introductie.",
      "bron": "Abrahams",
-     "les": "15"
+     "les": "15",
+     "voorbeeld": {
+      "tekst": "Bij het afscheid van een collega: waarom we hier zijn (twintig jaar roosters), wie hij is, een herkenbare anekdote, en een wens voor wat komt. Kort, en de collega staat centraal, niet jij.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Bonusstructuur pitch",
      "kern": "Stel dat je… / Zodat… / Bijvoorbeeld… / En dat is nog niet alles… Steun vragen voor je eigen onderneming.",
      "bron": "Abrahams",
-     "les": "15"
+     "les": "15",
+     "voorbeeld": {
+      "tekst": "‘Stel dat je docenten met hun eigen lastige gesprekken oefenen, zodat ze die volgende week beter voeren. Bijvoorbeeld de student die na de deadline een herkansing eist. En dat is nog niet alles: …’",
+      "label": "Voorbeeld"
+     }
     },
     {
      "term": "ABP",
      "kern": "AngstBeheersPlan: drie tot vijf technieken tegen de spanningssymptomen die jou het meest hinderen, als geheugensteun. Testen en bijstellen.",
      "bron": "Abrahams",
-     "les": "5"
+     "les": "5",
+     "voorbeeld": {
+      "tekst": "Een ervaren cliënt van Abrahams vatte haar plan samen in drie woorden. Hart: waarom spreek ik, en voor wie? Spraak: langzamer gebaren en vragen stellen om pauzes af te dwingen. Geest: de kans op falen is kleiner dan ik vrees.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "abc van spreekangst",
      "kern": "A affectief (gevoel), B gedrag en lichaam, C cognitief (black-out, zelfspraak). Elke groep heeft eigen technieken.",
      "bron": "Abrahams",
-     "les": "5"
+     "les": "5",
+     "voorbeeld": {
+      "tekst": "A: je voelt je kwetsbaar. B: je hart bonkt en je praat te snel. C: je raakt de draad kwijt en denkt alleen nog aan hoe anderen naar je kijken.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Gas terugnemen – ruimte – welwillend",
      "kern": "Pace, Space & Grace: vertragen, ruimte maken voordat je reageert, en welwillend zijn, ook voor jezelf.",
      "bron": "Abrahams",
-     "les": "1, 7"
+     "les": "1, 7",
+     "voorbeeld": {
+      "tekst": "Een journaliste sloot elk interview af met de vraag of er iets belangrijks was wat ze vergeten was te vragen. Dan wachtte ze, en wachtte nog langer. Juist daarna kwam vaak het beste antwoord.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Weten – voelen – doen",
      "kern": "Je doel in drie lagen: wat moet de ander weten, voelen en doen?",
      "bron": "Abrahams",
-     "les": "4"
+     "les": "4",
+     "voorbeeld": {
+      "tekst": "De meeste sprekers denken alleen aan wat het publiek moet weten. Abrahams: vergeet het gevoel niet, en wees concreet over de actie.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Next play",
      "kern": "Blijf niet hangen in wat er net gebeurde; gun jezelf het gevoel en richt je op de volgende actie.",
      "bron": "Abrahams",
-     "les": "12"
+     "les": "12",
+     "voorbeeld": {
+      "tekst": "De zen-parabel van de boer: bij elk ‘geluk’ en elke ‘pech’ zegt hij alleen ‘misschien’. Wat telt is niet de fout, maar je herstel.",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     },
     {
      "term": "Oma-test",
      "kern": "Zou iemand zonder voorkennis het begrijpen? Tegen de vloek van kennis.",
      "bron": "Abrahams",
-     "les": "9"
+     "les": "9",
+     "voorbeeld": {
+      "tekst": "Abrahams waarschuwt voor de vloek van kennis (te veel jargon en aannames) en de vloek van passie (alles willen vertellen omdat je het zelf boeiend vindt).",
+      "label": "Voorbeeld uit het boek · Abrahams"
+     }
     }
    ]
   }

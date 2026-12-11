@@ -1,5 +1,5 @@
 {
- "versie": "1.8.1",
+ "versie": "1.8.2",
  "families": [
   {
    "code": "1",
@@ -86,5 +86,5 @@
  ],
  "structuren": "structuren.json",
  "naslag": "naslag.json",
- "minApp": "1.8.1"
+ "minApp": "1.8.2"
 }

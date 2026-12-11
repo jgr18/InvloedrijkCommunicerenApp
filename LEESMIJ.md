@@ -1,4 +1,4 @@
-# Invloedrijk Communiceren App, versie 1.8.1: broncode
+# Invloedrijk Communiceren App, versie 1.8.2: broncode
 
 Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les 2 (structuren van Abrahams: VVV, VER, Wat – En dus – En nu, BLUF). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
@@ -22,7 +22,7 @@ Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les
 | `content/index.json` | lessen, onderdelen, de volgorde van de sets en de vijf families (codes 1–5) |
 | `content/patronen.json` | 17 patronen (inclusief "Geen patroon"), met familie, verbergt, belangmodelvraag (veld `eersteVraag`) en door naar belang |
 | `content/les1/<patroon>.json` | 17 sets van 30 opgaven (510 in totaal) |
-| `content/naslag.json` | spiekbrief: begrippen uit les 1–3 en de afkortingen van Abrahams, ingedeeld in negen thema's (`themas[].kaarten[]` met term, kern, punten, zin, bron, les) |
+| `content/naslag.json` | spiekbrief: begrippen uit les 1–3 en de afkortingen van Abrahams, ingedeeld in negen thema's (`themas[].kaarten[]` met term, kern, punten, zin, voorbeeld, bron, les) |
 | `content/structuren.json` | de vier structuren van les 2: naam, wanneer, delen, stapopdrachten, standaarduitleg bij het juiste antwoord, let op |
 | `content/les2/<structuur>.json` | vvv, ver, wen en bluf: 4 sets van 12 opgaven (48 in totaal) |
 
@@ -52,6 +52,9 @@ Les 2:
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.8.2 (11-12-2026)
+- Naslag: elk kaartje heeft een voorbeeld (veld `voorbeeld` met `label` en `tekst`), waar mogelijk uit de boeken van Carnegie, Belfort en Abrahams, anders uit de lessen. Het zoekveld doorzoekt ook de voorbeelden.
 
 ## Wijzigingen in 1.8.1 (11-12-2026)
 - Probleem: na een update kon de telefoon de nieuwe opgaven laden met de oude `app.js` uit de browsercache. De oefeningen van les 2 deden dan niets.
