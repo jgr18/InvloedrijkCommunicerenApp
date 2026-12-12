@@ -169,3 +169,7 @@ button.kzin:hover { background: var(--accent-licht); }
 .nthema > summary > span:first-child { flex: 1; }
 .nvb { border-left: 3px solid var(--accent); padding: 2px 0 2px 10px; margin: 8px 0; }
 .nvb .klein { margin-bottom: 2px; }
+.nvbs { background: var(--accent-licht); border-radius: 8px; padding: 8px 10px; margin: 8px 0; }
+.nvbs .klein { margin-bottom: 4px; }
+.nvbs ul { margin: 0; padding-left: 18px; }
+.nvbs li { font-family: var(--serif); margin-bottom: 5px; }
