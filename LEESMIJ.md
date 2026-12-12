@@ -1,4 +1,4 @@
-# Invloedrijk Communiceren App, versie 1.9: broncode
+# Invloedrijk Communiceren App, versie 1.9.2: broncode
 
 Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les 2 (structuren van Abrahams: VVV, VER, Wat – En dus – En nu, BLUF). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
@@ -22,7 +22,7 @@ Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les
 | `content/index.json` | lessen, onderdelen, de volgorde van de sets en de vijf families (codes 1–5) |
 | `content/patronen.json` | 17 patronen (inclusief "Geen patroon"), met familie, verbergt, belangmodelvraag (veld `eersteVraag`) en door naar belang |
 | `content/les1/<patroon>.json` | 17 sets van 30 opgaven (510 in totaal) |
-| `content/naslag.json` | spiekbrief: begrippen uit les 1–3, de afkortingen van Abrahams en de taalpatronen van Subconscious Impact, ingedeeld in vijftien thema's (`themas[].kaarten[]` met term, kern, punten, zin, voorbeelden, voorbeeldenLabel, voorbeeld, bron, les) |
+| `content/naslag.json` | spiekbrief: begrippen uit les 1–3, de afkortingen van Abrahams en de taalpatronen van Subconscious Impact, ingedeeld in dertien thema's (`themas[].kaarten[]` met term, kern, punten, zin, voorbeelden, voorbeeldenLabel, voorbeeld, bron, les) |
 | `content/structuren.json` | de vier structuren van les 2: naam, wanneer, delen, stapopdrachten, standaarduitleg bij het juiste antwoord, let op |
 | `content/les2/<structuur>.json` | vvv, ver, wen en bluf: 4 sets van 12 opgaven (48 in totaal) |
 
@@ -52,6 +52,16 @@ Les 2:
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.9.2 (12-12-2026)
+- Naslag: nieuw thema ‘Combinaties van taalpatronen (Subconscious Impact)’ met 20 volgordes van taalpatronen zoals de sheets ze laten zien (bijv. Trigger + voorstel, Essentievraag → doelvraag, Podiumvraag + support → samenvatting → voorstel), elk met wanneer, de betrokken patronen en voorbeeldzinnen. Voorbeelden die niet letterlijk van de sheets komen, zijn zo gelabeld.
+- Elke patroonkaart noemt onder ‘Komt voor in combinatie’ de combinaties waarin het patroon voorkomt.
+- ‘Regie voeren met behoud van sympathie’ is verhuisd van Werkwijzen naar Combinaties.
+
+## Wijzigingen in 1.9.1 (12-12-2026)
+- Naslag: alle taalpatronen van Subconscious Impact staan nu bij elkaar in één thema, ‘Taalpatronen (Subconscious Impact)’, op alfabet en zonder nummering (26 kaarten). De checkvraag als toevallige passant is samengevoegd met de checkvraag.
+- Modellen en stappenplannen staan in ‘Werkwijzen en modellen (Subconscious Impact)’; ‘Onbewuste voorkeuren in taal’ is ongewijzigd. De naslag telt nu twaalf thema's: negen bestaande en drie van Subconscious Impact.
+- Geen codewijziging behalve het versienummer; `minApp` blijft 1.9.
 
 ## Wijzigingen in 1.9 (11-12-2026)
 - Naslag: zes thema's met de taalpatronen uit de sheets van Subconscious Impact (Practitioner dag 1–4, Master dag 1–5): in positie komen; denkbereik vergroten en besluiten; regie houden en aanspreken; weerstand, gelijkwaardigheid en verantwoordelijkheid; niveau 4 en de groep; onbewuste voorkeuren in taal. Alle 22 pulltechnieken staan erin, plus de werkwijzen waarin ze terugkomen (feedforward, weerstand in de groep, regie in een overleg, pullend pushen).
