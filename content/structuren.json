@@ -1,17 +1,17 @@
 {
- "versie": "1.0",
+ "versie": "1.1",
  "structuren": {
   "VVV": {
    "naam": "VVV",
-   "volledig": "Vraag – Voorbeeld – Voordeel",
+   "volledig": "Vraag beantwoorden – Voorbeeld – Voordeel",
    "wanneer": "Een onverwachte of kritische vraag beantwoorden en daarna terug naar je lijn.",
    "delen": [
-    "Vraag",
+    "Vraag beantwoorden",
     "Voorbeeld",
     "Voordeel"
    ],
    "stappen": [
-    "Vraag · beantwoord de vraag in één zin",
+    "Vraag beantwoorden · geef het antwoord in één zin",
     "Voorbeeld · maak het concreet",
     "Voordeel · wat heeft de vraagsteller eraan?"
    ],

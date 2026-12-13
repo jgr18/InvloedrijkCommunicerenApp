@@ -854,7 +854,7 @@
    "kaarten": [
     {
      "term": "VVV",
-     "kern": "Vraag – Voorbeeld – Voordeel. Beantwoord de vraag in één zin, geef een voorbeeld, noem wat het voor de vraagsteller betekent.",
+     "kern": "Vraag beantwoorden – Voorbeeld – Voordeel. Geef eerst in één zin het antwoord op de vraag, geef een voorbeeld, noem wat het voor de vraagsteller betekent.",
      "punten": [
       "Bij een kritische vraag zeg je in de voordeelstap wat je eraan doet.",
       "Daarna terug naar je lijn."
@@ -862,7 +862,7 @@
      "bron": "Abrahams",
      "les": "2 (en 11)",
      "voorbeeld": {
-      "tekst": "Vraag: ‘Waarom staan de practica op vrijdag?’ Vraag: ‘Omdat de labs alleen dan vrij zijn voor het hele cohort.’ Voorbeeld: ‘Op dinsdag zit chemie er de hele dag in.’ Voordeel: ‘Je hoeft niets meer dubbel te geven.’",
+      "tekst": "De ander: ‘Waarom staan de practica op vrijdag?’ Vraag beantwoorden: ‘Omdat de labs alleen dan vrij zijn voor het hele cohort.’ Voorbeeld: ‘Op dinsdag zit chemie er de hele dag in.’ Voordeel: ‘Je hoeft niets meer dubbel te geven.’",
       "label": "Voorbeeld uit de oefeningen van les 2"
      }
     },

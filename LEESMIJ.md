@@ -1,4 +1,4 @@
-# Invloedrijk Communiceren App, versie 1.9.4: broncode
+# Invloedrijk Communiceren App, versie 1.9.5: broncode
 
 Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les 2 (structuren van Abrahams: VVV, VER, Wat – En dus – En nu, BLUF). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
@@ -41,7 +41,7 @@ Het generatorscript voor les 2 staat niet in de repository; de JSON-bestanden zi
 - **Twee stappen** (`tweestappen`): een belangmodelvraag, daarna een vervolgvraag naar het belang.
 
 Les 2:
-- **Zet in volgorde** (`volgorde`, VVV, VER en WEN): de drie delen van het modelantwoord en één zin die er niet bij hoort; tik de drie delen in de goede volgorde aan. Goed = juiste volgorde en de afleider niet gebruikt.
+- **Zet in volgorde** (`volgorde`, VVV, VER en WEN): tien zinnen op tafel: de drie delen van het modelantwoord, per deel de twee bijna-goede opties (bijna1 en bijna2) en één zin die er niet bij hoort. Tik de drie beste zinnen in de goede volgorde aan. Goed = de drie juiste zinnen op de juiste plek.
 - **Vind de kern** (`kern`, BLUF): een antwoord waarin de kern begraven zit; tik de zin aan die vooraan hoort.
 - **Bouw het antwoord** (`bouw`, alle structuren): per stap van de structuur de beste zin kiezen. Wat je in eerdere stappen zei, staat als ‘jij’-ballon in beeld. Na de laatste stap volgt de structuurkaart met het modelantwoord.
 
@@ -52,6 +52,13 @@ Les 2:
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.9.5 (13-12-2026)
+- Zet in volgorde is moeilijker: naast de drie juiste zinnen en de afleider liggen per deel ook de twee bijna-goede opties uit de opgave (10 zinnen bij VVV, VER en WEN). Je kiest dus per deel de beste zin én legt de volgorde. In `volgordeDelen` krijgen bijna-goede zinnen `pos: -2`.
+- Terugkoppeling: bij elk kruisje staat waarom de zin niet goed is (uitleg van de bijna-goede optie, van de afleider, of op welke plek een goede zin wel hoort). Pogingen slaan ‘bijna’ op in `gekozen` waar een bijna-goede zin is gelegd.
+- Geschatte duur van Zet in volgorde in de dagmix: 45 s (was 30 s).
+- VVV: het eerste deel heet ‘Vraag beantwoorden’ (was ‘Vraag’), want daar geef je het antwoord. Aangepast in structuren.json (versie 1.1) en in de naslagkaart VVV. De naam VVV blijft.
+- `minApp` blijft 1.9.
 
 ## Wijzigingen in 1.9.4 (13-12-2026)
 - Goed op een tussenstap (stap 1 van Twee stappen, Eerst de familie en Markeer het signaal, en elke stap behalve de laatste bij Bouw het antwoord): er verschijnt kort een vinkje en na 0,8 seconde volgt vanzelf de volgende stap. De knop ‘Verder naar stap 2’ of ‘Kies het patroon’ komt alleen nog bij een fout antwoord, zodat je de uitleg rustig kunt lezen.

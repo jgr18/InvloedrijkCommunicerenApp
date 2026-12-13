@@ -1,7 +1,7 @@
-// Invloedrijk Communiceren App, versie 1.9.4
+// Invloedrijk Communiceren App, versie 1.9.5
 (function () {
   "use strict";
-  const APP_VERSIE = "1.9.4";
+  const APP_VERSIE = "1.9.5";
 
   const app = document.getElementById("app");
   const toastEl = document.getElementById("toast");
@@ -26,13 +26,13 @@
     signaal: "Tik de woorden aan die het patroon verraden",
     herken: "Kies direct het patroon",
     tweestappen: "Belangmodelvraag en vervolgvraag naar het belang",
-    volgorde: "Zet de delen van het antwoord in de goede volgorde",
+    volgorde: "Kies per deel de beste zin en zet ze in de goede volgorde",
     kern: "Tik de zin aan die vooraan hoort",
     bouw: "Kies per stap van de structuur de beste zin"
   };
   const VORM_KORT = { familie: "Familie", signaal: "Signaal", herken: "Herkennen", tweestappen: "Twee stappen", volgorde: "Volgorde", kern: "Kern", bouw: "Bouwen" };
   // geschatte seconden per opgave, voor de dagmix van ongeveer tien minuten
-  const DUUR = { familie: 20, signaal: 25, herken: 15, tweestappen: 75, volgorde: 30, kern: 20, bouw: 60 };
+  const DUUR = { familie: 20, signaal: 25, herken: 15, tweestappen: 75, volgorde: 45, kern: 20, bouw: 60 };
   const DAGMIX_SEC = 600;
   const HERHAAL_SEC = 420;
   // nieuwe zinnen erbij zolang er niet te veel tegelijk in de leerfase zitten
@@ -479,12 +479,17 @@
   }
 
   // ---------- les 2: structuren ----------
-  // De delen van het modelantwoord (de juiste optie per stap) plus één zin die er niet in hoort.
+  // De delen van het modelantwoord (de juiste optie per stap), per deel twee bijna-goede zinnen,
+  // en één zin die er niet in hoort. pos: plek in het antwoord; -1 = afleider; -2 = bijna goed.
   function volgordeDelen(item) {
     const labels = S.content.structuren[item.structuur].delen;
-    const delen = item.stappen.map((st, i) => ({
-      id: "d" + i, pos: i, label: labels[i], tekst: st.opties.find((o) => o.type === "juist").tekst
-    }));
+    const delen = [];
+    item.stappen.forEach((st, i) => {
+      delen.push({ id: "d" + i, pos: i, label: labels[i], tekst: st.opties.find((o) => o.type === "juist").tekst });
+      st.opties.filter((o) => o.type === "bijna1" || o.type === "bijna2").forEach((o, j) => {
+        delen.push({ id: "b" + i + "-" + j, pos: -2, deel: i, label: "Bijna goed · " + labels[i], tekst: o.tekst, uitleg: o.uitleg });
+      });
+    });
     if (item.afleider) delen.push({ id: "af", pos: -1, label: "Hoort er niet bij", tekst: item.afleider.tekst, uitleg: item.afleider.uitleg });
     return shuffle(delen);
   }
@@ -495,8 +500,11 @@
     if (h.gelegd.length !== nodig) return;
     const delen = h.gelegd.map((id) => h.delen.find((d) => d.id === id));
     const goed = delen.every((d, i) => d.pos === i);
-    const gekozen = delen.map((d) => (d.pos < 0 ? "afleider" : d.label)).join(" > ");
-    registreer(h, gekozen, goed, null, { afleiderGekozen: delen.some((d) => d.pos < 0) });
+    const gekozen = delen.map((d) => (d.pos === -1 ? "afleider" : d.pos === -2 ? "bijna" : d.label)).join(" > ");
+    registreer(h, gekozen, goed, null, {
+      afleiderGekozen: delen.some((d) => d.pos === -1),
+      bijnaGekozen: delen.some((d) => d.pos === -2)
+    });
   }
 
   function kiesKern(i) {
@@ -784,7 +792,7 @@
     const n = it.stappen.length;
 
     let opdracht;
-    if (v === "volgorde") opdracht = `${esc(st.volledig)} · Tik de ${n} delen aan in de goede volgorde. Eén zin hoort er niet bij.`;
+    if (v === "volgorde") opdracht = `${esc(st.volledig)} · Kies per deel de beste zin en leg de drie in volgorde. Er liggen ook bijna-goede zinnen en één zin die er niet bij hoort.`;
     else if (v === "kern") opdracht = "BLUF · Dit antwoord begraaft de kern. Tik de zin aan die vooraan hoort.";
     else opdracht = `${esc(st.naam)} · Stap ${h.stap} van ${n} · ${esc(st.stappen[h.stap - 1])}`;
 
@@ -818,12 +826,19 @@
           <div class="opties">${over}</div>
           <button class="primair vast" data-act="controleerVolgorde" ${gelegd.length === n ? "" : "disabled"}>Controleer</button>`;
       } else {
-        const af = h.delen.find((d) => d.pos < 0);
-        const jouw = gelegd.map((d, i) =>
-          `<div class="optie ${d.pos === i ? "goed" : "fout"}"><span>${d.pos === i ? "✓" : "✗"} ${esc(d.tekst)}</span></div>`).join("");
+        const af = h.delen.find((d) => d.pos === -1);
+        const labels = st.delen;
+        const jouw = gelegd.map((d, i) => {
+          const ok = d.pos === i;
+          const toelichting = ok ? "" : d.pos === -2
+            ? `${esc(d.label)}: ${esc(d.uitleg)}`
+            : d.pos === -1 ? `Hoort er niet bij: ${esc(d.uitleg)}`
+            : `Goede zin, maar dit is ${esc(labels[d.pos])}; die hoort op plek ${d.pos + 1}.`;
+          return `<div class="optie ${ok ? "goed" : "fout"}"><span>${ok ? "✓" : "✗"} ${esc(d.tekst)}</span>${toelichting ? `<span class="uitleg">${toelichting}</span>` : ""}</div>`;
+        }).join("");
         // de juiste volgorde staat in de structuurkaart hieronder
         midden = `<p class="klein label">Jouw volgorde</p><div class="opties">${jouw}</div>
-          ${af ? `<p class="klein label">Hoort er niet bij</p><div class="opties"><div class="optie neutraal"><span>${esc(af.tekst)}</span><span class="uitleg">${esc(af.uitleg)}</span></div></div>` : ""}`;
+          ${af && !h.gelegd.includes(af.id) ? `<p class="klein label">Hoort er niet bij</p><div class="opties"><div class="optie neutraal"><span>${esc(af.tekst)}</span><span class="uitleg">${esc(af.uitleg)}</span></div></div>` : ""}`;
       }
     } else if (h.fase === "kies" && !h.getoond) {
       midden = `<button class="bedenk" data-act="toon">Bedenk eerst zelf wat je zegt bij ‘${esc(st.delen[h.stap - 1])}’.<br><span class="klein">Tik om de opties te tonen</span></button>`;
@@ -838,7 +853,10 @@
       const u = h.uitkomst["stap" + h.stap];
       const laatste = laatsteStap(h);
       let oordeel;
-      if (v === "volgorde") oordeel = u.goed ? "Goed gelegd." : u.afleiderGekozen ? "Er zit een zin tussen die niet in deze structuur hoort." : "De volgorde klopt nog niet.";
+      if (v === "volgorde") oordeel = u.goed ? "Goed gekozen en goed gelegd."
+        : u.afleiderGekozen ? "Er zit een zin tussen die niet in deze structuur hoort."
+        : u.bijnaGekozen ? "Je koos een bijna-goede zin. Lees bij het kruisje wat eraan schort."
+        : "Je koos de goede zinnen, maar de volgorde klopt nog niet.";
       else if (v === "kern") oordeel = u.goed ? "Goed: dat is de kern. Die zet je vooraan, met de voorwaarde erin." : "De kern zat in een andere zin: het antwoord op de vraag, met de voorwaarde erin.";
       else oordeel = u.goed ? "Goed." : "Niet de beste keuze.";
       const knopTekst = !laatste ? `Verder naar stap ${h.stap + 1}` : (s.i + 1 >= s.rij.length ? "Afronden" : "Volgende");
