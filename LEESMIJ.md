@@ -1,4 +1,4 @@
-# Invloedrijk Communiceren App, versie 1.9.2: broncode
+# Invloedrijk Communiceren App, versie 1.9.3: broncode
 
 Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les 2 (structuren van Abrahams: VVV, VER, Wat – En dus – En nu, BLUF). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
@@ -52,6 +52,14 @@ Les 2:
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.9.3 (13-12-2026)
+- Vervolgvragen naar het belang: ‘wat is er dan anders’ (Verzoek) en ‘wat zou er voor jou anders moeten’ (Aankondiger) zijn vervangen. Die vragen leverden een beschrijving van de nieuwe situatie op (gedrag) in plaats van het belang. De nieuwe vragen gaan van betekenis naar waarde, met de woorden uit het antwoord van de ander (Vragenarsenaal v1.0).
+- Gewijzigd: 20 opgaven in verzoek.json, 22 in aankondiger.json, en lokzinnen met een verzoek of aankondiger in herhaling, langgekoesterd, moeten, oordeel, uitstel, vageaanduiding, versterker en voorkeur. Twee afleiders ‘doorvragen zonder aanleiding’ (AK-23, AK-28) gebruiken de nieuwe standaardvraag van Aankondiger.
+- patronen.json: door naar belang bij Verzoek is ‘Wat is daar voor jou belangrijk aan?’, bij Aankondiger ‘Wat is voor jou daarin het belangrijkste?’.
+- Naslag 1.5: in ‘Onderzoeken en doorvragen’ twee kaarten erbij, ‘De ui: gedrag, betekenis, waarde’ en ‘Vragen van betekenis naar waarde’; het voorbeeld bij Belangmodelvragen is bijgewerkt.
+- De eerste vragen bij Middel en Vage aanduiding (‘Wat moet er na … anders zijn?’) blijven: die vragen naar het gewenste resultaat, niet door naar het belang.
+- Geen codewijziging behalve het versienummer; `minApp` blijft 1.9. Item-ID's zijn gelijk gebleven, dus de voortgang blijft staan.
 
 ## Wijzigingen in 1.9.2 (12-12-2026)
 - Naslag: nieuw thema ‘Combinaties van taalpatronen (Subconscious Impact)’ met 20 volgordes van taalpatronen zoals de sheets ze laten zien (bijv. Trigger + voorstel, Essentievraag → doelvraag, Podiumvraag + support → samenvatting → voorstel), elk met wanneer, de betrokken patronen en voorbeeldzinnen. Voorbeelden die niet letterlijk van de sheets komen, zijn zo gelabeld.

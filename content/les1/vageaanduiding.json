@@ -2075,8 +2075,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou er voor jou anders moeten?",
-      "uitleg": "de vervolgvraag bij een aankondiger."
+      "tekst": "Wat is voor jou belangrijk in hoe je hoort wat er besloten is?",
+      "uitleg": "de vervolgvraag bij een aankondiger: van wat wringt naar wat hij belangrijk vindt."
      },
      {
       "type": "bijna1",

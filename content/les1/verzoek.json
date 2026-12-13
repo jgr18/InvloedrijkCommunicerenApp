@@ -39,8 +39,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als dat geregeld is, wat is er dan anders voor je?",
-      "uitleg": "één trede hoger op de waarvoor-ladder."
+      "tekst": "Wat is voor jou belangrijk aan die twee dagen thuis?",
+      "uitleg": "van gedrag naar waarde, met haar eigen woorden."
      },
      {
       "type": "bijna1",
@@ -111,8 +111,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als je kunt bijsturen, wat is er dan anders voor jou?",
-      "uitleg": "vraagt door naar het belang achter het bijsturen."
+      "tekst": "Wat wil je met dat bijsturen voorkomen?",
+      "uitleg": "bijsturen beschermt iets; je vraagt wat."
      },
      {
       "type": "bijna1",
@@ -182,8 +182,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als dat lukt, wat is er dan anders voor je?",
-      "uitleg": "een trede hoger, met zijn woorden."
+      "tekst": "Wat maakt een week echt weg zo belangrijk voor je?",
+      "uitleg": "pakt zijn woorden op en vraagt naar de waarde erachter."
      },
      {
       "type": "bijna1",
@@ -252,8 +252,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat is er dan anders voor je, als je die tijd hebt?",
-      "uitleg": "een trede hoger op de waarvoor-ladder."
+      "tekst": "Wat is voor jou het belangrijkste aan die voorbereidingstijd?",
+      "uitleg": "van gedrag naar waarde, zonder in te vullen."
      },
      {
       "type": "bijna1",
@@ -323,8 +323,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als die er ook bij zijn, wat is er dan anders?",
-      "uitleg": "klimt naar het belang van de opdrachtgever."
+      "tekst": "Wat is daar voor jullie belangrijk aan?",
+      "uitleg": "naar het belang van de opdrachtgever."
      },
      {
       "type": "bijna1",
@@ -394,8 +394,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat is er dan anders, als je die ochtend voor jezelf hebt?",
-      "uitleg": "een trede hoger, met haar woorden."
+      "tekst": "Wat maakt die ochtend voor jezelf belangrijk?",
+      "uitleg": "met haar woorden naar de waarde."
      },
      {
       "type": "bijna1",
@@ -463,8 +463,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als die opstelling blijft staan, wat is er dan anders?",
-      "uitleg": "klimt naar het belang achter de opstelling."
+      "tekst": "Wat is voor jou belangrijk aan die opstelling met groepjes?",
+      "uitleg": "van het middel naar wat het voor hem dient."
      },
      {
       "type": "bijna1",
@@ -534,8 +534,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou er anders zijn als je dat ziet?",
-      "uitleg": "klimt naar zijn belang."
+      "tekst": "Wat staat er voor jou op het spel bij die structurele overuren?",
+      "uitleg": "naar wat hij wil beschermen."
      },
      {
       "type": "bijna1",
@@ -675,8 +675,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou er anders zijn als je dat zelf ziet?",
-      "uitleg": "klimt naar zijn belang."
+      "tekst": "Wat is voor jou belangrijk aan het zelf kunnen zien?",
+      "uitleg": "van gedrag naar waarde, met zijn woorden."
      },
      {
       "type": "bijna1",
@@ -745,8 +745,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als dat zo geregeld is, wat is er dan anders voor je?",
-      "uitleg": "een trede hoger."
+      "tekst": "Waar gaat het je uiteindelijk om bij die verdeling?",
+      "uitleg": "naar de waarde achter de verdeling van de week."
      },
      {
       "type": "bijna1",
@@ -816,8 +816,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als dat lukt, wat is er dan anders voor jullie?",
-      "uitleg": "klimt naar het belang van de opdrachtgever."
+      "tekst": "Wat is voor jullie het belangrijkste aan die eigen praktijkvoorbeelden?",
+      "uitleg": "naar het belang van de opdrachtgever, met zijn woorden."
      },
      {
       "type": "bijna1",
@@ -884,8 +884,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat is er dan anders, als je elke dag buiten bent?",
-      "uitleg": "een trede hoger, met haar woorden."
+      "tekst": "Wat maakt elke dag naar buiten gaan belangrijk voor je?",
+      "uitleg": "met haar woorden naar de waarde."
      },
      {
       "type": "bijna1",
@@ -951,8 +951,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als dat geregeld is, wat is er dan anders?",
-      "uitleg": "klimt naar het belang."
+      "tekst": "Wat wil je met die aparte ruimte voor die studenten bereiken?",
+      "uitleg": "naar wat hij voor de studenten wil bereiken."
      },
      {
       "type": "bijna1",
@@ -1021,8 +1021,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als je er niet alleen voor staat, wat is er dan anders?",
-      "uitleg": "een trede hoger, met zijn woorden."
+      "tekst": "Wat is voor jou belangrijk aan er niet alleen voor staan?",
+      "uitleg": "de betekenis ligt er al; nu de waarde."
      },
      {
       "type": "bijna1",
@@ -1091,8 +1091,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als je die tijd hebt, wat is er dan anders?",
-      "uitleg": "klimt naar het belang."
+      "tekst": "Wat is voor jou belangrijk aan die tijd om af te breken?",
+      "uitleg": "van gedrag naar waarde."
      },
      {
       "type": "bijna1",
@@ -1162,8 +1162,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat is er dan anders, als je dat weet?",
-      "uitleg": "een trede hoger."
+      "tekst": "Wat staat er voor je op het spel bij deze sollicitatie?",
+      "uitleg": "naar wat er voor hem op het spel staat."
      },
      {
       "type": "bijna1",
@@ -1231,8 +1231,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als zij meedoen, wat is er dan anders?",
-      "uitleg": "klimt naar het belang van de opdrachtgever."
+      "tekst": "Wat is voor jullie het belangrijkste aan dat zij erbij zijn?",
+      "uitleg": "naar het belang van de opdrachtgever."
      },
      {
       "type": "bijna1",
@@ -1300,8 +1300,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als dat lukt, wat is er dan anders voor jullie?",
-      "uitleg": "klimt naar het eigen belang van de vrager."
+      "tekst": "En wat is daar voor jou zelf belangrijk aan?",
+      "uitleg": "van het belang van de studenten naar dat van de vrager."
      },
      {
       "type": "bijna1",
@@ -1370,8 +1370,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als dat klaarstaat, wat is er dan anders?",
-      "uitleg": "klimt naar het belang."
+      "tekst": "Wat is voor jou belangrijk aan een opstelling die al klaarstaat?",
+      "uitleg": "met zijn woorden naar de waarde."
      },
      {
       "type": "bijna1",
@@ -1440,8 +1440,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als iedereen er is, wat is er dan anders?",
-      "uitleg": "klimt naar het belang."
+      "tekst": "Wat is voor jou belangrijk aan dat iedereen erbij is?",
+      "uitleg": "van gedrag naar waarde."
      },
      {
       "type": "bijna1",

@@ -1,7 +1,7 @@
-// Invloedrijk Communiceren App, versie 1.9.2
+// Invloedrijk Communiceren App, versie 1.9.3
 (function () {
   "use strict";
-  const APP_VERSIE = "1.9.2";
+  const APP_VERSIE = "1.9.3";
 
   const app = document.getElementById("app");
   const toastEl = document.getElementById("toast");

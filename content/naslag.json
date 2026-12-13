@@ -1,5 +1,5 @@
 {
- "versie": "1.2",
+ "versie": "1.5",
  "titel": "Naslag",
  "themas": [
   {
@@ -392,7 +392,7 @@
      "bron": "eigen model",
      "les": "1",
      "voorbeeld": {
-      "tekst": "‘Kan ik niet gewoon een vrije woensdag krijgen?’ is een verzoek. Belangmodelvraag: ‘Wat zou dat je opleveren?’ Door naar belang: ‘En als dat geregeld is, wat is er dan anders?’",
+      "tekst": "‘Kan ik niet gewoon een vrije woensdag krijgen?’ is een verzoek. Belangmodelvraag: ‘Wat zou dat je opleveren?’ Door naar belang: ‘Wat is daar voor jou belangrijk aan?’",
       "label": "Voorbeeld uit les 1"
      }
     },
@@ -492,6 +492,38 @@
      "voorbeeld": {
       "tekst": "Na een stilte zegt de coördinator: ‘Eigenlijk… twee van die docenten zouden zelf liever op woensdag bij ons staan.’ Dat ene antwoord veranderde het hele voorstel.",
       "label": "Voorbeeld uit les 3"
+     }
+    },
+    {
+     "term": "De ui: gedrag, betekenis, waarde",
+     "kern": "Een antwoord heeft drie lagen: gedrag (wat iemand vraagt of doet), betekenis (hoe hij het ervaart) en waarde (wat hij wil bereiken of beschermen). Je vraagt laag voor laag door en stopt bij de waarde.",
+     "punten": [
+      "Kies je vraag op het antwoord dat je net kreeg: zit dat nog in gedrag, in betekenis of al bij de waarde?",
+      "Gedrag hoor je aan ‘dan kan ik …’ met weer een handeling; betekenis aan ervaring en effect; waarde aan een woord waar niets meer onder hoeft: rust, zekerheid, grip, erkenning.",
+      "Bij de waarde stop je: samenvatten in het woord van de ander en controleren. Daarna naar oplossingen.",
+      "‘Waarom’ is de naam van de laag, niet het woord in je vraag."
+     ],
+     "bron": "Subconscious Impact (wat-hoe-waarom); eigen model",
+     "les": "1",
+     "voorbeeld": {
+      "label": "Voorbeeld uit les 1",
+      "tekst": "‘Kun je mijn lessen op dinsdag achter elkaar zetten?’ (gedrag) → ‘Wat zou dat je opleveren?’ → ‘Dan kan ik woensdag thuis aan mijn module werken.’ (nog gedrag) → ‘Wat is voor jou belangrijk aan die dag thuis?’ → ‘Dat ik die module eindelijk zonder onderbreking goed neerzet.’ (waarde)"
+     }
+    },
+    {
+     "term": "Vragen van betekenis naar waarde",
+     "kern": "Na de belangmodelvraag kies je de vervolgvraag naar wat de ander net zei: naar wat hij wil bereiken, naar wat hij wil beschermen, of je haalt middel en belang uit elkaar.",
+     "punten": [
+      "Bereiken: ‘Wat is voor jou belangrijk aan [zijn woorden]?’ ‘Waar gaat het je uiteindelijk om?’",
+      "Beschermen: ‘Wat wil je daarmee voorkomen?’ ‘Wat staat er voor je op het spel?’",
+      "Loskoppelen: ‘Als het iets anders wordt dat hetzelfde oplevert, wat moet het dan opleveren?’",
+      "Zwak: ‘Wat is er dan anders?’ Dat vraagt naar de nieuwe situatie en levert weer gedrag op."
+     ],
+     "bron": "eigen model (Vragenarsenaal v1.0)",
+     "les": "1",
+     "voorbeeld": {
+      "label": "Voorbeeld uit les 1",
+      "tekst": "‘Dan kan ik mijn team nog bijsturen voordat het definitief is.’ Sterk: ‘Wat wil je met dat bijsturen voorkomen?’ Zwak: ‘En als je kunt bijsturen, wat is er dan anders?’"
      }
     }
    ]
@@ -1000,20 +1032,867 @@
    ]
   },
   {
-   "id": "si-positie",
-   "titel": "Pulltechnieken: in positie komen",
-   "intro": "Subconscious Impact. De scope van de ander verkennen tot die ervaart: jij snapt mij (niveau 3).",
+   "id": "si-taalpatronen",
+   "titel": "Taalpatronen (Subconscious Impact)",
+   "intro": "Alle pulltechnieken uit de Practitioner en de Master op alfabet, met de voorbeeldzinnen van de sheets.",
    "kaarten": [
     {
-     "term": "Push en pull, de 22 pulltechnieken",
-     "kern": "Push is vertellen, uitleggen, onderbouwen en adviseren vanuit je eigen scope; dat zet het defensiemechanisme van het ego aan. Pull zet het perspectief van de ander centraal en bereikt zo het onbewuste brein.",
-     "bron": "Subconscious Impact · Practitioner dag 1, Master dag 4",
+     "term": "Bringing in",
+     "kern": "Je bepaalt wie als volgende het woord heeft. Je neemt hiermee regie en creëert onbewust een beeld van leiderschap en onbaatzuchtigheid in de groep.",
+     "bron": "Subconscious Impact · Master dag 4",
      "punten": [
-      "Practitioner: 1 Regievraag · 2 Doorvraag · 3 Support · 4 Tussentijdse samenvatting · 5 Checkvraag · 6 Draaivraag · 7 Trigger · 8 Voorstel",
-      "9 Directieve opdracht · 10 Onteigeningsvraag · 11 Compliment · 12 What if-vraag · 13 Giving feelings · 14 Wederkerigheid · 15 Podiumvraag",
-      "Master: 16 Common ground · 17 Exposure · 18 Uitzonderen · 19 Bringing in · 20 Building · 21 Essentievraag · 22 Doelvraag",
-      "De volledige set telt 35 technieken; welke de nummers 23–35 zijn, staat niet op deze sheets."
+      "Gebruik het om alle perspectieven op te halen, om gelijken aan het woord te laten (scepticisme) en om deelnemers op elkaars perspectief te laten reageren.",
+      "Komt voor in combinatie: Bringing in + checkvraag of regievraag; Voorstel → regievraag + bringing in."
+     ],
+     "voorbeelden": [
+      "“Linda, hoe kijk jij hier naar?”",
+      "“Is het een idee dat we eens luisteren naar wat Milan hier van vindt?”",
+      "“Achmed, wat is jouw beeld van de situatie?”",
+      "“Liset, wat zijn jouw eerste gedachten hierbij?”",
+      "“Marcel, hoe kijk jij naar wat Linda zegt? Wat betekent dit volgens jou voor de slagingskans van dit project?”",
+      "“Linda, hoe is het voor jou om van Achmed te horen dat dit toch echt gaat gebeuren?”",
+      "“Piet, hoe sta je erin?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Sanne, jij roostert de minor; hoe kijk jij naar dit voorstel?”"
+     }
+    },
+    {
+     "term": "Building",
+     "kern": "Samen kom je tot een oplossing die je alleen niet had kunnen bedenken. Vat het idee van de ander kort samen of geef support en borduur voort met ‘en’, gevolgd door een nieuw inzicht of een pull naar ‘meer’. Check steeds hoe het nieuwe stukje bijdraagt aan het doel.",
+     "bron": "Subconscious Impact · Master dag 4",
+     "punten": [
+      "Spelregels: geen kritiek, support op ideeën van de ander, bouw aan met ‘en’, check de bijdrage aan het doel, vat regelmatig samen.",
+      "Trek een dood moment vlot met common ground of bringing in; houd de samenwerking ++.",
+      "Komt voor in combinatie: Support of samenvatting + ‘en’."
+     ],
+     "zin": "Support of samenvatting + “En…”",
+     "voorbeelden": [
+      "“We willen allebei iets doen met mobiliteit. En het vervoeren van mensen. En daar heel veel geld aan overhouden…”",
+      "“Als we nou eens een taxibedrijf maken met 0 taxi’s…?”",
+      "“Ja, gaaf. En wat als we het mogelijk maken voor iedereen om van onze niet-bestaande taxi’s gebruik te maken?”",
+      "“Dat zouden we kunnen doen met een platform.”",
+      "“Mooi. En als we het goed doen, worden we het grootste taxibedrijf ter wereld.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Ja, de tentamens in week 9. En als we de herkansingen dan meteen in week 10 zetten, hebben docenten één nakijkperiode.”"
+     }
+    },
+    {
+     "term": "Checkvraag",
+     "kern": "Een gesloten vraag die begint met ‘Klopt het dat…?’. Je gebruikt hem om één ding zeker te weten, of om de ander bewust te maken van zijn eigen gedrag door als toevallige passant de feiten te checken. Je oordeelt niet; de ander hoort zelf wat hij vraagt.",
+     "bron": "Subconscious Impact · Practitioner dag 2",
+     "punten": [
+      "Eén ding per checkvraag.",
+      "Challenge: stel vandaag tien checkvragen.",
+      "Als toevallige passant: stapel twee checkvragen; de tweede maakt het gevolg zichtbaar.",
+      "Komt voor in combinatie: Samenvatting + ‘Klopt dat?’; Twee checkvragen gestapeld; Samenvatting of checkvraag + onteigeningsvraag; Checkvraag + samenvatting + regievraag naar de toekomst; Bringing in + checkvraag of regievraag."
+     ],
+     "zin": "“Klopt het dat…?”",
+     "voorbeelden": [
+      "“Klopt het dat het belangrijk is voor jou om betekenisvol werk te doen?”",
+      "“Klopt het dat je energie krijgt wanneer je anderen écht bereikt?”",
+      "Toevallige passant: “Klopt het dat dit project in jouw optiek voorrang moet krijgen? En klopt het ook dat dat betekent dat je eigenlijk verlangt dat ik mijn huidige werk stilleg om dit project voorrang te geven?”",
+      "“Klopt het dat dit project een paar maanden loopt en dat je het nu voor het eerst met mij deelt?”",
+      "“Klopt het dat je me vraagt om aan de slag te gaan met een advies waarvan de kaders nog ontbreken?”",
+      "“Klopt het dat je me om advies vraagt waar je eigenlijk al een oplossing in je hoofd hebt?”",
+      "“Klopt het dat we gezamenlijk hebben gekozen voor prioriteit x? En klopt het dat jij afgelopen week zelf prioriteit hebt gegeven aan onderwerp y?”",
+      "“Klopt het dat je ons mandaat hebt gegeven om hier een beslissing in te nemen? En klopt het ook dat je ons besluit nu toch wilt wijzigen?”",
+      "“Achmed, klopt het dat je zojuist aangeeft dat we ondanks de beperkte tijd toch de tijdslijnen vasthouden?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Klopt het dat het je vooral om de reistijd gaat, en minder om het aantal lesdagen?”"
+     }
+    },
+    {
+     "term": "Common ground",
+     "kern": "Je benoemt gezamenlijke inzichten, standpunten en belangen. Twee voorwaarden: je praat in de wij-vorm (wij is iedereen in de ruimte), en de common ground geldt voor iedereen.",
+     "bron": "Subconscious Impact · Master dag 1, Master dag 4",
+     "punten": [
+      "Aanscherpen: geldt hij echt voor iedereen? Hoe weet je dat? Positief of negatief geformuleerd? Voor nu of voor de toekomst?",
+      "Gebruik hem om een dood moment vlot te trekken en om bij weerstand gezamenlijkheid te maken (niveau 4).",
+      "Komt voor in combinatie: Common ground + support."
+     ],
+     "voorbeelden": [
+      "“We zijn het niet helemaal eens over de werktijden. Maar ik zie iets wat we allemaal delen. We willen allemaal de werkgelegenheid op deze locatie behouden.”",
+      "“We realiseren ons allemaal dat onze omzet voor een groot deel afhankelijk is van deze site.”",
+      "“Niemand is gelukkig met de huidige gang van zaken.”",
+      "“We zijn het erover eens dat we tijdens deze vergadering een oplossing gaan vinden voor het probleem.”",
+      "“We zijn het niet helemaal eens over de timing. Maar ik zie iets wat we allemaal delen. We willen allemaal zorgen voor een oplossing die naadloos aansluit bij de bestaande processen.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“We zijn het niet eens over de vrijdagmiddag. Maar we willen allemaal dat studenten geen tussenuren van drie uur hebben.”"
+     }
+    },
+    {
+     "term": "Compliment",
+     "kern": "Op de sheets staat het compliment in de lijst van Practitioner-technieken en als tip bij spreken voor een groep (compliment aan het publiek). Een uitleg of voorbeeldzin staat er niet bij.",
+     "bron": "Subconscious Impact · Master dag 1, Practitioner dag 4",
+     "voorbeelden": [
+      "Leo-casus (daar gelabeld als support): “Wat fantastisch dat ieder van jullie volledig prioriteit heeft gegeven aan deze meeting die we op de valreep hebben ingeschoten.”",
+      "Eigen: “Knap hoe snel jullie de vervangers voor de herkansingen geregeld hebben.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden (sheet en eigen)",
+     "punten": []
+    },
+    {
+     "term": "Directieve opdracht",
+     "kern": "Een opdracht onder de waarnemingsdrempel waarmee je de ander aan het werk zet. Zijn onbewuste registreert gelijkwaardigheid. Drie elementen: gebiedende wijs, geen argumenten, en de ander moet iets voor jou doen.",
+     "bron": "Subconscious Impact · Practitioner dag 4",
+     "punten": [
+      "Gebruik bij dominantie of als iemand zich boven je plaatst (cognitieve dissonantiereductie).",
+      "Klein en vanzelfsprekend houden: ‘even’, ‘eens’."
+     ],
+     "voorbeelden": [
+      "Praktisch: “Laat me eens zien waar we gaan zitten.” · “Draai het beeldscherm eens naar me toe.” · “Ga eerst eens even zitten.” · “Pak even een kop koffie.” · “Doe het raam even dicht.” · “Geef me je pen even.” · “Schrijf mijn telefoonnummer eens op.” · “Stel je eerst eens even voor.”",
+      "Mentaal: “Zet nog eens kort uiteen wat nu je exacte vraag is.” · “Beeld je het volgende eens in.” · “Verplaats je eens in mijn situatie.” · “Vat eens kort samen wat nu je belangrijkste bezwaar is.” · “Geef me even bedenktijd.” · “Vertel me eens wat je het meest dwars zit.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "Directeur die binnenstormt: “Pak even een stoel. Zet eens kort uiteen welke vakken precies moeten schuiven.”"
+     }
+    },
+    {
+     "term": "Doelvraag",
+     "kern": "Een regievraag naar de toekomst in de wij-vorm, die de discussie dichter bij het gezamenlijke doel brengt.",
+     "bron": "Subconscious Impact · Master dag 4",
+     "punten": [
+      "Werkt via gedeelde visie, future framing en collectieve identiteit.",
+      "Vaak direct na een essentievraag: ‘Dat wetende, wat hebben we nu nodig…?’",
+      "Komt voor in combinatie: Essentievraag → doelvraag."
+     ],
+     "voorbeelden": [
+      "“In hoeverre zijn we nu in staat om een besluit te nemen?”",
+      "“Wat is er nu nodig om nu te gaan handelen?”",
+      "“Welke afweging willen we nog maken?”",
+      "“Wie willen we nog horen voordat we overgaan tot actie?”",
+      "“Wat gaat ervoor zorgen dat we nu het besluit kunnen nemen?”",
+      "“Dat wetende, wat hebben we nu nodig om een besluit te nemen over wat we gaan doen?”",
+      "“Wat hebben we met elkaar nodig om deze verandering echt van iedereen te laten worden, in plaats van iets dat alleen wordt ‘uitgerold’?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Wat hebben we nog nodig om vandaag te kiezen tussen de twee roostervarianten?”"
+     }
+    },
+    {
+     "term": "Doorvraag",
+     "kern": "Met de doorvraag onderzoek je een diepere laag van de belevingswereld. Doorvragen is zeldzaam voor het onbewuste brein van de ander; het registreert interesse, en sympathie en invloed nemen toe.",
+     "bron": "Subconscious Impact · Practitioner dag 1",
+     "punten": [
+      "Challenge: vraag minstens één keer door voordat je antwoord geeft op een vraag.",
+      "Vraag oordeelvrij door bij iemand met een ander idee, net zolang tot je goud vindt.",
+      "Komt voor in combinatie: Support + vraag; Draaivraag of what if → doorvraag, support, samenvatting; Trigger + regievraag + doorvraag."
+     ],
+     "voorbeelden": [
+      "“Hoe moet ik dat voor me zien?”",
+      "“Wat bedoel je daar precies mee?”",
+      "“Hoe is dat voor jou?”",
+      "“Wat betekent dat voor jou persoonlijk?”",
+      "“Hoe ga je daarmee om?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "Docent: “Die tussenuren zijn niet te doen.” Jij: “Hoe moet ik dat voor me zien, op zo’n dag?”"
+     }
+    },
+    {
+     "term": "Draaivraag",
+     "kern": "Met een draaivraag laat je de ander (als er voldoende vertrouwen is) denken en praten over een nieuw inzicht dat nog niet in zijn gedachten voorkwam. Je draait de blik naar de kant die hij niet ziet.",
+     "bron": "Subconscious Impact · Practitioner dag 2",
+     "punten": [
+      "Ziet iemand alles zonnig in? Vraag naar nadelen, risico’s, valkuilen.",
+      "Ziet iemand alles somber in? Vraag naar voordelen, kansen, mogelijkheden.",
+      "Van ‘Dit is de enige oplossing’ naar ‘Het is prima om alternatieven te verkennen’.",
+      "Komt voor in combinatie: Draaivraag of what if → doorvraag, support, samenvatting."
+     ],
+     "voorbeelden": [
+      "Zonnig: “Wat zijn de nadelen van <@>?” · “Wat zijn de risico’s van <@>?” · “Welke valkuilen zie je aan <@>?” · “Wat zou er mis kunnen gaan?” · “Welke beren zie je op de weg?”",
+      "Somber: “Wat zijn de voordelen van <@>?” · “Wat zijn de kansen van <@>?” · “Welke extra mogelijkheden zie je aan <@>?” · “Wat zou er mee kunnen vallen?” · “Wat zou het plezierig en fijn maken?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "Teamleider die alles in één dag wil proppen: “Welke beren zie je op de weg als de herkansingen ook in die week vallen?”"
+     }
+    },
+    {
+     "term": "Draaivraag: 24 handige vragen",
+     "kern": "Kant-en-klare draaivragen voor plannen, voorstellen en besluiten.",
+     "bron": "Subconscious Impact · Practitioner dag 2",
+     "voorbeelden": [
+      "Als we dit toch zo gaan doen, wat zou er dan mis kunnen gaan?",
+      "Als we ons 100% focussen op deze aanpak, welke kansen laten we dan liggen?",
+      "Als we besluiten om nu niks te doen, wat zal het effect daarvan zijn?",
+      "Hoe zouden <stakeholders> ook op dit voorstel kunnen reageren?",
+      "Hoe zouden <medewerkers/klanten> deze zet ook kunnen interpreteren?",
+      "Hoe lang kunnen we in de huidige situatie nog zonder problemen doorgaan?",
+      "In hoeverre past dit plan in onze strategie/beleid/visie?",
+      "Welke bestaande afspraken overtreden we als we dit zo gaan aanpakken?",
+      "De kortetermijneffecten zijn interessant. Wat zijn de effecten op de lange termijn?",
+      "Hoe willen we omgaan met het precedent dat we hiermee scheppen?",
+      "Wie mogen ze aanspreken op de gevolgen van dit besluit?",
+      "Welke juridische consequenties brengt dit met zich mee?",
+      "Welk budget gaan we hiervoor gebruiken / wat gaan we niet doen?",
+      "Welke andere positieve bij-effecten zie je?",
+      "Welke andere risico’s zie je?",
+      "Stel dat je er toch eentje moet noemen, welke is dat dan?",
+      "Wat zou <de OR> ervan vinden? Wat is waarschijnlijk hun eerste reactie?",
+      "Welke partij zou verheugd / misnoegd zijn over dit plan?",
+      "Wie zal een grote fan zijn van deze aanpak? En wat is het positieve gevolg hiervan?",
+      "Hoe vaak is dit al succesvol geïmplementeerd? Wat heeft dat opgeleverd?",
+      "Wat zou er gebeuren als we dit niet gaan doen?",
+      "Wat zou het voor je betekenen als het wél lukt? Hoe zou dat voelen?",
+      "Wat zou het voor je betekenen als het niet slaagt? Wat is dan je plan B?",
+      "Als ik nog een draaivraag stel, hoe enthousiast word je dan? ☺"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "punten": []
+    },
+    {
+     "term": "Essentievraag",
+     "kern": "Er is altijd een essentie. Vaak verzanden we in deeldiscussies (‘als we dit oplossen, zijn we er’). De essentievraag brengt de gedachten naar de essentie en dwingt anderen na te denken over wat echt belangrijk is.",
+     "bron": "Subconscious Impact · Master dag 4",
+     "punten": [
+      "Werkt via convergent denken, doeloriëntatie en betekenisgeving, framing en herstructurering.",
+      "Komt voor in combinatie: Essentievraag → doelvraag."
+     ],
+     "voorbeelden": [
+      "“Als we even uitzoomen: waar gaat het dan eigenlijk allemaal om? Waar doen we het voor?”",
+      "“Wat is het belangrijkste doel van deze transformatie voor onze organisatie?”",
+      "“Wat is voor ons het allerbelangrijkste doel van dit project?”",
+      "“Wat is precies de kern van de klacht / behoefte / vraag / missie?”",
+      "“Als we alle termen en plannen even loslaten: wat proberen we met deze cultuurverandering in de kern te herstellen, versterken of mogelijk te maken tussen mensen?”",
+      "“Wat maakt deze verandering voor ons zo belangrijk dat het de moeite waard is om samen door de weerstand heen te gaan?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Als we even uitzoomen: waar moet een goed rooster voor onze studenten eigenlijk voor zorgen?”"
+     }
+    },
+    {
+     "term": "Exposure",
+     "kern": "Je geeft meer informatie over jezelf (leven, privéleven, ervaringen, hobby’s) op een professionele manier, in hetzelfde tempo als je gesprekspartner. Het helpt een intieme en open sfeer te creëren.",
+     "bron": "Subconscious Impact · Master dag 2",
+     "punten": [
+      "Werkt via sociale binding, wederkerigheid, vertrouwen en de sociale norm van tempo.",
+      "Heb er een zakelijke en een privé paraat.",
+      "Komt voor in combinatie: Exposure + trigger."
+     ],
+     "voorbeelden": [
+      "“Je verwacht het misschien niet. Maar elke keer als ik mag spreken voor een groep van meer dan 50 mensen doe ik voorafgaand altijd even een power-stand op de wc. Dat geeft me echt een krachtig gevoel.”",
+      "“Wat ik nooit had verwacht is dat mijn puzzelliefde als kind mij nu zou helpen in mijn werk. … Later ontdekte ik dat diezelfde nieuwsgierigheid en probleemoplossend vermogen me heel erg helpen.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Ik merk zelf dat ik het rooster soms ’s avonds nog in mijn hoofd zit te puzzelen. Dat herken je misschien.”"
+     }
+    },
+    {
+     "term": "Giving feelings",
+     "kern": "Op de sheets alleen genoemd: in de lijst van Practitioner-technieken en als tip bij spreken voor een groep, met als toelichting ‘hoe voelt het voor jou?’. Je benoemt hoe iets voor jou voelt of nodigt de ander uit dat te doen.",
+     "bron": "Subconscious Impact · Master dag 1, Practitioner dag 4",
+     "voorbeelden": [
+      "Sheet, bij respect voor de emotievoorkeur: “Ik voel me er bezwaard over om het hierover met je te moeten hebben…”",
+      "Eigen: “Ik vind het eerlijk gezegd vervelend dat dit nu pas op tafel komt. Hoe voelt het voor jou?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden (sheet en eigen)",
+     "punten": []
+    },
+    {
+     "term": "Ja, het is zo – en tegelijkertijd",
+     "kern": "Twee waarheden naast elkaar zetten in plaats van tegen elkaar: je erkent het ene perspectief volledig en voegt het andere toe. Zo vat je ook een groep met tegengestelde meningen samen.",
+     "bron": "Subconscious Impact · Master dag 4",
+     "zin": "“Ja, het is zo dat [x]. En het is tegelijkertijd ook zo dat [y].”",
+     "voorbeelden": [
+      "“Ja, het is zo! Dat paardenbloemen een voedselbron zijn voor bijen en vee. En het is tegelijkertijd ook zo dat paardenbloemen de kwaliteit van het hooi verminderen.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Ja, het is zo dat een compact rooster docenten reistijd scheelt. En het is tegelijkertijd ook zo dat studenten dan lange dagen maken.”"
+     },
+     "punten": [
+      "Komt voor in combinatie: Samenvatting met ‘tegelijkertijd’ → regievraag of voorstel."
      ]
+    },
+    {
+     "term": "Onteigeningsvraag",
+     "kern": "Een open vraag waarbij duidelijk is dat je de verantwoordelijkheid voor het probleem dat de ander signaleert bij hem of haar laat. Zo komt de aap niet op jouw schouder.",
+     "bron": "Subconscious Impact · Practitioner dag 3, Practitioner dag 4, Master dag 4",
+     "punten": [
+      "Ook voor irrationele weerstand in een groep (‘we hebben al zoveel reorganisaties gehad’): checkvraag of samenvatting, dan onteigeningsvraag.",
+      "Komt voor in combinatie: Samenvatting of checkvraag + onteigeningsvraag."
+     ],
+     "voorbeelden": [
+      "“Welk punt wil je eigenlijk maken?”",
+      "“Wat is precies je vraag?”",
+      "“Wat wil je hiermee doen?”",
+      "“Nu je dit zo hebt uitgesproken, hoe wil je hier mee omgaan?”",
+      "“Hoe kan je ervoor zorgen dat deze bespreking toch nuttig/aangenaam is voor jou?”",
+      "“Hoe wil je ervoor zorgen dat we toch constructief met elkaar samenwerken?”",
+      "“Hoe relateert dit aan vandaag voor jou? Wat wil je hier nu mee doen?”",
+      "“Klopt het dat jullie het nog niet eens zijn over de vervolgstap? Hoe komen jullie tot een besluit hierover?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Je zegt dat je team overbelast raakt door dit rooster. Wat wil je daar zelf in je team mee doen?”"
+     }
+    },
+    {
+     "term": "Podiumvraag",
+     "kern": "Een open vraag die uitsluitend tot doel heeft de ander een podium te bieden om zijn standpunt voor het voetlicht te brengen. De weerstandballon loopt versneld leeg; de ander voelt zich ultiem gehoord en staat daarna open voor jouw regie. Zo ga je van niveau 0 (vijand) naar niveau 1 of hoger.",
+     "bron": "Subconscious Impact · Practitioner dag 4, Master dag 4",
+     "punten": [
+      "Combineer met support, en vat daarna samen.",
+      "Je vraagt naar ‘nog meer’ bezwaren: je verdedigt je voorstel niet.",
+      "Komt voor in combinatie: Podiumvraag + support → samenvatting → voorstel."
+     ],
+     "zin": "<support> + “Wat … nog meer …?”",
+     "voorbeelden": [
+      "“In welke dingen vind je nog meer dat mijn voorstel te kort schiet?”",
+      "“Welke nadelen zie je nog meer in mijn voorstel?”",
+      "“Welke bijkomende risico’s zie je waar ik niet op heb geanticipeerd?”",
+      "“Welke negatieve financiële consequenties zie je?”",
+      "“In welke dingen vind je nog meer dat de nieuwe aanpak te kort schiet?”",
+      "“Welke dingen vind je nog meer hinderlijk?”",
+      "“Wat valt er nog meer tegen aan het nieuwe systeem/nieuwe werkwijze?”",
+      "“Wat vind je nog meer een tekortkoming van …?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Ik hoor het. Wat vind je nog meer onhandig aan het nieuwe roostersysteem?”"
+     }
+    },
+    {
+     "term": "Push en pull",
+     "kern": "Push de grens, regel of afspraak kort, met geen of zo min mogelijk argumenten. Haal daarna direct een reactie op, zodat de boodschap verwerkt wordt met pull.",
+     "bron": "Subconscious Impact · Practitioner dag 3",
+     "punten": [
+      "Argumenten geven het ego iets om tegen te vechten; een korte push met directe pull niet.",
+      "Gebruik bij een harde grens: trigger, push, regievraag of onteigeningsvraag.",
+      "Komt voor in combinatie: Trigger + korte push + pullvraag."
+     ],
+     "zin": "Trigger → korte push → pullvraag",
+     "voorbeelden": [
+      "“Je gaat het volgende vast niet leuk vinden om te horen… Je bent een grens over gegaan. Dit is de laatste waarschuwing. Nog zo’n actie en [maatregel]. Hoe is het om dat te horen?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Je schrikt wellicht van wat ik nu ga zeggen… Wijzigingen na vrijdag 12.00 uur neem ik niet meer mee. Hoe is het om dat te horen?”"
+     }
+    },
+    {
+     "term": "Regievraag",
+     "kern": "Een open vraag waarmee je regisseert waar de ander over gaat denken en praten. Het onbewuste van de ander registreert interesse, de sympathie neemt toe en je legt de basis voor invloed.",
+     "bron": "Subconscious Impact · Practitioner dag 1",
+     "punten": [
+      "De meest basale pulltechniek.",
+      "Later in het gesprek ook de vraag naar de toekomst: ‘Hoe wil je dit nu aanpakken?’",
+      "Komt voor in combinatie: Support + vraag; Samenvatting → trigger → voorstel; Samenvatting met ‘tegelijkertijd’ → regievraag of voorstel; Bringing in + checkvraag of regievraag; Voorstel → regievraag + bringing in; Trigger + regievraag + doorvraag."
+     ],
+     "voorbeelden": [
+      "Algemeen: “Waar ben je op dit moment het meest mee bezig?”",
+      "“Wat heeft jouw aandacht momenteel?”",
+      "Onderwerpspecifiek: “Hoe kijk je aan tegen <@>?”",
+      "“Wat is jouw visie op <@>?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Hoe kijk jij aan tegen het blokrooster van volgend jaar?”"
+     }
+    },
+    {
+     "term": "Regievraag naar de toekomst",
+     "kern": "Van besluit naar actie: regievragen die het nieuwe inzicht laten realiseren en de ander eigenaar maken van de vervolgstap.",
+     "bron": "Subconscious Impact · Practitioner dag 2",
+     "voorbeelden": [
+      "“Wat zie je als jouw rol hierin?”",
+      "“Wat zou je hierin kunnen/willen doen?”",
+      "“Wat spreken we hierover af?”",
+      "“Hoe krijgt dit een vervolg?”",
+      "“Wat is de volgende actie die we met elkaar afspreken?”",
+      "“Wat heeft ieder van ons op dat moment dan gedaan/opgeleverd?”",
+      "“Wat is daarvoor nodig?”",
+      "“Hoe zou je dat kunnen bereiken?”",
+      "“Wat heb je daarvoor nodig?”",
+      "“Wat is een eerste kleine stap?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "punten": [
+      "Komt voor in combinatie: Checkvraag + samenvatting + regievraag naar de toekomst."
+     ]
+    },
+    {
+     "term": "Support",
+     "kern": "Je ondersteunt de woorden van de ander met korte bevestigingen, ook tussen de uitspraken van de ander door. Het ego voelt zich gehoord, zonder dat jij inhoudelijk instemt.",
+     "bron": "Subconscious Impact · Practitioner dag 1",
+     "punten": [
+      "Combineer: <support> + vraag. Support is geen ‘ja, je hebt gelijk’.",
+      "Challenge: geef actief support wanneer je het niet met iemand eens bent.",
+      "Komt voor in combinatie: Support + vraag; Podiumvraag + support → samenvatting → voorstel; Support + samenvatting over B → trigger + voorstel over A; Draaivraag of what if → doorvraag, support, samenvatting; Support of samenvatting + ‘en’; Common ground + support."
+     ],
+     "voorbeelden": [
+      "“Ok.” · “Ja.” · “Helder.”",
+      "“Ik hoor wat je zegt.”",
+      "“Ik snap je.”",
+      "“Dat begrijp ik…”",
+      "“Dat kan ik me voorstellen!”",
+      "“Ik herken wat je zegt…”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Helder. En wat betekent dat voor je planning in blok 3?”"
+     }
+    },
+    {
+     "term": "Trigger",
+     "kern": "Een uitspraak die aankondigt wat er komt en nieuwsgierig maakt. Het draagvlak na een trigger is groot: de ander wil horen wat er volgt, ook als het een lastige boodschap is.",
+     "bron": "Subconscious Impact · Practitioner dag 3, Practitioner dag 4, Master dag 4",
+     "punten": [
+      "Voor een groep: maak de trigger lekker lang (bijvoorbeeld drie zinnen) en laat een pauze vallen voordat je met de kernboodschap komt.",
+      "Na een trigger volgt een voorstel of een korte push.",
+      "Komt voor in combinatie: Support + samenvatting over B → trigger + voorstel over A; Samenvatting → trigger → voorstel; Trigger + voorstel; Trigger + korte push + pullvraag; Trigger + regievraag + doorvraag; Exposure + trigger; Uitzonderen → trigger → voorstel."
+     ],
+     "voorbeelden": [
+      "“Ik heb nu waanzinnig nieuws voor je. Ik denk dat je er heel gelukkig van wordt.”",
+      "“Je verwacht het nooit, maar je gaat het denk ik leuk vinden.”",
+      "“Ik weet dat het een ongebruikelijke vraag is, maar ik stel hem toch.”",
+      "“Zal ik eens een geheimpje verklappen?”",
+      "“Er is nog één ding waar we het nog niet over hebben gehad.”",
+      "“Volgens mij vergeten we nog een heel belangrijk ding.”",
+      "“Ik heb iets heel belangrijks te vertellen, alleen ik weet niet zeker of dit het juiste moment is.”",
+      "“Ik wil geen spelbreker zijn, maar ik zou geen goede professional zijn als ik de volgende zorg niet zou uiten.”",
+      "“Ik heb dit nog nooit tegen iemand verteld, maar denk dat het bij jou wel veilig is.”",
+      "Lastige boodschap: “Ik heb nieuws voor je en ik vrees dat je het niet leuk vindt om te horen.”",
+      "“Ik weet dat het ongebruikelijk is om dit op deze manier te delen, maar ik doe het toch.”",
+      "“De manier waarop je dit doet roept slechts één reactie bij mij op, en het is geen positieve…”",
+      "“Je schrikt wellicht van de volgende boodschap…”",
+      "In overleg: “Dat is een valide punt. Voor nu ben ik alleen bang dat ik iets ga zeggen wat je niet wil horen…”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Ik wil geen spelbreker zijn, maar ik zou mijn werk niet goed doen als ik dit niet zou noemen: met deze wens past het rooster van blok 2 niet meer.”"
+     }
+    },
+    {
+     "term": "Tussentijdse samenvatting",
+     "kern": "Je vat de woorden van de ander samen zonder waardeoordeel. Daardoor voelt de ander zich begrepen. Met ‘Klopt dat?’ erachter wordt de ander zich bewust van je samenvatting en stijg je naar niveau 3: jij snapt mij.",
+     "bron": "Subconscious Impact · Practitioner dag 2",
+     "punten": [
+      "Challenge: vervang ‘dat snap ik’ en ‘dat begrijp ik’ door een korte samenvatting.",
+      "Twee kanten tegelijk: ‘Dus als ik je goed begrijp [x]. Tegelijkertijd [y]. Klopt dat?’",
+      "Voorkomt de egoknak van de laatste spreker voordat je zelf iets inbrengt.",
+      "Komt voor in combinatie: Samenvatting + ‘Klopt dat?’; Podiumvraag + support → samenvatting → voorstel; Support + samenvatting over B → trigger + voorstel over A; Samenvatting → trigger → voorstel; Draaivraag of what if → doorvraag, support, samenvatting; Samenvatting met ‘tegelijkertijd’ → regievraag of voorstel; Samenvatting of checkvraag + onteigeningsvraag; Checkvraag + samenvatting + regievraag naar de toekomst; Support of samenvatting + ‘en’."
+     ],
+     "zin": "“Dus als ik je goed begrijp… Klopt dat?”",
+     "voorbeelden": [
+      "“Wat ik je hoor zeggen is dat je digitalisering in de bouwsector een mooi plan vindt op papier, maar in de praktijk vind je het vaak te veel tijd kosten omdat je niet zo goed weet hoe zo’n app werkt. Klopt dat?”",
+      "“Ok, volgens mij hebben we verschillende beelden bij het teamuitje. Klopt dat?”",
+      "“Dus als ik je goed begrijp heb je dringendere prioriteiten (X) en onvrede over de organisatie door (Y), klopt dat?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Dus als ik je goed begrijp, wil je de maandag vrijhouden voor je promotieonderzoek, en tegelijkertijd wil je de practica niet op vrijdag. Klopt dat?”"
+     }
+    },
+    {
+     "term": "Uitzonderen",
+     "kern": "Je maakt de kern van je toegevoegde waarde duidelijk en geloofwaardig door te zeggen welke kwaliteiten je niet hebt (‘weg kunt geven’) en daarna wat je wél sterk maakt. Iemand die overal goed in is, is niet geloofwaardig.",
+     "bron": "Subconscious Impact · Master dag 2, Master dag 3",
+     "punten": [
+      "Niveau 3: uitzonderen op taken. Niveau 4: uitzonderen op talent.",
+      "Werkt via schaarste, authenticiteit, consistentie en paradox of choice.",
+      "Komt voor in combinatie: Uitzonderen → trigger → voorstel."
+     ],
+     "voorbeelden": [
+      "Niveau 3: “Echt mooie teksten schrijven is nooit mijn kracht geweest, ook sterk repeterend werk moet je niet bij mij neerleggen. Maar heb je strategische denkkracht nodig of iemand die zich volledig vastbijt in een uitdaging? Dan ben ik de juiste persoon.”",
+      "Niveau 4: “Ik vind het lastig om kwetsbaar te zijn en verschuil me snel achter een ‘ze staat haar mannetje wel’-masker. Snel verbinding maken en veiligheid creëren, dat is echt mijn talent.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Een mooie presentatie maken is niet mijn sterkste kant. Maar als er een puzzel ligt met 55 docenten en twintig lokalen, dan ben ik de juiste persoon.”"
+     }
+    },
+    {
+     "term": "Voorstel",
+     "kern": "Je stuurt de richting met één concrete optie, kort en zonder argumenten. Het werkt het best na een trigger of nadat de ander zich gehoord voelt.",
+     "bron": "Subconscious Impact · Practitioner dag 2, Practitioner dag 4, Master dag 4",
+     "punten": [
+      "Challenge: doe vandaag drie voorstellen zonder argumenten.",
+      "Voor een groep werkt het ook zonder plenair ‘ja, laten we dat doen’.",
+      "Voor introverte denkers in een groep: stel een rondje voor.",
+      "Komt voor in combinatie: Podiumvraag + support → samenvatting → voorstel; Support + samenvatting over B → trigger + voorstel over A; Samenvatting → trigger → voorstel; Trigger + voorstel; Samenvatting met ‘tegelijkertijd’ → regievraag of voorstel; Voorstel → regievraag + bringing in; Uitzonderen → trigger → voorstel."
+     ],
+     "voorbeelden": [
+      "“Ik stel voor dat…”",
+      "“Is het een idee dit onderwerp voor nu te parkeren? En dan stel ik voor dat we nog een laatste punt met elkaar bespreken wat we niet mogen vergeten…”",
+      "“Zullen we een rondje maken met de eerste ideeën?”",
+      "“Zullen we een klein rondje doen?”",
+      "“Is het een idee dat we gaan …?”",
+      "“Mijn voorstel is om alle niet-primaire processen af te stoten.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Ik stel voor dat we de practica naar dinsdagmiddag verplaatsen.”"
+     }
+    },
+    {
+     "term": "Wederkerigheid",
+     "kern": "Het onbewuste brein ziet samenwerken als: allebei inspanning leveren. Zorg dat jullie beide iets doen rond het vraagstuk, de actie of het plan. Neem je iets op je, vraag dan direct iets terug.",
+     "bron": "Subconscious Impact · Practitioner dag 4",
+     "voorbeelden": [
+      "“Ik zoek dat voor je uit. Regel jij dan de vervolgmeeting?”",
+      "“Is het een idee dat ik uitzoek hoe dit wettelijk geregeld is en dat jij me het verslag stuurt van jullie eerste meeting?”",
+      "“Tuurlijk, ga ik direct oppakken. Zet jij dit onderwerp op de agenda van de volgende vergadering?”",
+      "“Goed plan! Zal ik vast Farah en Pierre op de hoogte brengen van onze ideeën? Peil jij vast de eerste reacties bij de directie?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Ik kijk of er een lokaal vrij is op donderdag. Vraag jij de twee collega’s of zij kunnen ruilen?”"
+     },
+     "punten": []
+    },
+    {
+     "term": "What if-vraag",
+     "kern": "Met deze vraag ga je voorbij het stopbord van de ander: de grens van zijn normale denkpatroon over een onderwerp. Je biedt een nieuwe ervaring aan die tot dan toe niet tot dat denkpatroon behoorde.",
+     "bron": "Subconscious Impact · Practitioner dag 2",
+     "punten": [
+      "Deel 1: breng de gedachten met een korte ‘Stel dat…’ naar een risico waar de ander liever niet aan denkt.",
+      "Deel 2: kleur het nieuwe denkgebied direct in met open vragen over dat scenario.",
+      "Werkt ook voor een zaal: vergroot het denkbereik van iedereen.",
+      "Komt voor in combinatie: Samenvatting → trigger → voorstel; Draaivraag of what if → doorvraag, support, samenvatting."
+     ],
+     "zin": "“Stel dat… Wat zou dat betekenen voor…?”",
+     "voorbeelden": [
+      "“Stel dat er nou toch weerstand komt… Wat zou dat betekenen voor …?”",
+      "“Stel je voor dat…, wat zou daar het gevolg van zijn?”",
+      "“Stel dat we de resterende tijd besteden aan [ander onderwerp]. Hoe zou dat zijn voor jou/jullie?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets",
+     "voorbeeld": {
+      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
+      "tekst": "“Stel dat twee docenten in die week tegelijk ziek zijn… Wat betekent dat dan voor de toetsen?”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "si-combinaties",
+   "titel": "Combinaties van taalpatronen (Subconscious Impact)",
+   "intro": "Volgordes van taalpatronen zoals de sheets ze laten zien: welke patronen je na elkaar inzet, wanneer, en hoe dat klinkt.",
+   "kaarten": [
+    {
+     "term": "Support + vraag",
+     "kern": "Zet een korte support vóór je vraag. Het ego voelt zich eerst gehoord en beantwoordt de vraag daarna opener. Zo verken je laag voor laag de scope.",
+     "bron": "Subconscious Impact · Practitioner dag 1",
+     "punten": [
+      "Wanneer: Scope verkennen, in positie komen.",
+      "Patronen: Support, Regievraag, Doorvraag"
+     ],
+     "voorbeelden": [
+      "“<support> + Wat vind je hiervan?”",
+      "“<support> + Waarom is dat zo belangrijk voor je?”",
+      "“<support> + Wat deed dat met je?”",
+      "“<support> + Hoe ging je daar vervolgens mee om?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Samenvatting + ‘Klopt dat?’",
+     "kern": "Sluit je samenvatting af met een checkvraag. Pas door ‘Klopt dat?’ wordt de ander zich bewust van je samenvatting, en stijg je naar niveau 3: jij snapt mij.",
+     "bron": "Subconscious Impact · Practitioner dag 2, Master dag 4",
+     "punten": [
+      "Wanneer: Na het verkennen, vóór je stuurt; ook om meningen in een groep vast te stellen.",
+      "Patronen: Tussentijdse samenvatting, Checkvraag"
+     ],
+     "voorbeelden": [
+      "“Dus als ik je goed begrijp… Klopt dat?”",
+      "“Ok, volgens mij hebben we verschillende beelden bij het teamuitje. Klopt dat?”",
+      "“Klopt het dat we een verschillend beeld hebben bij het uitje?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Podiumvraag + support → samenvatting → voorstel",
+     "kern": "Pull alle weerstand op tafel met podiumvragen en support, kom in positie met een samenvatting, en doe dan een voorstel waarmee je het gesprek verder brengt.",
+     "bron": "Subconscious Impact · Practitioner dag 4, Master dag 4",
+     "punten": [
+      "Wanneer: Weerstand of stelling nemen: van niveau 0 naar 3.",
+      "Patronen: Podiumvraag, Support, Tussentijdse samenvatting, Voorstel"
+     ],
+     "voorbeelden": [
+      "“Ik hoor het. Welke nadelen zie je nog meer in mijn voorstel?” … “Dus als ik je goed begrijp, maak je je vooral zorgen over [x] en [y]. Klopt dat?” … “Zullen we eerst [x] oplossen?”"
+     ],
+     "voorbeeldenLabel": "Voorbeeld van de opbouw (eigen formulering)"
+    },
+    {
+     "term": "Support + samenvatting over B → trigger + voorstel over A",
+     "kern": "Wil de ander over B praten en jij over A? Ga eerst mee met support en een samenvatting over B. Het ego voelt zich gehoord en laat de regie los. Stuur daarna met een trigger en een voorstel naar A.",
+     "bron": "Subconscious Impact · Practitioner dag 3",
+     "punten": [
+      "Wanneer: Regie nemen met behoud van sympathie.",
+      "Patronen: Support, Tussentijdse samenvatting, Trigger, Voorstel"
+     ],
+     "voorbeelden": [
+      "“Helder. Dus voor jou is B nu het belangrijkst, klopt dat? … Er is nog één ding waar we het nog niet over hebben gehad. Zullen we daar de laatste tien minuten aan besteden?”"
+     ],
+     "voorbeeldenLabel": "Voorbeeld van de opbouw (eigen formulering)"
+    },
+    {
+     "term": "Samenvatting → trigger → voorstel",
+     "kern": "Platform voor je (agenda)punt in een overleg. 1 Voorkom de egoknak van de laatste spreker met een samenvatting. 2 Creëer nieuwsgierigheid met een trigger. 3 Stuur met een voorstel, of met een korte push plus een regievraag of what if-vraag.",
+     "bron": "Subconscious Impact · Master dag 1, Master dag 4",
+     "punten": [
+      "Wanneer: Een onderwerp agenderen of het gesprek ombuigen.",
+      "Patronen: Tussentijdse samenvatting, Trigger, Voorstel, Regievraag, What if-vraag"
+     ],
+     "voorbeelden": [
+      "Samenvatting: “Wat ik je hoor zeggen is dat je digitalisering in de bouwsector een mooi plan vindt op papier, maar in de praktijk vind je het vaak te veel tijd kosten… Klopt dat?”",
+      "Trigger: “Dat is een valide punt. Voor nu ben ik alleen bang dat ik iets ga zeggen wat je niet wil horen…”",
+      "Voorstel: “Is het een idee dit onderwerp voor nu te parkeren? En dan stel ik voor dat we nog een laatste punt met elkaar bespreken…”",
+      "Of korte push + pull: “Hoe is dat voor jou/jullie?” · “Stel dat we de resterende tijd besteden aan [ander onderwerp]. Hoe zou dat zijn voor jou/jullie?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Trigger + voorstel",
+     "kern": "Na een trigger is het draagvlak groot. Gebruik dat moment voor een kort voorstel, zonder argumenten. Het alternatief aan het eind van een gesprek: trigger + regievraag naar de toekomst.",
+     "bron": "Subconscious Impact · Practitioner dag 2, Master dag 4, Master dag 5",
+     "punten": [
+      "Wanneer: Een gesprek afronden, je idee presenteren in een overleg.",
+      "Patronen: Trigger, Voorstel"
+     ],
+     "voorbeelden": [
+      "“Daarom ga ik iets zeggen wat niet iedereen leuk zal vinden. … Mijn voorstel is om alle niet-primaire processen af te stoten.”",
+      "“Er is nog één ding waar we het nog niet over hebben gehad. Ik stel voor dat …”"
+     ],
+     "voorbeeldenLabel": "Zinnen van de sheets"
+    },
+    {
+     "term": "Trigger + korte push + pullvraag",
+     "kern": "Kondig de lastige boodschap aan, push de grens of regel kort zonder argumenten, en haal direct een reactie op zodat de boodschap verwerkt wordt.",
+     "bron": "Subconscious Impact · Practitioner dag 3",
+     "punten": [
+      "Wanneer: Begrenzen, een harde grens of maatregel.",
+      "Patronen: Trigger, Push en pull"
+     ],
+     "voorbeelden": [
+      "“Je gaat het volgende vast niet leuk vinden om te horen… Je bent een grens over gegaan. Dit is de laatste waarschuwing. Nog zo’n actie en [maatregel]. Hoe is het om dat te horen?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Draaivraag of what if → doorvraag, support, samenvatting",
+     "kern": "Breng een nieuw inzicht in met een draaivraag of what if-vraag, en verdiep het daarna met doorvragen, support en een samenvatting. Zo ontstaan motivatie, urgentie en eigenaarschap.",
+     "bron": "Subconscious Impact · Practitioner dag 2, Master dag 1",
+     "punten": [
+      "Wanneer: Stap 2 van impact; stap 3 van feedforward.",
+      "Patronen: Draaivraag, What if-vraag, Doorvraag, Support, Tussentijdse samenvatting"
+     ],
+     "voorbeelden": [
+      "“Stel dat er nou toch weerstand komt… Wat zou dat betekenen voor …?” → “Hoe moet ik dat voor me zien?” → “Ok.” → “Dus als ik je goed begrijp…”"
+     ],
+     "voorbeeldenLabel": "Opbouw met zinnen van de sheets"
+    },
+    {
+     "term": "Samenvatting met ‘tegelijkertijd’ → regievraag of voorstel",
+     "kern": "Van nieuw denkbereik naar besluit. Vat beide kanten samen en kies dan: een regievraag (veel draagvlak, weinig sturing) of een voorstel (meer sturing, minder draagvlak).",
+     "bron": "Subconscious Impact · Practitioner dag 2",
+     "punten": [
+      "Wanneer: Stap 3 van impact.",
+      "Patronen: Tussentijdse samenvatting, Ja, het is zo – en tegelijkertijd, Regievraag, Voorstel"
+     ],
+     "voorbeelden": [
+      "“Dus als ik je goed begrijp [x]. Tegelijkertijd [y]. Klopt dat?” → “Hoe wil je dit nu aanpakken?”",
+      "“Dus als ik je goed begrijp [x]. Tegelijkertijd [y]. Klopt dat?” → “Zullen we het op deze manier aanpakken?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Twee checkvragen gestapeld",
+     "kern": "De eerste checkvraag legt een feit vast, de tweede maakt het gevolg of de tegenstrijdigheid zichtbaar. Als toevallige passant laat je de ander zelf horen wat hij vraagt.",
+     "bron": "Subconscious Impact · Practitioner dag 3, Practitioner dag 4",
+     "punten": [
+      "Wanneer: De ander bewust maken van zijn eigen gedrag; verantwoordelijkheid op de juiste plek.",
+      "Patronen: Checkvraag"
+     ],
+     "voorbeelden": [
+      "“Klopt het dat dit project in jouw optiek voorrang moet krijgen? En klopt het ook dat dat betekent dat je eigenlijk verlangt dat ik mijn huidige werk stilleg?”",
+      "“Klopt het dat je ons mandaat hebt gegeven om hier een beslissing in te nemen? En klopt het ook dat je ons besluit nu toch wilt wijzigen?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Samenvatting of checkvraag + onteigeningsvraag",
+     "kern": "Laat irrationele weerstand daar waar hij hoort. Vat samen of check wat je hoort, en leg met een onteigeningsvraag de verantwoordelijkheid terug bij de ander.",
+     "bron": "Subconscious Impact · Master dag 4",
+     "punten": [
+      "Wanneer: ‘We hebben al zoveel reorganisaties gehad’, ‘ik heb andere prioriteiten’.",
+      "Patronen: Tussentijdse samenvatting, Checkvraag, Onteigeningsvraag"
+     ],
+     "voorbeelden": [
+      "“Dus als ik je goed begrijp heb je dringendere prioriteiten (X) en onvrede over de organisatie door (Y), klopt dat? Hoe relateert dit aan vandaag voor jou? Wat wil je hier nu mee doen?”",
+      "“Klopt het dat jullie het nog niet eens zijn over de vervolgstap? Hoe komen jullie tot een besluit hierover?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Checkvraag + samenvatting + regievraag naar de toekomst",
+     "kern": "Pull vanuit Volwassene de ander naar Volwassene als hij vanuit Ouder of Kind reageert.",
+     "bron": "Subconscious Impact · Master dag 2",
+     "punten": [
+      "Wanneer: Emotie, kritiek of dwarsliggen; ongelijkwaardigheid.",
+      "Patronen: Checkvraag, Tussentijdse samenvatting, Regievraag naar de toekomst"
+     ],
+     "voorbeelden": [
+      "“Klopt het dat …? … Dus als ik je goed begrijp … Hoe voorkomen we dat we steeds in dit soort discussies terechtkomen met elkaar?”",
+      "“Wat is er voor nodig om deze situatie nu naar een goed einde te brengen?”"
+     ],
+     "voorbeeldenLabel": "Opbouw met zinnen van de sheets"
+    },
+    {
+     "term": "Essentievraag → doelvraag",
+     "kern": "Breng de groep eerst terug naar de kern, en daarna naar de volgende stap richting het gezamenlijke doel.",
+     "bron": "Subconscious Impact · Master dag 4",
+     "punten": [
+      "Wanneer: Een groep die verzandt in deeldiscussies; sturen op een besluit.",
+      "Patronen: Essentievraag, Doelvraag"
+     ],
+     "voorbeelden": [
+      "“Als we even uitzoomen: wat is het allerbelangrijkste voor ons om dit uitje te organiseren?” → “Dat wetende, wat hebben we nu nodig om een besluit te nemen over wat we gaan doen?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Bringing in + checkvraag of regievraag",
+     "kern": "Geef iemand het woord en laat hem reageren op het perspectief van een ander. Zo onderzoekt de groep elkaars standpunten in plaats van ze naast elkaar te zetten.",
+     "bron": "Subconscious Impact · Master dag 4",
+     "punten": [
+      "Wanneer: Stap 3 bij weerstand in de groep: de volledige groep betrekken.",
+      "Patronen: Bringing in, Checkvraag, Regievraag"
+     ],
+     "voorbeelden": [
+      "“Marcel, hoe kijk jij naar wat Linda zegt? Wat betekent dit volgens jou voor de slagingskans van dit project?”",
+      "“Achmed, klopt het dat je zojuist aangeeft dat we ondanks de beperkte tijd toch de tijdslijnen vasthouden?”",
+      "“Linda, hoe is het voor jou om van Achmed te horen dat dit toch echt gaat gebeuren?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Voorstel → regievraag + bringing in",
+     "kern": "Doe een voorstel en peil meteen hoe het valt: met een regievraag aan de groep en met bringing in bij wie nog niet sprak. Is niet iedereen het eens, vraag dan door op de afwijkende standpunten.",
+     "bron": "Subconscious Impact · Master dag 4",
+     "punten": [
+      "Wanneer: Draagvlak voor je standpunt; sturen op een besluit.",
+      "Patronen: Voorstel, Regievraag, Bringing in"
+     ],
+     "voorbeelden": [
+      "“Is het een idee dat we gaan …?” → “Hoe denk je erover?” → “Piet, hoe sta je erin?”",
+      "“Wat vind je daarvan?” · “Marcella, hoe kijk jij hiernaar?” · “Zullen we een rondje maken met de eerste ideeën?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Support of samenvatting + ‘en’",
+     "kern": "De kern van building: erken het idee van de ander met support of een korte samenvatting en bouw verder met ‘en’, gevolgd door een nieuw inzicht of een pull naar meer.",
+     "bron": "Subconscious Impact · Master dag 4",
+     "punten": [
+      "Wanneer: Samen een oplossing bedenken.",
+      "Patronen: Support, Tussentijdse samenvatting, Building"
+     ],
+     "voorbeelden": [
+      "“Ja, gaaf. En wat als we het mogelijk maken voor iedereen om van onze niet-bestaande taxi’s gebruik te maken?”",
+      "“Mooi. En als we het goed doen, worden we het grootste taxibedrijf ter wereld.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Common ground + support",
+     "kern": "Open een groepsgesprek met wat iedereen deelt en erken de inzet van de aanwezigen. De groep voelt zich één, en jij krijgt ruimte voor je boodschap.",
+     "bron": "Subconscious Impact · Master dag 5",
+     "punten": [
+      "Wanneer: Opening van een pitch of lastig overleg.",
+      "Patronen: Common ground, Support"
+     ],
+     "voorbeelden": [
+      "“We zitten hier met elkaar voor het voortbestaan van dit mooie bedrijf. Wat fantastisch dat ieder van jullie volledig prioriteit heeft gegeven aan deze meeting die we op de valreep hebben ingeschoten. Dat is niet eenvoudig…”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Trigger + regievraag + doorvraag",
+     "kern": "Maak de groep nieuwsgierig en stel dan de vraag die jou bezighoudt, en verdiep hem zelf. Voor een zaal mag je de regievraag na een denkpauze zelf beantwoorden.",
+     "bron": "Subconscious Impact · Master dag 5",
+     "punten": [
+      "Wanneer: Pullend pushen voor een groep.",
+      "Patronen: Trigger, Regievraag, Doorvraag"
+     ],
+     "voorbeelden": [
+      "“Een van de vragen die mij constant heeft bezig gehouden: hoe kan dit nou? We kopen onze materialen haarscherp in, we werken met weinig uitval en afval en hoe kunnen onze concurrenten dan toch goedkoper leveren?”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Exposure + trigger",
+     "kern": "Een persoonlijk inkijkje maakt de sfeer open; de trigger erachter houdt de aandacht vast voor wat komt.",
+     "bron": "Subconscious Impact · Master dag 5",
+     "punten": [
+      "Wanneer: Pullend pushen; een inzicht introduceren.",
+      "Patronen: Exposure, Trigger"
+     ],
+     "voorbeelden": [
+      "“Ik zat achterin de tuin, onder het genot van een goede chardonnay en toen wist ik het ineens… Het is eigenlijk heel simpel.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    },
+    {
+     "term": "Uitzonderen → trigger → voorstel",
+     "kern": "Maak je toegevoegde waarde geloofwaardig door eerst te zeggen wat je níet bent, kondig dan aan dat er iets lastigs komt, en sluit af met je voorstel.",
+     "bron": "Subconscious Impact · Master dag 5",
+     "punten": [
+      "Wanneer: Een stevig voorstel doen vanuit je deskundigheid.",
+      "Patronen: Uitzonderen, Trigger, Voorstel"
+     ],
+     "voorbeelden": [
+      "“Ik ben geen specialist zoals de ingenieurs bij het machinepark… En zet mij niet achter de planning zoals Philip… Maar ik ben wel iemand die conceptueel naar bedrijven kijkt. … Daarom ga ik iets zeggen wat niet iedereen leuk zal vinden. … Mijn voorstel is om alle niet-primaire processen af te stoten.”"
+     ],
+     "voorbeeldenLabel": "Voorbeelden van de sheets"
+    }
+   ]
+  },
+  {
+   "id": "si-werkwijzen",
+   "titel": "Werkwijzen en modellen (Subconscious Impact)",
+   "intro": "De modellen en stappenplannen waarin de taalpatronen samenkomen.",
+   "kaarten": [
+    {
+     "term": "Push of pull: het principe",
+     "kern": "Push is vertellen, uitleggen, onderbouwen en adviseren vanuit je eigen scope; dat zet het defensiemechanisme van het ego aan. Pull zet het perspectief van de ander centraal en bereikt zo het onbewuste brein. De taalpatronen in het thema ‘Taalpatronen (Subconscious Impact)’ zijn allemaal pulltechnieken.",
+     "bron": "Subconscious Impact · Practitioner dag 1"
     },
     {
      "term": "Perceptiepiramide",
@@ -1045,109 +1924,6 @@
      "voorbeeldenLabel": "Voorbeelden van de sheets"
     },
     {
-     "term": "Regievraag (1/35)",
-     "kern": "Een open vraag waarmee je regisseert waar de ander over gaat denken en praten. Het onbewuste van de ander registreert interesse, de sympathie neemt toe en je legt de basis voor invloed.",
-     "bron": "Subconscious Impact · Practitioner dag 1",
-     "punten": [
-      "De meest basale pulltechniek.",
-      "Later in het gesprek ook de vraag naar de toekomst: ‘Hoe wil je dit nu aanpakken?’"
-     ],
-     "voorbeelden": [
-      "Algemeen: “Waar ben je op dit moment het meest mee bezig?”",
-      "“Wat heeft jouw aandacht momenteel?”",
-      "Onderwerpspecifiek: “Hoe kijk je aan tegen <@>?”",
-      "“Wat is jouw visie op <@>?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Hoe kijk jij aan tegen het blokrooster van volgend jaar?”"
-     }
-    },
-    {
-     "term": "Doorvraag (2/35)",
-     "kern": "Met de doorvraag onderzoek je een diepere laag van de belevingswereld. Doorvragen is zeldzaam voor het onbewuste brein van de ander; het registreert interesse, en sympathie en invloed nemen toe.",
-     "bron": "Subconscious Impact · Practitioner dag 1",
-     "punten": [
-      "Challenge: vraag minstens één keer door voordat je antwoord geeft op een vraag.",
-      "Vraag oordeelvrij door bij iemand met een ander idee, net zolang tot je goud vindt."
-     ],
-     "voorbeelden": [
-      "“Hoe moet ik dat voor me zien?”",
-      "“Wat bedoel je daar precies mee?”",
-      "“Hoe is dat voor jou?”",
-      "“Wat betekent dat voor jou persoonlijk?”",
-      "“Hoe ga je daarmee om?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "Docent: “Die tussenuren zijn niet te doen.” Jij: “Hoe moet ik dat voor me zien, op zo’n dag?”"
-     }
-    },
-    {
-     "term": "Support (3/35)",
-     "kern": "Je ondersteunt de woorden van de ander met korte bevestigingen, ook tussen de uitspraken van de ander door. Het ego voelt zich gehoord, zonder dat jij inhoudelijk instemt.",
-     "bron": "Subconscious Impact · Practitioner dag 1",
-     "punten": [
-      "Combineer: <support> + vraag. Support is geen ‘ja, je hebt gelijk’.",
-      "Challenge: geef actief support wanneer je het niet met iemand eens bent."
-     ],
-     "voorbeelden": [
-      "“Ok.” · “Ja.” · “Helder.”",
-      "“Ik hoor wat je zegt.”",
-      "“Ik snap je.”",
-      "“Dat begrijp ik…”",
-      "“Dat kan ik me voorstellen!”",
-      "“Ik herken wat je zegt…”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Helder. En wat betekent dat voor je planning in blok 3?”"
-     }
-    },
-    {
-     "term": "Tussentijdse samenvatting (4/35)",
-     "kern": "Je vat de woorden van de ander samen zonder waardeoordeel. Daardoor voelt de ander zich begrepen. Met ‘Klopt dat?’ erachter wordt de ander zich bewust van je samenvatting en stijg je naar niveau 3: jij snapt mij.",
-     "bron": "Subconscious Impact · Practitioner dag 2",
-     "punten": [
-      "Challenge: vervang ‘dat snap ik’ en ‘dat begrijp ik’ door een korte samenvatting.",
-      "Twee kanten tegelijk: ‘Dus als ik je goed begrijp [x]. Tegelijkertijd [y]. Klopt dat?’",
-      "Voorkomt de egoknak van de laatste spreker voordat je zelf iets inbrengt."
-     ],
-     "zin": "“Dus als ik je goed begrijp… Klopt dat?”",
-     "voorbeelden": [
-      "“Wat ik je hoor zeggen is dat je digitalisering in de bouwsector een mooi plan vindt op papier, maar in de praktijk vind je het vaak te veel tijd kosten omdat je niet zo goed weet hoe zo’n app werkt. Klopt dat?”",
-      "“Ok, volgens mij hebben we verschillende beelden bij het teamuitje. Klopt dat?”",
-      "“Dus als ik je goed begrijp heb je dringendere prioriteiten (X) en onvrede over de organisatie door (Y), klopt dat?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Dus als ik je goed begrijp, wil je de maandag vrijhouden voor je promotieonderzoek, en tegelijkertijd wil je de practica niet op vrijdag. Klopt dat?”"
-     }
-    },
-    {
-     "term": "Checkvraag (5/35)",
-     "kern": "Een gesloten vraag die begint met ‘Klopt het dat…?’. Je gebruikt hem om één ding zeker te weten, of om de ander bewust te maken van zijn eigen gedrag (zie Checkvraag als toevallige passant).",
-     "bron": "Subconscious Impact · Practitioner dag 2",
-     "punten": [
-      "Eén ding per checkvraag.",
-      "Challenge: stel vandaag tien checkvragen."
-     ],
-     "zin": "“Klopt het dat…?”",
-     "voorbeelden": [
-      "“Klopt het dat het belangrijk is voor jou om betekenisvol werk te doen?”",
-      "“Klopt het dat je energie krijgt wanneer je anderen écht bereikt?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Klopt het dat het je vooral om de reistijd gaat, en minder om het aantal lesdagen?”"
-     }
-    },
-    {
      "term": "Signalen dat je in positie bent",
      "kern": "Je zit in de binnenste laag van de scope (emotie en beleving) als de ander zich veilig genoeg voelt om persoonlijk te worden.",
      "bron": "Subconscious Impact · Master dag 2",
@@ -1163,14 +1939,7 @@
       "In positie: “Ik word er eerlijk gezegd moe van dat ik het steeds pas op vrijdag hoor.”"
      ],
      "voorbeeldenLabel": "Verschil in taal (eigen voorbeeld)"
-    }
-   ]
-  },
-  {
-   "id": "si-denkbereik",
-   "titel": "Pulltechnieken: denkbereik vergroten en besluiten",
-   "intro": "Subconscious Impact. Nieuwe inzichten aanreiken en van inzicht naar besluit en actie.",
-   "kaarten": [
+    },
     {
      "term": "Impact in drie stappen",
      "kern": "1 Kom in positie: verken de scope van de ander waarderend. 2 Nodig uit tot nieuwe inzichten die de scope verrijken; hier ontstaan motivatie, urgentie, belang en eigenaarschap. 3 Nodig uit tot heroverweging, besluit of ander gedrag: peanuts als stap 1 en 2 staan.",
@@ -1181,78 +1950,6 @@
       "Stap 3: regievraag naar de toekomst, trigger, voorstel.",
       "Pas als het ego zich genoeg gezien en gehoord voelt, mag je de gedachten naar nieuwe plekken regisseren."
      ]
-    },
-    {
-     "term": "Draaivraag (6/35)",
-     "kern": "Met een draaivraag laat je de ander (als er voldoende vertrouwen is) denken en praten over een nieuw inzicht dat nog niet in zijn gedachten voorkwam. Je draait de blik naar de kant die hij niet ziet.",
-     "bron": "Subconscious Impact · Practitioner dag 2",
-     "punten": [
-      "Ziet iemand alles zonnig in? Vraag naar nadelen, risico’s, valkuilen.",
-      "Ziet iemand alles somber in? Vraag naar voordelen, kansen, mogelijkheden.",
-      "Van ‘Dit is de enige oplossing’ naar ‘Het is prima om alternatieven te verkennen’."
-     ],
-     "voorbeelden": [
-      "Zonnig: “Wat zijn de nadelen van <@>?” · “Wat zijn de risico’s van <@>?” · “Welke valkuilen zie je aan <@>?” · “Wat zou er mis kunnen gaan?” · “Welke beren zie je op de weg?”",
-      "Somber: “Wat zijn de voordelen van <@>?” · “Wat zijn de kansen van <@>?” · “Welke extra mogelijkheden zie je aan <@>?” · “Wat zou er mee kunnen vallen?” · “Wat zou het plezierig en fijn maken?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "Teamleider die alles in één dag wil proppen: “Welke beren zie je op de weg als de herkansingen ook in die week vallen?”"
-     }
-    },
-    {
-     "term": "Handige draaivragen (24)",
-     "kern": "Kant-en-klare draaivragen voor plannen, voorstellen en besluiten.",
-     "bron": "Subconscious Impact · Practitioner dag 2",
-     "voorbeelden": [
-      "Als we dit toch zo gaan doen, wat zou er dan mis kunnen gaan?",
-      "Als we ons 100% focussen op deze aanpak, welke kansen laten we dan liggen?",
-      "Als we besluiten om nu niks te doen, wat zal het effect daarvan zijn?",
-      "Hoe zouden <stakeholders> ook op dit voorstel kunnen reageren?",
-      "Hoe zouden <medewerkers/klanten> deze zet ook kunnen interpreteren?",
-      "Hoe lang kunnen we in de huidige situatie nog zonder problemen doorgaan?",
-      "In hoeverre past dit plan in onze strategie/beleid/visie?",
-      "Welke bestaande afspraken overtreden we als we dit zo gaan aanpakken?",
-      "De kortetermijneffecten zijn interessant. Wat zijn de effecten op de lange termijn?",
-      "Hoe willen we omgaan met het precedent dat we hiermee scheppen?",
-      "Wie mogen ze aanspreken op de gevolgen van dit besluit?",
-      "Welke juridische consequenties brengt dit met zich mee?",
-      "Welk budget gaan we hiervoor gebruiken / wat gaan we niet doen?",
-      "Welke andere positieve bij-effecten zie je?",
-      "Welke andere risico’s zie je?",
-      "Stel dat je er toch eentje moet noemen, welke is dat dan?",
-      "Wat zou <de OR> ervan vinden? Wat is waarschijnlijk hun eerste reactie?",
-      "Welke partij zou verheugd / misnoegd zijn over dit plan?",
-      "Wie zal een grote fan zijn van deze aanpak? En wat is het positieve gevolg hiervan?",
-      "Hoe vaak is dit al succesvol geïmplementeerd? Wat heeft dat opgeleverd?",
-      "Wat zou er gebeuren als we dit niet gaan doen?",
-      "Wat zou het voor je betekenen als het wél lukt? Hoe zou dat voelen?",
-      "Wat zou het voor je betekenen als het niet slaagt? Wat is dan je plan B?",
-      "Als ik nog een draaivraag stel, hoe enthousiast word je dan? ☺"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets"
-    },
-    {
-     "term": "What if-vraag (12/35)",
-     "kern": "Met deze vraag ga je voorbij het stopbord van de ander: de grens van zijn normale denkpatroon over een onderwerp. Je biedt een nieuwe ervaring aan die tot dan toe niet tot dat denkpatroon behoorde.",
-     "bron": "Subconscious Impact · Practitioner dag 2",
-     "punten": [
-      "Deel 1: breng de gedachten met een korte ‘Stel dat…’ naar een risico waar de ander liever niet aan denkt.",
-      "Deel 2: kleur het nieuwe denkgebied direct in met open vragen over dat scenario.",
-      "Werkt ook voor een zaal: vergroot het denkbereik van iedereen."
-     ],
-     "zin": "“Stel dat… Wat zou dat betekenen voor…?”",
-     "voorbeelden": [
-      "“Stel dat er nou toch weerstand komt… Wat zou dat betekenen voor …?”",
-      "“Stel je voor dat…, wat zou daar het gevolg van zijn?”",
-      "“Stel dat we de resterende tijd besteden aan [ander onderwerp]. Hoe zou dat zijn voor jou/jullie?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Stel dat twee docenten in die week tegelijk ziek zijn… Wat betekent dat dan voor de toetsen?”"
-     }
     },
     {
      "term": "Regievraag of voorstel?",
@@ -1266,116 +1963,6 @@
       "Voorstel: “Zullen we voor <alternatief> kiezen?” · “Ik stel de volgende optie voor.” · “Zullen we het op deze manier aanpakken?” · “Ik stel een manier voor waarop we dit vraagstuk toch kunnen beantwoorden.” · “Nu we dit zo met elkaar hebben besproken, stel ik het volgende voor.” · “Zal ik het volgende uitwerken?”"
      ],
      "voorbeeldenLabel": "Voorbeelden van de sheets"
-    },
-    {
-     "term": "Voorstel (8/35)",
-     "kern": "Je stuurt de richting met één concrete optie, kort en zonder argumenten. Het werkt het best na een trigger of nadat de ander zich gehoord voelt.",
-     "bron": "Subconscious Impact · Practitioner dag 2, Practitioner dag 4, Master dag 4",
-     "punten": [
-      "Challenge: doe vandaag drie voorstellen zonder argumenten.",
-      "Voor een groep werkt het ook zonder plenair ‘ja, laten we dat doen’.",
-      "Voor introverte denkers in een groep: stel een rondje voor."
-     ],
-     "voorbeelden": [
-      "“Ik stel voor dat…”",
-      "“Is het een idee dit onderwerp voor nu te parkeren? En dan stel ik voor dat we nog een laatste punt met elkaar bespreken wat we niet mogen vergeten…”",
-      "“Zullen we een rondje maken met de eerste ideeën?”",
-      "“Zullen we een klein rondje doen?”",
-      "“Is het een idee dat we gaan …?”",
-      "“Mijn voorstel is om alle niet-primaire processen af te stoten.”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Ik stel voor dat we de practica naar dinsdagmiddag verplaatsen.”"
-     }
-    },
-    {
-     "term": "Regievragen naar de toekomst",
-     "kern": "Van besluit naar actie: regievragen die het nieuwe inzicht laten realiseren en de ander eigenaar maken van de vervolgstap.",
-     "bron": "Subconscious Impact · Practitioner dag 2",
-     "voorbeelden": [
-      "“Wat zie je als jouw rol hierin?”",
-      "“Wat zou je hierin kunnen/willen doen?”",
-      "“Wat spreken we hierover af?”",
-      "“Hoe krijgt dit een vervolg?”",
-      "“Wat is de volgende actie die we met elkaar afspreken?”",
-      "“Wat heeft ieder van ons op dat moment dan gedaan/opgeleverd?”",
-      "“Wat is daarvoor nodig?”",
-      "“Hoe zou je dat kunnen bereiken?”",
-      "“Wat heb je daarvoor nodig?”",
-      "“Wat is een eerste kleine stap?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets"
-    }
-   ]
-  },
-  {
-   "id": "si-regie",
-   "titel": "Pulltechnieken: regie houden en aanspreken",
-   "intro": "Subconscious Impact. Het gesprek naar jouw onderwerp sturen, iemand aanspreken en je boodschap laten binnenkomen.",
-   "kaarten": [
-    {
-     "term": "Regie voeren met behoud van sympathie",
-     "kern": "Wil de ander over B praten en jij over A? Ga eerst mee: support en een samenvatting over B. Het ego voelt zich gehoord en laat de regie los. Daarna stuur je met een trigger en een voorstel naar A.",
-     "bron": "Subconscious Impact · Practitioner dag 3",
-     "punten": [
-      "1 Voorkom de egoknak: doorvraag, samenvatting.",
-      "2 Zorg voor aandacht: trigger.",
-      "3 Regisseer het brein: regievraag, voorstel, what if."
-     ],
-     "voorbeelden": [
-      "“Helder. Dus voor jou is B nu het belangrijkst, klopt dat? … Er is nog één ding waar we het nog niet over hebben gehad. Zullen we daar de laatste tien minuten aan besteden?”"
-     ],
-     "voorbeeldenLabel": "Voorbeeld van de opbouw"
-    },
-    {
-     "term": "Trigger (7/35)",
-     "kern": "Een uitspraak die aankondigt wat er komt en nieuwsgierig maakt. Het draagvlak na een trigger is groot: de ander wil horen wat er volgt, ook als het een lastige boodschap is.",
-     "bron": "Subconscious Impact · Practitioner dag 3, Practitioner dag 4, Master dag 4",
-     "punten": [
-      "Voor een groep: maak de trigger lekker lang (bijvoorbeeld drie zinnen) en laat een pauze vallen voordat je met de kernboodschap komt.",
-      "Na een trigger volgt een voorstel of een korte push."
-     ],
-     "voorbeelden": [
-      "“Ik heb nu waanzinnig nieuws voor je. Ik denk dat je er heel gelukkig van wordt.”",
-      "“Je verwacht het nooit, maar je gaat het denk ik leuk vinden.”",
-      "“Ik weet dat het een ongebruikelijke vraag is, maar ik stel hem toch.”",
-      "“Zal ik eens een geheimpje verklappen?”",
-      "“Er is nog één ding waar we het nog niet over hebben gehad.”",
-      "“Volgens mij vergeten we nog een heel belangrijk ding.”",
-      "“Ik heb iets heel belangrijks te vertellen, alleen ik weet niet zeker of dit het juiste moment is.”",
-      "“Ik wil geen spelbreker zijn, maar ik zou geen goede professional zijn als ik de volgende zorg niet zou uiten.”",
-      "“Ik heb dit nog nooit tegen iemand verteld, maar denk dat het bij jou wel veilig is.”",
-      "Lastige boodschap: “Ik heb nieuws voor je en ik vrees dat je het niet leuk vindt om te horen.”",
-      "“Ik weet dat het ongebruikelijk is om dit op deze manier te delen, maar ik doe het toch.”",
-      "“De manier waarop je dit doet roept slechts één reactie bij mij op, en het is geen positieve…”",
-      "“Je schrikt wellicht van de volgende boodschap…”",
-      "In overleg: “Dat is een valide punt. Voor nu ben ik alleen bang dat ik iets ga zeggen wat je niet wil horen…”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Ik wil geen spelbreker zijn, maar ik zou mijn werk niet goed doen als ik dit niet zou noemen: met deze wens past het rooster van blok 2 niet meer.”"
-     }
-    },
-    {
-     "term": "Push en pull",
-     "kern": "Push de grens, regel of afspraak kort, met geen of zo min mogelijk argumenten. Haal daarna direct een reactie op, zodat de boodschap verwerkt wordt met pull.",
-     "bron": "Subconscious Impact · Practitioner dag 3",
-     "punten": [
-      "Argumenten geven het ego iets om tegen te vechten; een korte push met directe pull niet.",
-      "Gebruik bij een harde grens: trigger, push, regievraag of onteigeningsvraag."
-     ],
-     "zin": "Trigger → korte push → pullvraag",
-     "voorbeelden": [
-      "“Je gaat het volgende vast niet leuk vinden om te horen… Je bent een grens over gegaan. Dit is de laatste waarschuwing. Nog zo’n actie en [maatregel]. Hoe is het om dat te horen?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Je schrikt wellicht van wat ik nu ga zeggen… Wijzigingen na vrijdag 12.00 uur neem ik niet meer mee. Hoe is het om dat te horen?”"
-     }
     },
     {
      "term": "Feedforward: aanspreken in vier stappen",
@@ -1399,26 +1986,6 @@
      }
     },
     {
-     "term": "Compliment (11/35)",
-     "kern": "Op de sheets staat het compliment in de lijst van Practitioner-technieken en als tip bij spreken voor een groep (compliment aan het publiek). Een uitleg of voorbeeldzin staat er niet bij.",
-     "bron": "Subconscious Impact · Master dag 1, Practitioner dag 4",
-     "voorbeelden": [
-      "Leo-casus (daar gelabeld als support): “Wat fantastisch dat ieder van jullie volledig prioriteit heeft gegeven aan deze meeting die we op de valreep hebben ingeschoten.”",
-      "Eigen: “Knap hoe snel jullie de vervangers voor de herkansingen geregeld hebben.”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden (sheet en eigen)"
-    },
-    {
-     "term": "Giving feelings (13/35)",
-     "kern": "Op de sheets alleen genoemd: in de lijst van Practitioner-technieken en als tip bij spreken voor een groep, met als toelichting ‘hoe voelt het voor jou?’. Je benoemt hoe iets voor jou voelt of nodigt de ander uit dat te doen.",
-     "bron": "Subconscious Impact · Master dag 1, Practitioner dag 4",
-     "voorbeelden": [
-      "Sheet, bij respect voor de emotievoorkeur: “Ik voel me er bezwaard over om het hierover met je te moeten hebben…”",
-      "Eigen: “Ik vind het eerlijk gezegd vervelend dat dit nu pas op tafel komt. Hoe voelt het voor jou?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden (sheet en eigen)"
-    },
-    {
      "term": "Pullend pushen: je boodschap aan een groep",
      "kern": "Je bent langer aan het woord, maar zo dat de luisteraars met aandacht luisteren, zich gehoord voelen en je boodschap binnenkomt. Koppel je push zoveel mogelijk aan de scope van de luisteraar en onderbouw alleen wat écht noodzakelijk is.",
      "bron": "Subconscious Impact · Practitioner dag 4, Master dag 5",
@@ -1437,14 +2004,7 @@
       "Trigger + voorstel: “Daarom ga ik iets zeggen wat niet iedereen leuk zal vinden. … Mijn voorstel is om alle niet-primaire processen af te stoten.”"
      ],
      "voorbeeldenLabel": "Leo-casus (Master dag 5), technieken benoemd"
-    }
-   ]
-  },
-  {
-   "id": "si-gelijkwaardig",
-   "titel": "Pulltechnieken: weerstand, gelijkwaardigheid en verantwoordelijkheid",
-   "intro": "Subconscious Impact. Weerstand laten leeglopen, gelijkwaardigheid creëren bij dominantie en de aap op de juiste schouder.",
-   "kaarten": [
+    },
     {
      "term": "Wat zet je in?",
      "kern": "Een overzicht per lastige situatie.",
@@ -1467,110 +2027,6 @@
      ]
     },
     {
-     "term": "Podiumvraag (15/35)",
-     "kern": "Een open vraag die uitsluitend tot doel heeft de ander een podium te bieden om zijn standpunt voor het voetlicht te brengen. De weerstandballon loopt versneld leeg; de ander voelt zich ultiem gehoord en staat daarna open voor jouw regie. Zo ga je van niveau 0 (vijand) naar niveau 1 of hoger.",
-     "bron": "Subconscious Impact · Practitioner dag 4, Master dag 4",
-     "punten": [
-      "Combineer met support, en vat daarna samen.",
-      "Je vraagt naar ‘nog meer’ bezwaren: je verdedigt je voorstel niet."
-     ],
-     "zin": "<support> + “Wat … nog meer …?”",
-     "voorbeelden": [
-      "“In welke dingen vind je nog meer dat mijn voorstel te kort schiet?”",
-      "“Welke nadelen zie je nog meer in mijn voorstel?”",
-      "“Welke bijkomende risico’s zie je waar ik niet op heb geanticipeerd?”",
-      "“Welke negatieve financiële consequenties zie je?”",
-      "“In welke dingen vind je nog meer dat de nieuwe aanpak te kort schiet?”",
-      "“Welke dingen vind je nog meer hinderlijk?”",
-      "“Wat valt er nog meer tegen aan het nieuwe systeem/nieuwe werkwijze?”",
-      "“Wat vind je nog meer een tekortkoming van …?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Ik hoor het. Wat vind je nog meer onhandig aan het nieuwe roostersysteem?”"
-     }
-    },
-    {
-     "term": "Checkvraag als toevallige passant",
-     "kern": "Je maakt de ander bewust van zijn eigen gedrag door als toevallige passant de feiten te checken. Je oordeelt niet; de ander hoort zelf wat hij vraagt.",
-     "bron": "Subconscious Impact · Practitioner dag 3, Practitioner dag 4",
-     "punten": [
-      "Stapel twee checkvragen: de tweede maakt het gevolg zichtbaar."
-     ],
-     "voorbeelden": [
-      "“Klopt het dat dit project in jouw optiek voorrang moet krijgen? En klopt het ook dat dat betekent dat je eigenlijk verlangt dat ik mijn huidige werk stilleg om dit project voorrang te geven?”",
-      "“Klopt het dat dit project een paar maanden loopt en dat je het nu voor het eerst met mij deelt?”",
-      "“Klopt het dat je me vraagt om aan de slag te gaan met een advies waarvan de kaders nog ontbreken?”",
-      "“Klopt het dat je me om advies vraagt waar je eigenlijk al een oplossing in je hoofd hebt?”",
-      "“Klopt het dat we gezamenlijk hebben gekozen voor prioriteit x? En klopt het dat jij afgelopen week zelf prioriteit hebt gegeven aan onderwerp y?”",
-      "“Klopt het dat je ons mandaat hebt gegeven om hier een beslissing in te nemen? En klopt het ook dat je ons besluit nu toch wilt wijzigen?”",
-      "“Achmed, klopt het dat je zojuist aangeeft dat we ondanks de beperkte tijd toch de tijdslijnen vasthouden?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Klopt het dat het rooster vorige week is vastgesteld? En klopt het ook dat je nu vraagt om drie vakken te verplaatsen?”"
-     }
-    },
-    {
-     "term": "Onteigeningsvraag (10/35)",
-     "kern": "Een open vraag waarbij duidelijk is dat je de verantwoordelijkheid voor het probleem dat de ander signaleert bij hem of haar laat. Zo komt de aap niet op jouw schouder.",
-     "bron": "Subconscious Impact · Practitioner dag 3, Practitioner dag 4, Master dag 4",
-     "punten": [
-      "Ook voor irrationele weerstand in een groep (‘we hebben al zoveel reorganisaties gehad’): checkvraag of samenvatting, dan onteigeningsvraag."
-     ],
-     "voorbeelden": [
-      "“Welk punt wil je eigenlijk maken?”",
-      "“Wat is precies je vraag?”",
-      "“Wat wil je hiermee doen?”",
-      "“Nu je dit zo hebt uitgesproken, hoe wil je hier mee omgaan?”",
-      "“Hoe kan je ervoor zorgen dat deze bespreking toch nuttig/aangenaam is voor jou?”",
-      "“Hoe wil je ervoor zorgen dat we toch constructief met elkaar samenwerken?”",
-      "“Hoe relateert dit aan vandaag voor jou? Wat wil je hier nu mee doen?”",
-      "“Klopt het dat jullie het nog niet eens zijn over de vervolgstap? Hoe komen jullie tot een besluit hierover?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Je zegt dat je team overbelast raakt door dit rooster. Wat wil je daar zelf in je team mee doen?”"
-     }
-    },
-    {
-     "term": "Wederkerigheid (14/35)",
-     "kern": "Het onbewuste brein ziet samenwerken als: allebei inspanning leveren. Zorg dat jullie beide iets doen rond het vraagstuk, de actie of het plan. Neem je iets op je, vraag dan direct iets terug.",
-     "bron": "Subconscious Impact · Practitioner dag 4",
-     "voorbeelden": [
-      "“Ik zoek dat voor je uit. Regel jij dan de vervolgmeeting?”",
-      "“Is het een idee dat ik uitzoek hoe dit wettelijk geregeld is en dat jij me het verslag stuurt van jullie eerste meeting?”",
-      "“Tuurlijk, ga ik direct oppakken. Zet jij dit onderwerp op de agenda van de volgende vergadering?”",
-      "“Goed plan! Zal ik vast Farah en Pierre op de hoogte brengen van onze ideeën? Peil jij vast de eerste reacties bij de directie?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Ik kijk of er een lokaal vrij is op donderdag. Vraag jij de twee collega’s of zij kunnen ruilen?”"
-     }
-    },
-    {
-     "term": "Directieve opdracht (9/35)",
-     "kern": "Een opdracht onder de waarnemingsdrempel waarmee je de ander aan het werk zet. Zijn onbewuste registreert gelijkwaardigheid. Drie elementen: gebiedende wijs, geen argumenten, en de ander moet iets voor jou doen.",
-     "bron": "Subconscious Impact · Practitioner dag 4",
-     "punten": [
-      "Gebruik bij dominantie of als iemand zich boven je plaatst (cognitieve dissonantiereductie).",
-      "Klein en vanzelfsprekend houden: ‘even’, ‘eens’."
-     ],
-     "voorbeelden": [
-      "Praktisch: “Laat me eens zien waar we gaan zitten.” · “Draai het beeldscherm eens naar me toe.” · “Ga eerst eens even zitten.” · “Pak even een kop koffie.” · “Doe het raam even dicht.” · “Geef me je pen even.” · “Schrijf mijn telefoonnummer eens op.” · “Stel je eerst eens even voor.”",
-      "Mentaal: “Zet nog eens kort uiteen wat nu je exacte vraag is.” · “Beeld je het volgende eens in.” · “Verplaats je eens in mijn situatie.” · “Vat eens kort samen wat nu je belangrijkste bezwaar is.” · “Geef me even bedenktijd.” · “Vertel me eens wat je het meest dwars zit.”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "Directeur die binnenstormt: “Pak even een stoel. Zet eens kort uiteen welke vakken precies moeten schuiven.”"
-     }
-    },
-    {
      "term": "Van Ouder of Kind naar Volwassene",
      "kern": "In een emotioneel gesprek roept het gedrag van de ander een patroon bij jou op. Kritiek of druk vanuit Ouder duwt je in Kind (de mindere); emotie, dwarsliggen of willen winnen vanuit Kind duwt je in Ouder (toegeven of berispen). Kies zelf Volwassene en pull de ander daarheen.",
      "bron": "Subconscious Impact · Master dag 2",
@@ -1585,172 +2041,6 @@
       "“Nu we dit hebben uitgesproken, hoe zorgen we dan samen voor een constructieve samenwerkingsrelatie?”"
      ],
      "voorbeeldenLabel": "Voorbeelden van de sheets"
-    }
-   ]
-  },
-  {
-   "id": "si-groep",
-   "titel": "Pulltechnieken: niveau 4 en de groep",
-   "intro": "Subconscious Impact. Toegevoegde waarde, gezamenlijkheid en regie in overleggen.",
-   "kaarten": [
-    {
-     "term": "Common ground (16/35)",
-     "kern": "Je benoemt gezamenlijke inzichten, standpunten en belangen. Twee voorwaarden: je praat in de wij-vorm (wij is iedereen in de ruimte), en de common ground geldt voor iedereen.",
-     "bron": "Subconscious Impact · Master dag 1, Master dag 4",
-     "punten": [
-      "Aanscherpen: geldt hij echt voor iedereen? Hoe weet je dat? Positief of negatief geformuleerd? Voor nu of voor de toekomst?",
-      "Gebruik hem om een dood moment vlot te trekken en om bij weerstand gezamenlijkheid te maken (niveau 4)."
-     ],
-     "voorbeelden": [
-      "“We zijn het niet helemaal eens over de werktijden. Maar ik zie iets wat we allemaal delen. We willen allemaal de werkgelegenheid op deze locatie behouden.”",
-      "“We realiseren ons allemaal dat onze omzet voor een groot deel afhankelijk is van deze site.”",
-      "“Niemand is gelukkig met de huidige gang van zaken.”",
-      "“We zijn het erover eens dat we tijdens deze vergadering een oplossing gaan vinden voor het probleem.”",
-      "“We zijn het niet helemaal eens over de timing. Maar ik zie iets wat we allemaal delen. We willen allemaal zorgen voor een oplossing die naadloos aansluit bij de bestaande processen.”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“We zijn het niet eens over de vrijdagmiddag. Maar we willen allemaal dat studenten geen tussenuren van drie uur hebben.”"
-     }
-    },
-    {
-     "term": "Exposure (17/35)",
-     "kern": "Je geeft meer informatie over jezelf (leven, privéleven, ervaringen, hobby’s) op een professionele manier, in hetzelfde tempo als je gesprekspartner. Het helpt een intieme en open sfeer te creëren.",
-     "bron": "Subconscious Impact · Master dag 2",
-     "punten": [
-      "Werkt via sociale binding, wederkerigheid, vertrouwen en de sociale norm van tempo.",
-      "Heb er een zakelijke en een privé paraat."
-     ],
-     "voorbeelden": [
-      "“Je verwacht het misschien niet. Maar elke keer als ik mag spreken voor een groep van meer dan 50 mensen doe ik voorafgaand altijd even een power-stand op de wc. Dat geeft me echt een krachtig gevoel.”",
-      "“Wat ik nooit had verwacht is dat mijn puzzelliefde als kind mij nu zou helpen in mijn werk. … Later ontdekte ik dat diezelfde nieuwsgierigheid en probleemoplossend vermogen me heel erg helpen.”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Ik merk zelf dat ik het rooster soms ’s avonds nog in mijn hoofd zit te puzzelen. Dat herken je misschien.”"
-     }
-    },
-    {
-     "term": "Uitzonderen (18/35)",
-     "kern": "Je maakt de kern van je toegevoegde waarde duidelijk en geloofwaardig door te zeggen welke kwaliteiten je niet hebt (‘weg kunt geven’) en daarna wat je wél sterk maakt. Iemand die overal goed in is, is niet geloofwaardig.",
-     "bron": "Subconscious Impact · Master dag 2, Master dag 3",
-     "punten": [
-      "Niveau 3: uitzonderen op taken. Niveau 4: uitzonderen op talent.",
-      "Werkt via schaarste, authenticiteit, consistentie en paradox of choice."
-     ],
-     "voorbeelden": [
-      "Niveau 3: “Echt mooie teksten schrijven is nooit mijn kracht geweest, ook sterk repeterend werk moet je niet bij mij neerleggen. Maar heb je strategische denkkracht nodig of iemand die zich volledig vastbijt in een uitdaging? Dan ben ik de juiste persoon.”",
-      "Niveau 4: “Ik vind het lastig om kwetsbaar te zijn en verschuil me snel achter een ‘ze staat haar mannetje wel’-masker. Snel verbinding maken en veiligheid creëren, dat is echt mijn talent.”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Een mooie presentatie maken is niet mijn sterkste kant. Maar als er een puzzel ligt met 55 docenten en twintig lokalen, dan ben ik de juiste persoon.”"
-     }
-    },
-    {
-     "term": "Bringing in (19/35)",
-     "kern": "Je bepaalt wie als volgende het woord heeft. Je neemt hiermee regie en creëert onbewust een beeld van leiderschap en onbaatzuchtigheid in de groep.",
-     "bron": "Subconscious Impact · Master dag 4",
-     "punten": [
-      "Gebruik het om alle perspectieven op te halen, om gelijken aan het woord te laten (scepticisme) en om deelnemers op elkaars perspectief te laten reageren."
-     ],
-     "voorbeelden": [
-      "“Linda, hoe kijk jij hier naar?”",
-      "“Is het een idee dat we eens luisteren naar wat Milan hier van vindt?”",
-      "“Achmed, wat is jouw beeld van de situatie?”",
-      "“Liset, wat zijn jouw eerste gedachten hierbij?”",
-      "“Marcel, hoe kijk jij naar wat Linda zegt? Wat betekent dit volgens jou voor de slagingskans van dit project?”",
-      "“Linda, hoe is het voor jou om van Achmed te horen dat dit toch echt gaat gebeuren?”",
-      "“Piet, hoe sta je erin?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Sanne, jij roostert de minor; hoe kijk jij naar dit voorstel?”"
-     }
-    },
-    {
-     "term": "Building (20/35)",
-     "kern": "Samen kom je tot een oplossing die je alleen niet had kunnen bedenken. Vat het idee van de ander kort samen of geef support en borduur voort met ‘en’, gevolgd door een nieuw inzicht of een pull naar ‘meer’. Check steeds hoe het nieuwe stukje bijdraagt aan het doel.",
-     "bron": "Subconscious Impact · Master dag 4",
-     "punten": [
-      "Spelregels: geen kritiek, support op ideeën van de ander, bouw aan met ‘en’, check de bijdrage aan het doel, vat regelmatig samen.",
-      "Trek een dood moment vlot met common ground of bringing in; houd de samenwerking ++."
-     ],
-     "zin": "Support of samenvatting + “En…”",
-     "voorbeelden": [
-      "“We willen allebei iets doen met mobiliteit. En het vervoeren van mensen. En daar heel veel geld aan overhouden…”",
-      "“Als we nou eens een taxibedrijf maken met 0 taxi’s…?”",
-      "“Ja, gaaf. En wat als we het mogelijk maken voor iedereen om van onze niet-bestaande taxi’s gebruik te maken?”",
-      "“Dat zouden we kunnen doen met een platform.”",
-      "“Mooi. En als we het goed doen, worden we het grootste taxibedrijf ter wereld.”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Ja, de tentamens in week 9. En als we de herkansingen dan meteen in week 10 zetten, hebben docenten één nakijkperiode.”"
-     }
-    },
-    {
-     "term": "Ja, het is zo – en tegelijkertijd",
-     "kern": "Twee waarheden naast elkaar zetten in plaats van tegen elkaar: je erkent het ene perspectief volledig en voegt het andere toe. Zo vat je ook een groep met tegengestelde meningen samen.",
-     "bron": "Subconscious Impact · Master dag 4",
-     "zin": "“Ja, het is zo dat [x]. En het is tegelijkertijd ook zo dat [y].”",
-     "voorbeelden": [
-      "“Ja, het is zo! Dat paardenbloemen een voedselbron zijn voor bijen en vee. En het is tegelijkertijd ook zo dat paardenbloemen de kwaliteit van het hooi verminderen.”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Ja, het is zo dat een compact rooster docenten reistijd scheelt. En het is tegelijkertijd ook zo dat studenten dan lange dagen maken.”"
-     }
-    },
-    {
-     "term": "Essentievraag (21/35)",
-     "kern": "Er is altijd een essentie. Vaak verzanden we in deeldiscussies (‘als we dit oplossen, zijn we er’). De essentievraag brengt de gedachten naar de essentie en dwingt anderen na te denken over wat echt belangrijk is.",
-     "bron": "Subconscious Impact · Master dag 4",
-     "punten": [
-      "Werkt via convergent denken, doeloriëntatie en betekenisgeving, framing en herstructurering."
-     ],
-     "voorbeelden": [
-      "“Als we even uitzoomen: waar gaat het dan eigenlijk allemaal om? Waar doen we het voor?”",
-      "“Wat is het belangrijkste doel van deze transformatie voor onze organisatie?”",
-      "“Wat is voor ons het allerbelangrijkste doel van dit project?”",
-      "“Wat is precies de kern van de klacht / behoefte / vraag / missie?”",
-      "“Als we alle termen en plannen even loslaten: wat proberen we met deze cultuurverandering in de kern te herstellen, versterken of mogelijk te maken tussen mensen?”",
-      "“Wat maakt deze verandering voor ons zo belangrijk dat het de moeite waard is om samen door de weerstand heen te gaan?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Als we even uitzoomen: waar moet een goed rooster voor onze studenten eigenlijk voor zorgen?”"
-     }
-    },
-    {
-     "term": "Doelvraag (22/35)",
-     "kern": "Een regievraag naar de toekomst in de wij-vorm, die de discussie dichter bij het gezamenlijke doel brengt.",
-     "bron": "Subconscious Impact · Master dag 4",
-     "punten": [
-      "Werkt via gedeelde visie, future framing en collectieve identiteit.",
-      "Vaak direct na een essentievraag: ‘Dat wetende, wat hebben we nu nodig…?’"
-     ],
-     "voorbeelden": [
-      "“In hoeverre zijn we nu in staat om een besluit te nemen?”",
-      "“Wat is er nu nodig om nu te gaan handelen?”",
-      "“Welke afweging willen we nog maken?”",
-      "“Wie willen we nog horen voordat we overgaan tot actie?”",
-      "“Wat gaat ervoor zorgen dat we nu het besluit kunnen nemen?”",
-      "“Dat wetende, wat hebben we nu nodig om een besluit te nemen over wat we gaan doen?”",
-      "“Wat hebben we met elkaar nodig om deze verandering echt van iedereen te laten worden, in plaats van iets dat alleen wordt ‘uitgerold’?”"
-     ],
-     "voorbeeldenLabel": "Voorbeelden van de sheets",
-     "voorbeeld": {
-      "label": "Toegepast op roosterwerk (eigen voorbeeld)",
-      "tekst": "“Wat hebben we nog nodig om vandaag te kiezen tussen de twee roostervarianten?”"
-     }
     },
     {
      "term": "Weerstand in de groep: vier stappen",

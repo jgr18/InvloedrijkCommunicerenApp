@@ -1801,8 +1801,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "Wat zou er voor jou anders moeten?",
-      "uitleg": "de vervolgvraag bij een aankondiger."
+      "tekst": "Wat is voor jou belangrijk aan dingen kunnen afmaken?",
+      "uitleg": "de vervolgvraag bij een aankondiger: van wat wringt naar wat hij belangrijk vindt."
      },
      {
       "type": "bijna1",
@@ -1944,8 +1944,8 @@
     "opties": [
      {
       "type": "juist",
-      "tekst": "En als dat geregeld is, wat is er dan anders?",
-      "uitleg": "de vervolgvraag bij een verzoek."
+      "tekst": "Wat staat er voor jou op het spel bij die stagebezoeken?",
+      "uitleg": "de vervolgvraag bij een verzoek: naar wat er op het spel staat."
      },
      {
       "type": "bijna1",
