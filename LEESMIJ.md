@@ -1,4 +1,4 @@
-# Invloedrijk Communiceren App, versie 1.9.5: broncode
+# Invloedrijk Communiceren App, versie 1.9.6: broncode
 
 Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les 2 (structuren van Abrahams: VVV, VER, Wat – En dus – En nu, BLUF). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
@@ -22,7 +22,7 @@ Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les
 | `content/index.json` | lessen, onderdelen, de volgorde van de sets en de vijf families (codes 1–5) |
 | `content/patronen.json` | 17 patronen (inclusief "Geen patroon"), met familie, verbergt, belangmodelvraag (veld `eersteVraag`) en door naar belang |
 | `content/les1/<patroon>.json` | 17 sets van 30 opgaven (510 in totaal) |
-| `content/naslag.json` | spiekbrief: begrippen uit les 1–3, de afkortingen van Abrahams en de taalpatronen van Subconscious Impact, ingedeeld in dertien thema's (`themas[].kaarten[]` met term, kern, punten, zin, voorbeelden, voorbeeldenLabel, voorbeeld, bron, les) |
+| `content/naslag.json` | spiekbrief: begrippen uit les 1–3, de afkortingen van Abrahams en de taalpatronen van Subconscious Impact, ingedeeld in dertien thema's (`themas[].kaarten[]` met term, kern, wanneer, punten, zin, voorbeelden, voorbeeldenLabel, voorbeeld, bron, les) |
 | `content/structuren.json` | de vier structuren van les 2: naam, wanneer, delen, stapopdrachten, standaarduitleg bij het juiste antwoord, let op |
 | `content/les2/<structuur>.json` | vvv, ver, wen en bluf: 4 sets van 12 opgaven (48 in totaal) |
 
@@ -52,6 +52,10 @@ Les 2:
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.9.6 (13-12-2026)
+- Naslag 1.6: elke kaart in ‘Afkortingen en structuren (Abrahams)’ heeft een veld `wanneer`: in welke situatie je de structuur of techniek inzet. De app toont het direct onder de kern, in een gekleurd blok ‘Wanneer’ (CSS-klasse `.nwanneer`). Het zoekveld doorzoekt ook dit veld.
+- Het veld is optioneel; andere kaarten kunnen het later ook krijgen. `minApp` blijft 1.9 (een oudere app slaat het veld over).
 
 ## Wijzigingen in 1.9.5 (13-12-2026)
 - Zet in volgorde is moeilijker: naast de drie juiste zinnen en de afleider liggen per deel ook de twee bijna-goede opties uit de opgave (10 zinnen bij VVV, VER en WEN). Je kiest dus per deel de beste zin én legt de volgorde. In `volgordeDelen` krijgen bijna-goede zinnen `pos: -2`.

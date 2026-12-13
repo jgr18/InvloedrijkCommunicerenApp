@@ -182,3 +182,8 @@ button.kzin:hover { background: var(--accent-licht); }
 @keyframes vinkjeIn { from { opacity: 0; transform: scale(.8); } to { opacity: 1; transform: none; } }
 @keyframes vinkjeTrek { to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) { .vinkje, .vinkje path { animation: none; stroke-dashoffset: 0; } }
+
+/* 1.9.6: wanneer zet je een structuur in */
+.nwanneer { margin: 8px 0; padding: 8px 10px; border-left: 3px solid var(--accent); background: var(--accent-licht); border-radius: 6px; }
+.nwanneer p { margin: 0; }
+.nwanneer .klein { font-weight: 600; color: var(--accent); margin-bottom: 2px; }

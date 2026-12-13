@@ -1,7 +1,7 @@
-// Invloedrijk Communiceren App, versie 1.9.5
+// Invloedrijk Communiceren App, versie 1.9.6
 (function () {
   "use strict";
-  const APP_VERSIE = "1.9.5";
+  const APP_VERSIE = "1.9.6";
 
   const app = document.getElementById("app");
   const toastEl = document.getElementById("toast");
@@ -996,6 +996,7 @@
     const meta = [k.bron, k.les ? "les " + k.les : ""].filter(Boolean).join(" · ");
     return `<details class="nkaart" ${open ? "open" : ""}><summary>${esc(k.term)}</summary>
       <div class="nbody"><p>${esc(k.kern)}</p>
+      ${k.wanneer ? `<div class="nwanneer"><p class="klein">Wanneer</p><p>${esc(k.wanneer)}</p></div>` : ""}
       ${k.punten ? `<ul>${k.punten.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
       ${k.zin ? `<p class="nzin">${esc(k.zin)}</p>` : ""}
       ${k.voorbeelden ? `<div class="nvbs"><p class="klein">${esc(k.voorbeeldenLabel || "Voorbeelden")}</p><ul>${k.voorbeelden.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
@@ -1009,7 +1010,7 @@
     if (q) {
       const hits = [];
       for (const t of themas) for (const k of t.kaarten) {
-        const tekst = [k.term, k.kern, (k.punten || []).join(" "), k.zin || "", (k.voorbeelden || []).join(" "), k.voorbeeld ? k.voorbeeld.tekst : "", k.bron || ""].join(" ").toLowerCase();
+        const tekst = [k.term, k.kern, k.wanneer || "", (k.punten || []).join(" "), k.zin || "", (k.voorbeelden || []).join(" "), k.voorbeeld ? k.voorbeeld.tekst : "", k.bron || ""].join(" ").toLowerCase();
         if (tekst.includes(q)) hits.push({ t, k });
       }
       if (!hits.length) return `<p class="meta">Niets gevonden voor ‘${esc(S.naslagZoek)}’.</p>`;

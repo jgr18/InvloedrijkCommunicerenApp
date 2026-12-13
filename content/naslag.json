@@ -1,5 +1,5 @@
 {
- "versie": "1.5",
+ "versie": "1.6",
  "titel": "Naslag",
  "themas": [
   {
@@ -850,11 +850,12 @@
   {
    "id": "afkortingen",
    "titel": "Afkortingen en structuren (Abrahams)",
-   "intro": "Alle korte structuren uit Think Faster, Talk Smarter. Waar het traject ze oefent, staat bij ‘les’.",
+   "intro": "Alle korte structuren uit Think Faster, Talk Smarter: wat ze zijn en wanneer je ze inzet. Waar het traject ze oefent, staat bij ‘les’.",
    "kaarten": [
     {
      "term": "VVV",
      "kern": "Vraag beantwoorden – Voorbeeld – Voordeel. Geef eerst in één zin het antwoord op de vraag, geef een voorbeeld, noem wat het voor de vraagsteller betekent.",
+     "wanneer": "Als iemand je onverwacht of kritisch een vraag stelt, bijvoorbeeld halverwege je toelichting in een overleg, en je daarna terug wilt naar je eigen lijn.",
      "punten": [
       "Bij een kritische vraag zeg je in de voordeelstap wat je eraan doet.",
       "Daarna terug naar je lijn."
@@ -869,6 +870,7 @@
     {
      "term": "VER",
      "kern": "Verantwoordelijkheid – Erken – Rectificeer. Zeg wat jij deed, benoem het gevolg voor de ander, zeg hoe je het herstelt.",
+     "wanneer": "Als je een fout hebt gemaakt, iets te snel hebt gezegd of een toezegging niet bent nagekomen. Liefst meteen, voordat de ander je erop aanspreekt.",
      "punten": [
       "Geen ‘het spijt me als…’, geen ‘maar’, niet te lang wachten."
      ],
@@ -882,6 +884,7 @@
     {
      "term": "Wat – En dus – En nu",
      "kern": "Onderwerp → waarom het ertoe doet voor de luisteraar → wat we ermee doen. De multitool: als je er één leert, deze.",
+     "wanneer": "Als je spontaan je mening of een stand van zaken moet geven, bijvoorbeeld als iemand in een overleg vraagt ‘wat vind jij?’. De multitool als je maar één structuur paraat hebt.",
      "bron": "Abrahams",
      "les": "2",
      "voorbeeld": {
@@ -892,6 +895,7 @@
     {
      "term": "BLUF",
      "kern": "Bottom line up front: de kern eerst, daarna alleen het detail dat de ander nodig heeft. Begraaf de kern niet.",
+     "wanneer": "Bij elk antwoord of bericht waarin de ander vooral wil weten waar hij aan toe is: een ja of nee op een verzoek, een mail, een stand van zaken voor een drukke leidinggevende.",
      "bron": "Abrahams",
      "les": "2 (en 8)",
      "voorbeeld": {
@@ -902,6 +906,7 @@
     {
      "term": "PREP",
      "kern": "Punt – Reden – Voorbeeld – Punt. Een standpunt onderbouwen en terugkomen op de bewering.",
+     "wanneer": "Als je één standpunt moet onderbouwen, bijvoorbeeld een argument in een overleg of een onderdeel van je presentatie waar de ander nog niet zeker over is.",
      "bron": "Abrahams",
      "les": "8",
      "voorbeeld": {
@@ -912,6 +917,7 @@
     {
      "term": "Probleem – Oplossing – Profijt",
      "kern": "Pijnpunt → aanpak → voordeel. De opbouw van een pitch of presentatie; bij verwachte weerstand eerst het profijt.",
+     "wanneer": "Als je een voorstel of presentatie als geheel opbouwt, zoals een roostervoorstel aan een team of een pitch voor een training.",
      "bron": "Abrahams",
      "les": "8",
      "voorbeeld": {
@@ -922,6 +928,7 @@
     {
      "term": "Vergelijking – Contrast – Conclusie",
      "kern": "Overeenkomsten → verschillen → conclusie. Opties afwegen, of een alternatief voorleggen aan twee partijen.",
+     "wanneer": "Als je twee opties tegen elkaar afweegt, of een alternatief voorlegt aan twee partijen met tegenstrijdige belangen, zoals twee roostervarianten.",
      "bron": "Abrahams",
      "les": "14",
      "voorbeeld": {
@@ -932,6 +939,7 @@
     {
      "term": "STAR",
      "kern": "Situatie – Taak – Actie – Resultaat. Een eigen ervaring vertellen, bijvoorbeeld in een sollicitatie.",
+     "wanneer": "Als je jezelf presenteert met een ervaring: in een sollicitatie of jaargesprek, of als iemand vraagt wat je kunt.",
      "bron": "Abrahams",
      "les": "15",
      "voorbeeld": {
@@ -942,6 +950,7 @@
     {
      "term": "4 I's",
      "kern": "Informatie – Impact – Invitatie – Implicaties. Feedback als uitnodiging om samen een probleem op te lossen.",
+     "wanneer": "Als je iemand aanspreekt op gedrag of feedback geeft, zeker bij een dominante gesprekspartner, en je samen een oplossing wilt vinden in plaats van gelijk te krijgen.",
      "bron": "Abrahams",
      "les": "14",
      "voorbeeld": {
@@ -952,6 +961,7 @@
     {
      "term": "WWWW",
      "kern": "Waarom zijn we hier – Wie ben je – Wetenswaardigheden – Wens. Een toost, huldiging of introductie.",
+     "wanneer": "Als je kort het woord neemt om iemand of iets centraal te zetten: een toost, huldiging, afscheid of het aankondigen van een spreker of collega.",
      "bron": "Abrahams",
      "les": "15",
      "voorbeeld": {
@@ -962,6 +972,7 @@
     {
      "term": "Bonusstructuur pitch",
      "kern": "Stel dat je… / Zodat… / Bijvoorbeeld… / En dat is nog niet alles… Steun vragen voor je eigen onderneming.",
+     "wanneer": "Als je in korte tijd steun of interesse wilt voor je eigen idee of onderneming, bijvoorbeeld bij een mogelijke opdrachtgever voor je training.",
      "bron": "Abrahams",
      "les": "15",
      "voorbeeld": {
@@ -972,6 +983,7 @@
     {
      "term": "ABP",
      "kern": "AngstBeheersPlan: drie tot vijf technieken tegen de spanningssymptomen die jou het meest hinderen, als geheugensteun. Testen en bijstellen.",
+     "wanneer": "Vóór een spannend gesprek of optreden: je legt vooraf vast wat je doet als de spanning opkomt, zodat je er op het moment zelf niet over hoeft na te denken.",
      "bron": "Abrahams",
      "les": "5",
      "voorbeeld": {
@@ -982,6 +994,7 @@
     {
      "term": "abc van spreekangst",
      "kern": "A affectief (gevoel), B gedrag en lichaam, C cognitief (black-out, zelfspraak). Elke groep heeft eigen technieken.",
+     "wanneer": "Als je wilt uitzoeken hoe spanning zich bij jou uit, zodat je per soort de passende techniek kiest. De basis voor je ABP.",
      "bron": "Abrahams",
      "les": "5",
      "voorbeeld": {
@@ -992,6 +1005,7 @@
     {
      "term": "Gas terugnemen – ruimte – welwillend",
      "kern": "Pace, Space & Grace: vertragen, ruimte maken voordat je reageert, en welwillend zijn, ook voor jezelf.",
+     "wanneer": "Als je merkt dat je te snel wilt reageren: bij luisteren, bij een lastige vraag, of als je jezelf na een misser iets kwalijk neemt.",
      "bron": "Abrahams",
      "les": "1, 7",
      "voorbeeld": {
@@ -1002,6 +1016,7 @@
     {
      "term": "Weten – voelen – doen",
      "kern": "Je doel in drie lagen: wat moet de ander weten, voelen en doen?",
+     "wanneer": "Bij het voorbereiden van een gesprek, presentatie of bericht: om je doel scherp te krijgen voordat je de inhoud kiest.",
      "bron": "Abrahams",
      "les": "4",
      "voorbeeld": {
@@ -1012,6 +1027,7 @@
     {
      "term": "Next play",
      "kern": "Blijf niet hangen in wat er net gebeurde; gun jezelf het gevoel en richt je op de volgende actie.",
+     "wanneer": "Direct na een misser in een gesprek of presentatie, als je merkt dat je blijft hangen in wat er net misging.",
      "bron": "Abrahams",
      "les": "12",
      "voorbeeld": {
@@ -1022,6 +1038,7 @@
     {
      "term": "Oma-test",
      "kern": "Zou iemand zonder voorkennis het begrijpen? Tegen de vloek van kennis.",
+     "wanneer": "Als je een boodschap voorbereidt of iets uitlegt aan iemand buiten je vakgebied: om jargon en aannames eruit te halen.",
      "bron": "Abrahams",
      "les": "9",
      "voorbeeld": {
