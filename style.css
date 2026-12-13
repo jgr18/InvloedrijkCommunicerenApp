@@ -173,3 +173,12 @@ button.kzin:hover { background: var(--accent-licht); }
 .nvbs .klein { margin-bottom: 4px; }
 .nvbs ul { margin: 0; padding-left: 18px; }
 .nvbs li { font-family: var(--serif); margin-bottom: 5px; }
+
+/* Goed op een tussenstap: kort vinkje, daarna vanzelf de volgende stap (1.9.4) */
+.vinkje { display: flex; justify-content: center; margin: 18px 0 8px; animation: vinkjeIn .18s ease-out; }
+.vinkje svg { fill: none; stroke: var(--goed); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.vinkje circle { opacity: .25; }
+.vinkje path { stroke-dasharray: 40; stroke-dashoffset: 40; animation: vinkjeTrek .35s .05s ease-out forwards; }
+@keyframes vinkjeIn { from { opacity: 0; transform: scale(.8); } to { opacity: 1; transform: none; } }
+@keyframes vinkjeTrek { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .vinkje, .vinkje path { animation: none; stroke-dashoffset: 0; } }

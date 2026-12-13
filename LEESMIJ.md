@@ -1,4 +1,4 @@
-# Invloedrijk Communiceren App, versie 1.9.3: broncode
+# Invloedrijk Communiceren App, versie 1.9.4: broncode
 
 Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les 2 (structuren van Abrahams: VVV, VER, Wat – En dus – En nu, BLUF). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
@@ -52,6 +52,11 @@ Les 2:
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.9.4 (13-12-2026)
+- Goed op een tussenstap (stap 1 van Twee stappen, Eerst de familie en Markeer het signaal, en elke stap behalve de laatste bij Bouw het antwoord): er verschijnt kort een vinkje en na 0,8 seconde volgt vanzelf de volgende stap. De knop ‘Verder naar stap 2’ of ‘Kies het patroon’ komt alleen nog bij een fout antwoord, zodat je de uitleg rustig kunt lezen.
+- De duur staat in `AUTODOOR_MS` in app.js. Nieuwe CSS-klasse `.vinkje` (met een rustige variant bij ‘minder beweging’).
+- Bij de laatste stap blijft alles zoals het was: oordeel, patroon- of structuurkaart en de knop ‘Volgende’.
 
 ## Wijzigingen in 1.9.3 (13-12-2026)
 - Vervolgvragen naar het belang: ‘wat is er dan anders’ (Verzoek) en ‘wat zou er voor jou anders moeten’ (Aankondiger) zijn vervangen. Die vragen leverden een beschrijving van de nieuwe situatie op (gedrag) in plaats van het belang. De nieuwe vragen gaan van betekenis naar waarde, met de woorden uit het antwoord van de ander (Vragenarsenaal v1.0).

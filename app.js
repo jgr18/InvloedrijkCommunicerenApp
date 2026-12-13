@@ -1,7 +1,7 @@
-// Invloedrijk Communiceren App, versie 1.9.3
+// Invloedrijk Communiceren App, versie 1.9.4
 (function () {
   "use strict";
-  const APP_VERSIE = "1.9.3";
+  const APP_VERSIE = "1.9.4";
 
   const app = document.getElementById("app");
   const toastEl = document.getElementById("toast");
@@ -10,6 +10,8 @@
   const INTERVAL_DAGEN = [0, 1, 3, 7, 16, 35, 75];
   const BEHEERST_BAK = 3;
   const SESSIE_GROOTTE = 10;
+  // hoe lang het vinkje na een goede tussenstap in beeld blijft
+  const AUTODOOR_MS = 800;
   const VORMEN = {
     familie: "Eerst de familie, dan het patroon",
     signaal: "Markeer het signaal",
@@ -353,7 +355,16 @@
     veilig(Store.addAttempt(poging));
     h.uitkomst["stap" + h.stap] = Object.assign({ goed, zekerheid: zekerheid || null, keuze: h.keuze }, extra || {});
     h.fase = "feedback";
+    // Goed op een tussenstap: kort een vinkje, dan vanzelf door naar de volgende stap.
+    h.autoDoor = goed && !laatsteStap(h);
     render();
+    if (h.autoDoor) {
+      const stap = h.stap;
+      setTimeout(() => {
+        const nu = S.sessie && S.sessie.huidig;
+        if (S.view === "sessie" && nu === h && h.fase === "feedback" && h.stap === stap && h.autoDoor) volgende();
+      }, AUTODOOR_MS);
+    }
   }
 
   // Markeer het signaal: de aangetikte woorden beoordelen
@@ -451,7 +462,7 @@
       : h.vorm === "signaal" ? herkenOpties(h.item)
       : patroonInFamilieOpties(h.item);
     Object.assign(h, {
-      stap: h.stap + 1, fase: "kies", keuze: null, vlagOpen: false,
+      stap: h.stap + 1, fase: "kies", keuze: null, vlagOpen: false, autoDoor: false,
       getoond: h.vorm === "tweestappen" || h.vorm === "bouw" ? !S.settings.bedenkEerst : true,
       start: now(), opties
     });
@@ -676,6 +687,12 @@
     </div>`;
   }
 
+  function vinkje() {
+    return `<div class="vinkje" role="status" aria-label="Goed">
+      <svg viewBox="0 0 52 52" width="72" height="72" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg>
+    </div>`;
+  }
+
   function viewSessie() {
     if (S.sessie.huidig.item.structuur) return viewSessieL2();
     const s = S.sessie, h = s.huidig, it = h.item;
@@ -720,7 +737,9 @@
     }
 
     let onder = "";
-    if (fb) {
+    if (fb && h.autoDoor) {
+      onder = vinkje();
+    } else if (fb) {
       const u = h.uitkomst["stap" + h.stap];
       const laatste = laatsteStap(h);
       let oordeel;
@@ -813,7 +832,9 @@
     }
 
     let onder = "";
-    if (fb) {
+    if (fb && h.autoDoor) {
+      onder = vinkje();
+    } else if (fb) {
       const u = h.uitkomst["stap" + h.stap];
       const laatste = laatsteStap(h);
       let oordeel;
