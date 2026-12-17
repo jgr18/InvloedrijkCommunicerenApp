@@ -1,7 +1,7 @@
-// Invloedrijk Communiceren App, versie 1.9.6
+// Invloedrijk Communiceren App, versie 1.9.7
 (function () {
   "use strict";
-  const APP_VERSIE = "1.9.6";
+  const APP_VERSIE = "1.9.7";
 
   const app = document.getElementById("app");
   const toastEl = document.getElementById("toast");
@@ -542,6 +542,7 @@
     else if (v === "analyse") app.innerHTML = viewAnalyse();
     else if (v === "instellingen") app.innerHTML = viewInstellingen();
     else if (v === "naslag") app.innerHTML = viewNaslag();
+    else if (v === "overzicht") app.innerHTML = viewOverzicht();
   }
 
   function demoBalk() {
@@ -566,12 +567,27 @@
 
   function percentage(lijst) {
     if (!lijst.length) return 0;
-    const b = lijst.filter((it) => {
-      const st = S.states.get(key(it.id, eindvorm(it)));
-      return st && st.bak >= BEHEERST_BAK;
-    }).length;
-    return Math.round((b / lijst.length) * 100);
+    return Math.round((voortgang(lijst).beheerst / lijst.length) * 100);
   }
+
+  // beheerst: de eindvorm (twee stappen of bouwen) staat in bak 3 of hoger,
+  // dus minstens drie keer goed op verschillende momenten.
+  // geoefend: de opgave is in minstens één oefenvorm goed gemaakt (bak 1 of hoger).
+  function voortgang(lijst) {
+    let beheerst = 0, geoefend = 0;
+    for (const it of lijst) {
+      const eind = S.states.get(key(it.id, eindvorm(it)));
+      if (eind && eind.bak >= BEHEERST_BAK) beheerst++;
+      if (Object.keys(VORMEN).some((v) => { const st = S.states.get(key(it.id, v)); return st && st.bak >= 1; })) geoefend++;
+    }
+    return { n: lijst.length, beheerst, geoefend };
+  }
+
+  function voortgangBalk(vg) {
+    const pg = vg.n ? (vg.geoefend / vg.n) * 100 : 0, pb = vg.n ? (vg.beheerst / vg.n) * 100 : 0;
+    return `<span class="vgbalk" aria-hidden="true"><span class="vg-geoefend" style="width:${pg.toFixed(1)}%"></span><span class="vg-beheerst" style="width:${pb.toFixed(1)}%"></span></span>`;
+  }
+  const vgTekst = (vg) => `${vg.beheerst} beheerst · ${vg.geoefend} geoefend · ${vg.n} opgaven`;
 
   function viewHome() {
     const t = dagmixTelling();
@@ -579,8 +595,9 @@
     const groet = uur < 12 ? "Goedemorgen" : uur < 18 ? "Goedemiddag" : "Goedenavond";
     const lessen = S.content.index.lessen.map((les) => {
       const items = itemsVan({ les: les.id });
-      return `<button class="rij" data-act="les" data-les="${esc(les.id)}">
-        <span>${esc(les.titel)}</span><span class="meta">${percentage(items)}% beheerst</span></button>`;
+      const vg = voortgang(items);
+      return `<button class="rij lesrij" data-act="les" data-les="${esc(les.id)}">
+        <span class="lesinfo"><span>${esc(les.titel)}</span>${voortgangBalk(vg)}<span class="klein">${vgTekst(vg)}</span></span><span class="pijl">›</span></button>`;
     }).join("");
     return `${demoBalk()}
     <header class="kop">
@@ -600,7 +617,8 @@
     </section>
     <h3 class="label">Lessen</h3>
     <div class="lijst">${lessen}</div>
-    ${S.content.naslag ? `<h3 class="label">Naslag</h3><div class="lijst"><button class="rij" data-act="naslag">
+    ${S.content.naslag ? `<h3 class="label">Naslag</h3><div class="lijst"><button class="rij" data-act="overzicht">
+      <span>Belangmodelvragen: alle patronen</span><span class="meta">tabel ›</span></button><button class="rij" data-act="naslag">
       <span>Spiekbrief: begrippen en afkortingen</span><span class="meta">per thema ›</span></button></div>` : ""}
     ${installPrompt && !geinstalleerd() ? `<div class="kaart installeer"><p>Zet de app op je telefoon, dan open je hem met één tik.</p><button data-act="installeer">Installeren</button></div>` : ""}`;
   }
@@ -611,7 +629,7 @@
     const blokken = les.onderdelen.map((ond) => {
       const alle = ond.setData.flatMap((set) => set.items).filter((i) => !S.flags.has(i.id));
       const mix = `<div class="kaart dagmix">
-          <div class="rijkop"><h3>${esc(ond.mixTitel || "Alle patronen door elkaar")}</h3><span class="meta">${alle.length} opgaven · ${percentage(alle)}% beheerst</span></div>
+          <div class="rijkop"><h3>${esc(ond.mixTitel || "Alle patronen door elkaar")}</h3><span class="meta">${vgTekst(voortgang(alle))}</span></div>
           <div class="lijst">${vormKnoppen("oefenOnderdeel", `data-ond="${esc(ond.id)}"`, alle)}</div></div>`;
       const perFamilie = new Map();
       for (const set of ond.setData) {
@@ -626,7 +644,7 @@
           const vormen = open ? `<div class="lijst" style="margin-top:8px">${vormKnoppen("oefenSet", `data-set="${esc(set.pad)}"`, items)}</div>` : "";
           return `<div class="kaart setkaart">
             <button class="rij kaal" data-act="toggleSet" data-set="${esc(set.pad)}">
-              <span>${esc(set.titel)}</span><span class="meta">${items.length} · ${percentage(items)}% ${open ? "▾" : "▸"}</span></button>${vormen}</div>`;
+              <span>${esc(set.titel)}</span><span class="meta">${voortgang(items).geoefend}/${items.length} geoefend · ${voortgang(items).beheerst} beheerst ${open ? "▾" : "▸"}</span></button>${vormen}</div>`;
         }).join("");
         return `<h3 class="label">${f ? esc(fam.get(f) || f) : "Per structuur"}</h3>${sets}`;
       }).join("");
@@ -973,6 +991,7 @@
         <div class="cijfer"><span class="klein">Tempo stap 1</span><strong>${tempo} s</strong></div>
         <div class="cijfer"><span class="klein">Gemarkeerd</span><strong>${S.flags.size}</strong></div>
       </div>
+      <p class="meta">Beheerst: de laatste stap (twee stappen bij les 1, bouwen bij les 2) is drie keer op rij goed gemaakt (een fout zet de teller terug op nul). Geoefend: in minstens één oefenvorm goed gemaakt.</p>
       <h3 class="label">Nieuwe zinnen per patroon</h3>
       <p class="meta">Alleen de eerste keer dat je een zin ziet telt mee. Beheerst: 4 van de laatste 5 goed.</p>
       ${patroonRijen}
@@ -1026,8 +1045,39 @@
   function viewNaslag() {
     return `<header class="kop"><button class="terug" data-act="home">‹ Start</button></header>
       <h1>Naslag</h1>
+      <button class="rij" data-act="overzicht" style="margin-bottom:12px"><span>Belangmodelvragen: alle patronen in één tabel</span><span class="pijl">›</span></button>
       <input type="search" id="naslagZoek" placeholder="Zoek, bijv. VVV, rookgordijn of draaivraag" value="${esc(S.naslagZoek || "")}" autocomplete="off">
       <div id="naslagLijst" class="naslag">${naslagLijst()}</div>`;
+  }
+
+  // ---------- overzicht belangmodelvragen (tabel per familie) ----------
+  function cel(t) {
+    // ‘Bewijs: … · Namens: …’ en ‘Erkennen, dan: …’ op aparte regels
+    return String(t || "").split(" · ").map(esc).join("<br>");
+  }
+  function viewOverzicht() {
+    const pats = [...S.content.patronen.values()];
+    const toonVerbergt = !!S.settings.toonVerbergt;
+    const rijen = (lijst) => lijst.map((p) => `<tr>
+        <th scope="row"><span class="opnaam">${esc(p.naam)}</span><span class="opherken">${cel(p.herken)}</span>
+          ${toonVerbergt ? `<span class="opverbergt">Verbergt vaak: ${cel(p.verbergt)}</span>` : ""}</th>
+        <td>${cel(p.eersteVraag)}</td><td>${cel(p.doorNaarBelang)}</td></tr>`).join("");
+    const kop = `<thead><tr><th scope="col">Patroon · herken je aan</th><th scope="col">Belangmodelvraag</th><th scope="col">Door naar belang</th></tr></thead>`;
+    const fams = S.content.index.families.map((f) => {
+      const lijst = pats.filter((p) => p.familie === f.code);
+      return `<section class="opfam">
+        <h3>${esc(f.code)} · ${esc(f.naam)}${f.kern ? ` <span class="klein">— ${esc(f.kern)}</span>` : ""}</h3>
+        ${f.richting ? `<p class="klein oprichting">Richting: ${esc(f.richting)}</p>` : ""}
+        <div class="optabel"><table>${kop}<tbody>${rijen(lijst)}</tbody></table></div></section>`;
+    }).join("");
+    const geen = pats.filter((p) => p.familie === "-");
+    return `<header class="kop"><button class="terug" data-act="home">‹ Start</button><button class="terug" data-act="naslag">Naslag ›</button></header>
+      <h1>Belangmodelvragen</h1>
+      <p class="meta">Herken het signaal, stel de belangmodelvraag, vraag dan door naar het belang. Bij emotie of een besluit eerst erkennen. Vraag waarvoor, niet waarom.</p>
+      <label class="schakel"><input type="checkbox" id="toonVerbergt" ${toonVerbergt ? "checked" : ""}><span>Toon ook wat het patroon vaak verbergt</span></label>
+      ${fams}
+      ${geen.length ? `<section class="opfam"><h3>Geen patroon</h3><div class="optabel"><table>${kop}<tbody>${rijen(geen)}</tbody></table></div></section>` : ""}
+      <div class="nvb"><p class="klein">Altijd bruikbaar</p><p>“Wat zou dat je opleveren?” — “Wat is daar voor jou belangrijk aan?” — het woord van de ander terug als vraag.</p></div>`;
   }
 
   function viewInstellingen() {
@@ -1060,6 +1110,7 @@
       case "les": S.lesId = el.dataset.les; S.view = "les"; render(); break;
       case "analyse": S.view = "analyse"; render(); break;
       case "naslag": S.view = "naslag"; render(); break;
+      case "overzicht": S.view = "overzicht"; render(); break;
       case "instellingen": S.view = "instellingen"; render(); break;
       case "dagmix":
         S.view = "sessie";
@@ -1148,6 +1199,7 @@
 
   app.addEventListener("change", (e) => {
     if (e.target.id === "bedenkEerst") { S.settings.bedenkEerst = e.target.checked; saveSettings(); }
+    if (e.target.id === "toonVerbergt") { S.settings.toonVerbergt = e.target.checked; saveSettings(); render(true); }
   });
 
   app.addEventListener("submit", async (e) => {

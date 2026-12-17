@@ -1,25 +1,35 @@
 {
- "versie": "1.9.4",
+ "versie": "1.9.7",
  "families": [
   {
    "code": "1",
-   "naam": "Oplossingen"
+   "naam": "Oplossingen",
+   "kern": "wat er moet gebeuren",
+   "richting": "vraag omhoog: waarvoor?"
   },
   {
    "code": "2",
-   "naam": "Afwijzingen"
+   "naam": "Afwijzingen",
+   "kern": "wat niet, of nog niet",
+   "richting": "draai om: wat wél?"
   },
   {
    "code": "3",
-   "naam": "Vergelijkingen"
+   "naam": "Vergelijkingen",
+   "kern": "het belang zit in het verschil",
+   "richting": "vraag naar het verschil"
   },
   {
    "code": "4",
-   "naam": "Inkledingen"
+   "naam": "Inkledingen",
+   "kern": "hoe het gebracht wordt",
+   "richting": "haal het eruit: wat is het voor jou?"
   },
   {
    "code": "5",
-   "naam": "Oordelen"
+   "naam": "Oordelen",
+   "kern": "een onuitgesproken maatstaf",
+   "richting": "maak de maatstaf zichtbaar"
   }
  ],
  "lessen": [

@@ -1,4 +1,4 @@
-# Invloedrijk Communiceren App, versie 1.9.6: broncode
+# Invloedrijk Communiceren App, versie 1.9.7: broncode
 
 Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les 2 (structuren van Abrahams: VVV, VER, Wat – En dus – En nu, BLUF). Je kunt deze map gebruiken om de app in een andere chat verder te bouwen. De paden hieronder zijn de paden in de GitHub-repository.
 
@@ -19,7 +19,7 @@ Dit is de broncode van de oefenapp van Jan voor Les 1 (belangmodelvragen) en Les
 | `manifest.webmanifest`, `icon.svg` | PWA (installeerbaar op Android) |
 | `supabase.sql` | de tabellen oefenpogingen, itemstatus en onbruikbaar, met RLS en GRANT-regels |
 | `INSTALLATIE.md` | stappenplan voor de gebruiker |
-| `content/index.json` | lessen, onderdelen, de volgorde van de sets en de vijf families (codes 1–5) |
+| `content/index.json` | lessen, onderdelen, de volgorde van de sets en de vijf families (codes 1–5, met `kern` en `richting`) |
 | `content/patronen.json` | 17 patronen (inclusief "Geen patroon"), met familie, verbergt, belangmodelvraag (veld `eersteVraag`) en door naar belang |
 | `content/les1/<patroon>.json` | 17 sets van 30 opgaven (510 in totaal) |
 | `content/naslag.json` | spiekbrief: begrippen uit les 1–3, de afkortingen van Abrahams en de taalpatronen van Subconscious Impact, ingedeeld in dertien thema's (`themas[].kaarten[]` met term, kern, wanneer, punten, zin, voorbeelden, voorbeeldenLabel, voorbeeld, bron, les) |
@@ -52,6 +52,12 @@ Les 2:
   - Elke nieuwe zin doorloopt de treden familie → signaal → twee stappen. Een trede gaat pas open als de vorige minstens één keer goed was (bak ≥ 1).
   - Nieuwe zinnen komen uit twee patronen tegelijk. Er komen geen nieuwe bij als er al 30 zinnen in de leerfase zitten.
   - Volgorde in de dagmix: eerst de herkenvormen, daarna twee stappen.
+
+## Wijzigingen in 1.9.7 (17-12-2026)
+- Nieuw scherm ‘Belangmodelvragen’ (`viewOverzicht`, actie `overzicht`): alle patronen per familie in een tabel met patroon en signaalwoorden, belangmodelvraag en door naar belang, zoals het hulpmiddel Belangmodelvragen v1.3. Te openen vanaf de startpagina (Naslag) en bovenaan de naslag. Een schakelaar toont ook ‘verbergt vaak’ (instelling `toonVerbergt`). Op een smal scherm staat de patroonnaam boven de twee vragen; op een breed scherm is het een gewone tabel. Teksten met ‘ · ’ (Collectief: bewijs en namens) staan op aparte regels.
+- index.json: families hebben `kern` en `richting` (uit het hulpmiddel); versie 1.9.7. `minApp` blijft 1.9.
+- Voortgang: naast ‘beheerst’ telt de app nu ‘geoefend’ (in minstens één oefenvorm goed, bak ≥ 1). De startpagina toont per les een balk met beide en de aantallen (‘6 beheerst · 120 geoefend · 510 opgaven’) in plaats van alleen een percentage; ook op de lespagina en per set. Beheerst blijft: de eindvorm (twee stappen of bouwen) in bak 3 of hoger. In de analyse staat uitgelegd wat beide betekenen.
+- Waarom het eerder op 0% bleef: alleen Twee stappen telde, en een opgave is pas beheerst na drie keer op rij goed. Met 510 opgaven werd een handvol beheerste opgaven afgerond naar 0%.
 
 ## Wijzigingen in 1.9.6 (13-12-2026)
 - Naslag 1.6: elke kaart in ‘Afkortingen en structuren (Abrahams)’ heeft een veld `wanneer`: in welke situatie je de structuur of techniek inzet. De app toont het direct onder de kern, in een gekleurd blok ‘Wanneer’ (CSS-klasse `.nwanneer`). Het zoekveld doorzoekt ook dit veld.

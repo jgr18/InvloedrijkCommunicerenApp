@@ -187,3 +187,37 @@ button.kzin:hover { background: var(--accent-licht); }
 .nwanneer { margin: 8px 0; padding: 8px 10px; border-left: 3px solid var(--accent); background: var(--accent-licht); border-radius: 6px; }
 .nwanneer p { margin: 0; }
 .nwanneer .klein { font-weight: 600; color: var(--accent); margin-bottom: 2px; }
+
+/* 1.9.7: voortgang (geoefend en beheerst) */
+.lesrij { align-items: center; }
+.lesinfo { display: flex; flex-direction: column; gap: 6px; flex: 1; text-align: left; }
+.vgbalk { position: relative; display: block; height: 6px; background: var(--lijn); border-radius: 3px; overflow: hidden; }
+.vgbalk > span { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; }
+.vg-geoefend { background: var(--accent-licht); box-shadow: inset 0 0 0 1px var(--accent); opacity: .9; }
+.vg-beheerst { background: var(--accent); }
+
+/* 1.9.7: overzicht belangmodelvragen */
+.opfam { margin: 20px 0 8px; }
+.opfam h3 { margin-bottom: 2px; }
+.oprichting { margin: 0 0 8px; }
+.optabel { overflow-x: auto; border: 1px solid var(--lijn); border-radius: 10px; background: var(--kaart); }
+.optabel table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; line-height: 1.4; }
+.optabel th, .optabel td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--lijn); }
+.optabel tr:last-child th, .optabel tr:last-child td { border-bottom: none; }
+.optabel thead th { font-size: 12px; font-weight: 600; color: var(--zacht); background: var(--accent-licht); }
+.optabel tbody th { font-weight: 400; width: 38%; position: sticky; left: 0; background: var(--kaart); }
+.optabel td { font-family: var(--serif); }
+.opnaam { display: block; font-weight: 600; color: var(--accent); }
+.opherken, .opverbergt { display: block; font-size: 12px; color: var(--zacht); margin-top: 2px; }
+.opverbergt { font-style: italic; }
+@media (max-width: 600px) {
+  .optabel { overflow-x: visible; }
+  .optabel table { min-width: 0; }
+  .optabel tr { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--lijn); }
+  .optabel tbody tr:last-child { border-bottom: none; }
+  .optabel th, .optabel td { border-bottom: none; }
+  .optabel tbody th { grid-column: 1 / -1; width: auto; position: static; padding-bottom: 2px; }
+  .optabel thead th:first-child { display: none; }
+  .optabel td { padding-top: 4px; }
+  .optabel td + td { border-left: 1px solid var(--lijn); }
+}
